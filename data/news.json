@@ -1,46 +1,6 @@
 {
- "updated": "2026-11-28T18:13:45Z",
+ "updated": "2026-11-29T18:41:50Z",
  "upcoming": [
-  {
-   "source": "and8",
-   "id": "5688",
-   "name": "Red Bull BC One Camp & LCC Toronto 2026",
-   "start": "2026-11-26",
-   "end": "2026-11-28",
-   "url": "https://and8.dance/en/e/5688",
-   "place": "Toronto, Canada",
-   "image": null
-  },
-  {
-   "source": "and8",
-   "id": "5735",
-   "name": "Castle Rock Jam - Kids Edition 2026",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "url": "https://and8.dance/en/e/5735",
-   "place": "Burghausen, Germany",
-   "image": null
-  },
-  {
-   "source": "and8",
-   "id": "5754",
-   "name": "NOW OR NEVER vol.3",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "url": "https://and8.dance/en/e/5754",
-   "place": "Grundschule Löhne-Bahnhof, Germany",
-   "image": null
-  },
-  {
-   "source": "and8",
-   "id": "5727",
-   "name": "Open Latvian Breaking Championship 2026",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "url": "https://and8.dance/en/e/5727",
-   "place": "Daugavpils, Latvia",
-   "image": null
-  },
   {
    "source": "and8",
    "id": "5759",
@@ -393,6 +353,16 @@
   },
   {
    "source": "and8",
+   "id": "5770",
+   "name": "Susiraja Breaks 2027",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "url": "https://and8.dance/en/e/5770",
+   "place": "Joensuu, Finland",
+   "image": null
+  },
+  {
+   "source": "and8",
    "id": "5765",
    "name": "Express Yourself Battle 2027",
    "start": "2027-04-10",
@@ -616,6 +586,13 @@
    "source": "Red Bull",
    "date": "2026-11-20",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOG8wTUFQaC02MDZCaG1qcDBmRThfaGF2MFd4cFIwSjQ1MHNEOHdSTzJlUHg0X1hzNGRYYWIwcm93TEs5ZDctS0VpMHhWd1J5b2tFQnlsUjZoZDRZb2hZZkhRNXI4dlY2b2ZTVkxOS1hKc3lNOS1KNXFoUE1XRk1HbzNpT21XR2NyeHhj?oc=5",
+   "image": null
+  },
+  {
+   "title": "Learn to breakdance with Mikel: The Indian Step",
+   "source": "Red Bull",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdTZPVkdSanVmZHAwckthbzNyRThGZDBTSG9Sdi1xNms4Wm1Oa0o5S1ZpcGEwM2Z3R0dLRzE0Q09ZNGpDNlF1c0lTS2hYYm8wZ25kVnNxVFlDOWZPY3c4OG0wSEhDVkRBb3dDZnE0QktiUW94SHo4QXJyUnRRbk1JT2NDaDFYNGxURHVjY3FyaHpJMnFsUHY5UkFJd2F6TmR1NjVuNlozUQ?oc=5",
    "image": null
   }
  ],

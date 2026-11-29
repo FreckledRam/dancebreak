@@ -1,9 +1,5 @@
 {
  "and8": {
-  "5688": {
-   "breaking": true,
-   "place": "Toronto, Canada"
-  },
   "5326": {
    "breaking": true,
    "place": ""
@@ -140,17 +136,9 @@
    "breaking": true,
    "place": "Chania, Greece"
   },
-  "5727": {
-   "breaking": true,
-   "place": "Daugavpils, Latvia"
-  },
   "5726": {
    "breaking": true,
    "place": "Lille, France"
-  },
-  "5735": {
-   "breaking": true,
-   "place": "Burghausen, Germany"
   },
   "5736": {
    "breaking": true,
@@ -193,10 +181,6 @@
    "place": ""
   },
   "5755": {
-   "breaking": true,
-   "place": ""
-  },
-  "5754": {
    "breaking": true,
    "place": ""
   },
@@ -259,6 +243,14 @@
   "5772": {
    "breaking": true,
    "place": "Seoul, South Korea"
+  },
+  "5770": {
+   "breaking": true,
+   "place": "Joensuu, Finland"
+  },
+  "5773": {
+   "breaking": true,
+   "place": "Zurich, Switzerland"
   }
  }
 }
