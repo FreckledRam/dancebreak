@@ -214,5 +214,23 @@
   "stage": "1vs1 Kids Top 8 KnockOut",
   "url": "https://and8.dance/en/stats/reports/5694/4763/r/",
   "reason": "could not tell if this category is breaking; not collected"
+ },
+ {
+  "source": "and8",
+  "event_id": "5688",
+  "event": "Red Bull BC One Camp & LCC Toronto 2026",
+  "date": "2026-11-27",
+  "stage": "1vs1 B-Girl Top 16 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/5688/4638/r/",
+  "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "5688",
+  "event": "Red Bull BC One Camp & LCC Toronto 2026",
+  "date": "2026-11-27",
+  "stage": "1vs1 B-Boy Top 16 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/5688/4639/r/",
+  "reason": "no battles found"
  }
 ]

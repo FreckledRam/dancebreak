@@ -932,7 +932,8 @@
  "5688": {
   "name": "Red Bull BC One Camp & LCC Toronto 2026",
   "date": "2026-11-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "5759": {
   "name": "Breaking K Series - 2026 Final",

@@ -1,14 +1,14 @@
 {
- "running": true,
+ "running": false,
  "started": "2026-11-29T18:41:50Z",
- "current": "and8",
+ "current": null,
  "sources": {
   "and8": {
    "todo": 1,
-   "done": 0,
+   "done": 1,
    "started": "2026-11-29T18:42:44Z",
    "eta_seconds": 45
   }
  },
- "updated": "2026-11-29T18:42:44Z"
+ "updated": "2026-11-29T18:43:26Z"
 }
