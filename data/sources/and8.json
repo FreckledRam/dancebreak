@@ -2577,7 +2577,9 @@
  "3155": {
   "name": "Undisputed 2019",
   "date": "2019-12-14",
-  "status": "pending"
+  "status": "failed",
+  "error": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/3155/335/?data=1&x=980&y=400&w=1225&type=",
+  "attempts": 1
  },
  "3445": {
   "name": "Solothurner Tanztage 2019",
