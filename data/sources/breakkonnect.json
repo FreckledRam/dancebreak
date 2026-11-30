@@ -4280,27 +4280,32 @@
  "1949": {
   "name": "BBOYCITY XVIII (28)",
   "date": "2022-09-24",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1957": {
   "name": "Boba Battles: The Return of the Boba",
   "date": "2022-09-24",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1950": {
   "name": "Return of the Hive",
   "date": "2022-09-18",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1793": {
   "name": "MACEHUA BATTLES",
   "date": "2022-09-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1962": {
   "name": "\"Poppin' after Dark\"",
   "date": "2022-09-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1925": {
   "name": "Bay Vibes Volume 1",
