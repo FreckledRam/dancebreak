@@ -1940,27 +1940,32 @@
  "2985": {
   "name": "Snipes Pro Breaking Tour presents Freestyle Session World Finals 2024",
   "date": "2024-11-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3353": {
   "name": "Project MAYHEM",
   "date": "2024-11-10",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3324": {
   "name": "Surface To Air 4",
   "date": "2024-11-10",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3537": {
   "name": "Gobble And Squabble",
   "date": "2024-11-09",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "3437": {
   "name": "2nd Annual ATO Family Fun Festival",
   "date": "2024-11-09",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3432": {
   "name": "Desertstorm battle",
