@@ -1267,22 +1267,26 @@
  "4763": {
   "name": "Selection Competition for World Youth Breaking Championships",
   "date": "2024-06-08",
-  "status": "pending"
+  "status": "collected",
+  "battles": 16
  },
  "4528": {
   "name": "Break Mission x B-side Hip-Hop festival 2024",
   "date": "2024-06-07",
-  "status": "pending"
+  "status": "collected",
+  "battles": 30
  },
  "4773": {
   "name": "Dance Explosion",
   "date": "2024-05-30",
-  "status": "pending"
+  "status": "collected",
+  "battles": 37
  },
  "4650": {
   "name": "German Breaking Championship 2024",
   "date": "2024-05-26",
-  "status": "pending"
+  "status": "collected",
+  "battles": 40
  },
  "4558": {
   "name": "World Kidz Breaking Champion 2024",

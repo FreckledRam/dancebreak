@@ -313,5 +313,14 @@
   "stage": "Breking Kids 1vs1 Top 0 KnockOut",
   "url": "https://and8.dance/en/stats/reports/4677/2450/r/",
   "reason": "bracket layout not mapped for 'Top 0 KnockOut'"
+ },
+ {
+  "source": "and8",
+  "event_id": "4773",
+  "event": "Dance Explosion",
+  "date": "2024-05-30",
+  "stage": "IDO Breaking pojedinke djeca Top 3 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4773/2512/r/",
+  "reason": "no battles found"
  }
 ]
