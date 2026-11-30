@@ -3830,27 +3830,32 @@
  "2279": {
   "name": "Friday Night Frowdown: absynthe’s Dirty 30th",
   "date": "2023-06-10",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2238": {
   "name": "Bgirl City Qualifier: Denver",
   "date": "2023-06-10",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2270": {
   "name": "BBA Spring Quarter Battles 2023",
   "date": "2023-06-04",
-  "status": "pending"
+  "status": "collected",
+  "battles": 6
  },
  "2271": {
   "name": "Youth Breaking Summit",
   "date": "2023-06-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2257": {
   "name": "Break-NG Sessions / May 2023",
   "date": "2023-05-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2243": {
   "name": "Massive Monkees Day",
