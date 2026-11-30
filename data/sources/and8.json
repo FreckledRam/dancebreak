@@ -1609,27 +1609,32 @@
  "4568": {
   "name": "Belgian Breaking Champs 2023",
   "date": "2023-11-04",
-  "status": "pending"
+  "status": "collected",
+  "battles": 18
  },
  "4540": {
   "name": "Battle of the South / NBL 2023",
   "date": "2023-11-03",
-  "status": "pending"
+  "status": "collected",
+  "battles": 9
  },
  "4447": {
   "name": "JDSF Breaking Block Battle Series 2023 – Chubu Hokuriku",
   "date": "2023-10-28",
-  "status": "pending"
+  "status": "collected",
+  "battles": 24
  },
  "4548": {
   "name": "Coupe de France Breaking - Nancy",
   "date": "2023-10-28",
-  "status": "pending"
+  "status": "collected",
+  "battles": 14
  },
  "4325": {
   "name": "Red Bull BC One World Final Paris 2023",
   "date": "2023-10-21",
-  "status": "pending"
+  "status": "collected",
+  "battles": 30
  },
  "4523": {
   "name": "Red Bull BC One Camp Paris 2023",
