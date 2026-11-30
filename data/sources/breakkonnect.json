@@ -920,27 +920,32 @@
  "4231": {
   "name": "United Styles 2025  -  Boston, MA",
   "date": "2025-09-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4162": {
   "name": "Filmcypher 5 Year Anniversary",
   "date": "2025-09-13",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4250": {
   "name": "Bet or getburned",
   "date": "2025-09-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4044": {
   "name": "Spin Control USA Jam",
   "date": "2025-09-06",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4235": {
   "name": "Battle Cry",
   "date": "2025-08-31",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4226": {
   "name": "Who Got The Props",
