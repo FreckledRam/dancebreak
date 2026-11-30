@@ -1411,27 +1411,32 @@
  "4698": {
   "name": "Coupe de France Breaking 1vs1",
   "date": "2024-04-06",
-  "status": "pending"
+  "status": "collected",
+  "battles": 14
  },
  "4613": {
   "name": "Red Bull Lords of the Floor 2024",
   "date": "2024-04-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4694": {
   "name": "HSPS Bodovni Turnir U Breakingu 2024",
   "date": "2024-03-23",
-  "status": "pending"
+  "status": "collected",
+  "battles": 81
  },
  "4670": {
   "name": "Norwegian Championships - Breaking & Hip Hop 2024",
   "date": "2024-03-22",
-  "status": "pending"
+  "status": "collected",
+  "battles": 12
  },
  "4536": {
   "name": "Carinthian-X-Break 2024",
   "date": "2024-03-16",
-  "status": "pending"
+  "status": "collected",
+  "battles": 22
  },
  "4554": {
   "name": "FUJIFILM INSTAX Undisputed Masters Tokyo World Final",
