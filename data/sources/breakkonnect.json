@@ -2150,27 +2150,32 @@
  "3376": {
   "name": "WTW16.2",
   "date": "2024-09-21",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3331": {
   "name": "Youth Breaking Championships - Denver Qualifier",
   "date": "2024-09-21",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3267": {
   "name": "DA NYC SMC Jam",
   "date": "2024-09-21",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3339": {
   "name": "Angle Assassins: Florida's First Tutting Tournament",
   "date": "2024-09-20",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3252": {
   "name": "Enter the Graveyard",
   "date": "2024-09-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3170": {
   "name": "Spin Control",
