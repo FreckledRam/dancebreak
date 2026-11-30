@@ -1674,27 +1674,32 @@
  "4445": {
   "name": "JDSF Breaking Block Battle Series 2023 – Hokkaido Tohoku",
   "date": "2023-10-01",
-  "status": "pending"
+  "status": "collected",
+  "battles": 25
  },
  "4416": {
   "name": "FUJIFILM INSTAX Undisputed Masters New York",
   "date": "2023-09-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4455": {
   "name": "I.M.B.A. - International Mela for Breaking Academics",
   "date": "2023-09-16",
-  "status": "pending"
+  "status": "collected",
+  "battles": 50
  },
  "4462": {
   "name": "Flon National Battle",
   "date": "2023-09-16",
-  "status": "pending"
+  "status": "collected",
+  "battles": 17
  },
  "4478": {
   "name": "Dancefloor Destruction Battle 2023",
   "date": "2023-09-16",
-  "status": "pending"
+  "status": "collected",
+  "battles": 8
  },
  "4474": {
   "name": "German Breaking Championships 2023 - Kids Edition",
