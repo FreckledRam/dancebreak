@@ -2495,7 +2495,7 @@
   "date": "2021-05-21",
   "status": "failed",
   "error": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/3664/361/?data=1&x=935&y=610&w=1225&type=",
-  "attempts": 1
+  "attempts": 2
  },
  "3671": {
   "name": "CAMPIONATUL NAȚIONAL DE BREAKING",
