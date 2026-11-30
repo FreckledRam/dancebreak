@@ -2401,17 +2401,20 @@
  "3767": {
   "name": "Battle of the South 2021",
   "date": "2021-11-14",
-  "status": "pending"
+  "status": "collected",
+  "battles": 9
  },
  "3768": {
   "name": "CUPA ROMÂNIEI STREET DANCE & BREAKING",
   "date": "2021-11-14",
-  "status": "pending"
+  "status": "collected",
+  "battles": 56
  },
  "3764": {
   "name": "2021 WDSF U21 European HipHop Championship",
   "date": "2021-11-13",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3650": {
   "name": "Red Bull BC One World Final 2021",
@@ -2421,12 +2424,14 @@
  "3763": {
   "name": "GB Trials - National Championship 2021",
   "date": "2021-10-31",
-  "status": "pending"
+  "status": "collected",
+  "battles": 22
  },
  "3733": {
   "name": "Breaking K Series - Seoul 2021 - Stage 2",
   "date": "2021-10-16",
-  "status": "pending"
+  "status": "collected",
+  "battles": 24
  },
  "3633": {
   "name": "JBL Unbreakable 2021",
