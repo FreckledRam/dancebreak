@@ -272,27 +272,32 @@
  "7870": {
   "name": "WDSF event in Sochi Russian Federation 2021",
   "date": "2021-06-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "7627": {
   "name": "WDSF event in Pampanga Philippines 2019",
   "date": "2019-12-01",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "7245": {
   "name": "WDSF event in Moscow Russian Federation 2019",
   "date": "2019-10-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "7635": {
   "name": "WDSF event in Budapest Hungary 2019",
   "date": "2019-09-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "7433": {
   "name": "WDSF event in Sochi Russian Federation 2019",
   "date": "2019-06-29",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "7507": {
   "name": "WDSF event in Nanjing Peoples Republic of China 2019",
