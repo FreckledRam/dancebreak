@@ -890,27 +890,32 @@
  "4129": {
   "name": "MZK Worldwide Anniversary",
   "date": "2025-10-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4241": {
   "name": "CAP CITY BREAKING JAM",
   "date": "2025-09-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4214": {
   "name": "Showdown Chinatown II",
   "date": "2025-09-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4093": {
   "name": "Breaks Unlimited: Vol. 4",
   "date": "2025-09-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4252": {
   "name": "DA NYC SMC Jam 2025",
   "date": "2025-09-20",
-  "status": "pending"
+  "status": "collected",
+  "battles": 6
  },
  "4231": {
   "name": "United Styles 2025  -  Boston, MA",

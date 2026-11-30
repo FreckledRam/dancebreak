@@ -1,0 +1,207 @@
+{
+ "event": "DA NYC SMC Jam 2025",
+ "source": "breakkonnect",
+ "date": "2025-09-20",
+ "year": 2025,
+ "url": "https://breakkonnect.com/event/4252",
+ "battles": [
+  {
+   "system": "PointsPerRound",
+   "red": "Stepz Uno",
+   "blue": "Just Kev",
+   "winner": "Just Kev",
+   "judges": [
+    "Elmo Street Masters"
+   ],
+   "cells": {
+    "event": "DA NYC SMC Jam 2025",
+    "stage": "1vs1 Footwork Top 8 KnockOut",
+    "r1j1over": "10",
+    "r1j1redp": "0",
+    "r1j1blup": "10",
+    "breaker 1 (red)": "Stepz Uno",
+    "breaker 2 (blue)": "Just Kev",
+    "winner": "Just Kev",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "0",
+    "breaker 2 points": "10",
+    "judge 1 name": "Elmo Street Masters"
+   },
+   "id": "breakkonnect-4252-2108-55053",
+   "stage": "1vs1 Footwork Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/55053"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Nebz",
+   "blue": "Kid Glyde",
+   "winner": "Nebz",
+   "judges": [
+    "Elmo Street Masters"
+   ],
+   "cells": {
+    "event": "DA NYC SMC Jam 2025",
+    "stage": "1vs1 Footwork Top 8 KnockOut",
+    "r1j1over": "-10",
+    "r1j1redp": "10",
+    "r1j1blup": "0",
+    "breaker 1 (red)": "Nebz",
+    "breaker 2 (blue)": "Kid Glyde",
+    "winner": "Nebz",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "0",
+    "judge 1 name": "Elmo Street Masters"
+   },
+   "id": "breakkonnect-4252-2108-55052",
+   "stage": "1vs1 Footwork Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/55052"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Stepz Uno",
+   "blue": "Meelisa",
+   "winner": "Stepz Uno",
+   "judges": [
+    "Elmo Street Masters"
+   ],
+   "cells": {
+    "event": "DA NYC SMC Jam 2025",
+    "stage": "1vs1 Footwork Top 8 KnockOut",
+    "r1j1over": "-10",
+    "r1j1redp": "10",
+    "r1j1blup": "0",
+    "breaker 1 (red)": "Stepz Uno",
+    "breaker 2 (blue)": "Meelisa",
+    "winner": "Stepz Uno",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "0",
+    "judge 1 name": "Elmo Street Masters"
+   },
+   "id": "breakkonnect-4252-2108-55050",
+   "stage": "1vs1 Footwork Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/55050"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Just Kev",
+   "blue": "jihad",
+   "winner": "Just Kev",
+   "judges": [
+    "Elmo Street Masters"
+   ],
+   "cells": {
+    "event": "DA NYC SMC Jam 2025",
+    "stage": "1vs1 Footwork Top 8 KnockOut",
+    "r1j1over": "-10",
+    "r1j1redp": "10",
+    "r1j1blup": "0",
+    "breaker 1 (red)": "Just Kev",
+    "breaker 2 (blue)": "jihad",
+    "winner": "Just Kev",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "0",
+    "judge 1 name": "Elmo Street Masters"
+   },
+   "id": "breakkonnect-4252-2108-55051",
+   "stage": "1vs1 Footwork Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/55051"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Nebz",
+   "blue": "Frankie",
+   "winner": "Nebz",
+   "judges": [
+    "Elmo Street Masters"
+   ],
+   "cells": {
+    "event": "DA NYC SMC Jam 2025",
+    "stage": "1vs1 Footwork Top 8 KnockOut",
+    "r1j1over": "-10",
+    "r1j1redp": "10",
+    "r1j1blup": "0",
+    "breaker 1 (red)": "Nebz",
+    "breaker 2 (blue)": "Frankie",
+    "winner": "Nebz",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "0",
+    "judge 1 name": "Elmo Street Masters"
+   },
+   "id": "breakkonnect-4252-2108-55048",
+   "stage": "1vs1 Footwork Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/55048"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Kid Glyde",
+   "blue": "MattiWatti",
+   "winner": "Kid Glyde",
+   "judges": [
+    "Elmo Street Masters"
+   ],
+   "cells": {
+    "event": "DA NYC SMC Jam 2025",
+    "stage": "1vs1 Footwork Top 8 KnockOut",
+    "r1j1over": "-10",
+    "r1j1redp": "10",
+    "r1j1blup": "0",
+    "breaker 1 (red)": "Kid Glyde",
+    "breaker 2 (blue)": "MattiWatti",
+    "winner": "Kid Glyde",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "0",
+    "judge 1 name": "Elmo Street Masters"
+   },
+   "id": "breakkonnect-4252-2108-55049",
+   "stage": "1vs1 Footwork Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/55049"
+  }
+ ]
+}
