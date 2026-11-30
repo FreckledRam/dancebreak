@@ -242,27 +242,32 @@
  "8044": {
   "name": "WDSF event in Cali Colombia 2022",
   "date": "2022-06-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "8026": {
   "name": "WDSF event in Montpellier France 2022",
   "date": "2022-05-26",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "8010": {
-  "name": "WDSF event in Cambrils Spain 2022",
+  "name": "WDSF BfG Challenge Series Breaking - Cambrils 2022",
   "date": "2022-04-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "7961": {
   "name": "WDSF event in Moscow Region Russian Federation 2021",
   "date": "2021-12-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "7925": {
   "name": "WDSF event in Paris France 2021",
   "date": "2021-12-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "7870": {
   "name": "WDSF event in Sochi Russian Federation 2021",
