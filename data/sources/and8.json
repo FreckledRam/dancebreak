@@ -1999,22 +1999,26 @@
  "4252": {
   "name": "Coupe de France Breaking 1vs1",
   "date": "2022-12-17",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "4246": {
   "name": "FUJIFILM instax UNDISPUTED MASTERS - Los Angeles",
   "date": "2022-12-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4261": {
   "name": "Solothurn Rockt - Solothurner Tanztage",
   "date": "2022-12-10",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4256": {
   "name": "The Greatest - Solothurner Tanztage",
   "date": "2022-12-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4092": {
   "name": "NBL Master Event | Den Bosch 2022",
@@ -2024,7 +2028,8 @@
  "4250": {
   "name": "National Championship on Breaking + Street Dance",
   "date": "2022-11-27",
-  "status": "pending"
+  "status": "collected",
+  "battles": 39
  },
  "4247": {
   "name": "Breaking K Series 2022 Final",
