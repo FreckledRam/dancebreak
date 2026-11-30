@@ -92,27 +92,32 @@
  "8094": {
   "name": "WDSF event in Paris France 2024",
   "date": "2024-08-10",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "8319": {
   "name": "WDSF event in Budapest Hungary 2024",
   "date": "2024-06-23",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "8318": {
   "name": "WDSF event in Shanghai Peoples Republic of China 2024",
   "date": "2024-05-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "8199": {
-  "name": "WDSF event in Hong Kong Hong Kong China 2023",
+  "name": "WDSF BfG World Series Breaking - Hong Kong 2023",
   "date": "2023-12-16",
-  "status": "pending"
+  "status": "collected",
+  "battles": 96
  },
  "8107": {
-  "name": "WDSF event in Santiago de Chile Chile 2023",
+  "name": "WDSF Continental Games Breaking - Santiago de Chile 2023",
   "date": "2023-11-04",
-  "status": "pending"
+  "status": "collected",
+  "battles": 64
  },
  "8248": {
   "name": "WDSF event in Sydney Australia 2023",

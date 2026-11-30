@@ -718,5 +718,59 @@
   "stage": "1vs1 B-Boys Youth Top 8 KnockOut",
   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-Challenge-Series-Villa-de-Leyva-Youth-Breaking-1-vs-1-B-Boys-62657",
   "reason": "page lists 8 battles, 0 have scores"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8094",
+  "event": "WDSF event in Paris France 2024",
+  "date": "2024-08-10",
+  "stage": "Olympic-Games-Paris-Adult-Breaking-1-vs-1-B-Girls-58801",
+  "url": "https://www.worlddancesport.org/Competitions/Ranking/Olympic-Games-Paris-Adult-Breaking-1-vs-1-B-Girls-58801",
+  "reason": "no battles found: WDSF has no battle pages for this competition"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8094",
+  "event": "WDSF event in Paris France 2024",
+  "date": "2024-08-10",
+  "stage": "Olympic-Games-Paris-Adult-Breaking-1-vs-1-B-Boys-58802",
+  "url": "https://www.worlddancesport.org/Competitions/Ranking/Olympic-Games-Paris-Adult-Breaking-1-vs-1-B-Boys-58802",
+  "reason": "no battles found: WDSF has no battle pages for this competition"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8319",
+  "event": "WDSF event in Budapest Hungary 2024",
+  "date": "2024-06-23",
+  "stage": "Olympic-Qualifier-Series-Budapest-Adult-Breaking-1-vs-1-B-Boys-61034",
+  "url": "https://www.worlddancesport.org/Competitions/Ranking/Olympic-Qualifier-Series-Budapest-Adult-Breaking-1-vs-1-B-Boys-61034",
+  "reason": "no battles found: WDSF has no battle pages for this competition"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8319",
+  "event": "WDSF event in Budapest Hungary 2024",
+  "date": "2024-06-23",
+  "stage": "Olympic-Qualifier-Series-Budapest-Adult-Breaking-1-vs-1-B-Girls-61035",
+  "url": "https://www.worlddancesport.org/Competitions/Ranking/Olympic-Qualifier-Series-Budapest-Adult-Breaking-1-vs-1-B-Girls-61035",
+  "reason": "no battles found: WDSF has no battle pages for this competition"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8318",
+  "event": "WDSF event in Shanghai Peoples Republic of China 2024",
+  "date": "2024-05-19",
+  "stage": "Olympic-Qualifier-Series-Shanghai-Adult-Breaking-1-vs-1-B-Girls-61031",
+  "url": "https://www.worlddancesport.org/Competitions/Ranking/Olympic-Qualifier-Series-Shanghai-Adult-Breaking-1-vs-1-B-Girls-61031",
+  "reason": "no battles found: WDSF has no battle pages for this competition"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8318",
+  "event": "WDSF event in Shanghai Peoples Republic of China 2024",
+  "date": "2024-05-19",
+  "stage": "Olympic-Qualifier-Series-Shanghai-Adult-Breaking-1-vs-1-B-Boys-61032",
+  "url": "https://www.worlddancesport.org/Competitions/Ranking/Olympic-Qualifier-Series-Shanghai-Adult-Breaking-1-vs-1-B-Boys-61032",
+  "reason": "no battles found: WDSF has no battle pages for this competition"
  }
 ]
