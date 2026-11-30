@@ -4970,27 +4970,32 @@
  "1138": {
   "name": "Toy Soldiers Event Recap (2019)",
   "date": "1970-01-01",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1137": {
   "name": "Freestyle Session World Final Event Recap (2019)",
   "date": "1970-01-01",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1136": {
   "name": "Temple Rock Event Recap (2019)",
   "date": "1970-01-01",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1135": {
   "name": "Freestyle Session Texas (2016) - Event Recap",
   "date": "1970-01-01",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1134": {
   "name": "Crazy 8s Event Recap (2019)",
   "date": "1970-01-01",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1133": {
   "name": "Crazy 8s - Event Recap (2019)",
