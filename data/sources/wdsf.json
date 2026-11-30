@@ -180,29 +180,34 @@
   "battles": 0
  },
  "8168": {
-  "name": "WDSF event in Rabat Morocco 2023",
+  "name": "WDSF Continental Championship Breaking - Rabat 2023",
   "date": "2023-05-13",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "8169": {
-  "name": "WDSF event in Almeria Spain 2023",
+  "name": "WDSF Continental Championship Breaking - Almeria 2023",
   "date": "2023-05-07",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "8141": {
-  "name": "WDSF event in Rio de Janerio Brazil 2023",
+  "name": "WDSF BfG World Series Breaking - Rio de Janerio 2023",
   "date": "2023-04-15",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "8022": {
-  "name": "WDSF event in Kitakyushu Japan 2023",
+  "name": "WDSF BfG World Series Breaking - Kitakyushu 2023",
   "date": "2023-02-25",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "8105": {
-  "name": "WDSF event in Tokyo Japan 2022",
+  "name": "WDSF BfG Challenge Series Breaking - Tokyo 2022",
   "date": "2022-11-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "8088": {
   "name": "WDSF event in Manchester England 2022",

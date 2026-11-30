@@ -1,9 +1,9 @@
 {
  "event": "WDSF African Championship - Rabat 2023",
  "source": "seed",
- "date": null,
+ "date": "2023-05-13",
  "year": 2023,
- "url": null,
+ "url": "https://www.worlddancesport.org/Events/Rabat-Morocco-12052023-13052023-8168",
  "battles": [
   {
    "id": "seed-WDSFSystem-0945",
@@ -207,7 +207,9 @@
     "r3j9orig": "-2.4",
     "r3j9exec": "1.4",
     "r3j9musi": "-2.3"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "RSA"
   },
   {
    "id": "seed-WDSFSystem-0946",
@@ -411,7 +413,9 @@
     "r3j9orig": "-1",
     "r3j9exec": "3.9",
     "r3j9musi": "-2.5"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "ALG"
   },
   {
    "id": "seed-WDSFSystem-0947",
@@ -615,7 +619,9 @@
     "r3j9orig": "-2",
     "r3j9exec": "3.5",
     "r3j9musi": "2.8"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "ALG"
   },
   {
    "id": "seed-WDSFSystem-0948",
@@ -819,7 +825,9 @@
     "r3j9orig": "1.8",
     "r3j9exec": "-2.9",
     "r3j9musi": "1.9"
-   }
+   },
+   "red_country": "RSA",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0949",
@@ -969,7 +977,9 @@
     "r2j9orig": "4.6",
     "r2j9exec": "3",
     "r2j9musi": "5.7"
-   }
+   },
+   "red_country": "ANG",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0950",
@@ -1173,7 +1183,9 @@
     "r3j9orig": "2.5",
     "r3j9exec": "-3.6",
     "r3j9musi": "2.2"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "RSA"
   },
   {
    "id": "seed-WDSFSystem-0951",
@@ -1323,7 +1335,9 @@
     "r2j9orig": "3.6",
     "r2j9exec": "5.6",
     "r2j9musi": "1.9"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "RSA"
   },
   {
    "id": "seed-WDSFSystem-0952",
@@ -1473,7 +1487,9 @@
     "r2j9orig": "3.5",
     "r2j9exec": "4",
     "r2j9musi": "4.1"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0953",
@@ -1677,7 +1693,9 @@
     "r3j9orig": "-2",
     "r3j9exec": "-3",
     "r3j9musi": "-1.5"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0954",
@@ -1881,7 +1899,9 @@
     "r3j9orig": "-1.1",
     "r3j9exec": "3.7",
     "r3j9musi": "1.9"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "ALG"
   },
   {
    "id": "seed-WDSFSystem-0955",
@@ -2085,7 +2105,9 @@
     "r3j9orig": "4.2",
     "r3j9exec": "3",
     "r3j9musi": "5.2"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "ALG"
   },
   {
    "id": "seed-WDSFSystem-0956",
@@ -2289,7 +2311,9 @@
     "r3j9orig": "1.7",
     "r3j9exec": "1.7",
     "r3j9musi": "-2.4"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "ALG"
   },
   {
    "id": "seed-WDSFSystem-0957",
@@ -2493,7 +2517,9 @@
     "r3j9orig": "3.1",
     "r3j9exec": "2.9",
     "r3j9musi": "-3.4"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0958",
@@ -2643,7 +2669,9 @@
     "r2j9orig": "3.6",
     "r2j9exec": "3.6",
     "r2j9musi": "3.4"
-   }
+   },
+   "red_country": "SEN",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0959",
@@ -2793,7 +2821,9 @@
     "r2j9orig": "3.9",
     "r2j9exec": "4.1",
     "r2j9musi": "4.2"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "ALG"
   },
   {
    "id": "seed-WDSFSystem-0960",
@@ -2943,7 +2973,9 @@
     "r2j9orig": "6.3",
     "r2j9exec": "3.7",
     "r2j9musi": "3.7"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "ALG"
   },
   {
    "id": "seed-WDSFSystem-0961",
@@ -3093,7 +3125,9 @@
     "r2j9orig": "-3.4",
     "r2j9exec": "-3.9",
     "r2j9musi": "-2.9"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0962",
@@ -3243,7 +3277,9 @@
     "r2j9orig": "0",
     "r2j9exec": "5.5",
     "r2j9musi": "-2.6"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0963",
@@ -3393,7 +3429,9 @@
     "r2j9orig": "4.5",
     "r2j9exec": "5",
     "r2j9musi": "4.1"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0964",
@@ -3543,7 +3581,9 @@
     "r2j9orig": "3.1",
     "r2j9exec": "4.7",
     "r2j9musi": "-3.4"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0965",
@@ -3693,7 +3733,9 @@
     "r2j9orig": "5.4",
     "r2j9exec": "4.7",
     "r2j9musi": "5.6"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "ALG"
   },
   {
    "id": "seed-WDSFSystem-0966",
@@ -3843,7 +3885,9 @@
     "r2j9orig": "-3.4",
     "r2j9exec": "-4.3",
     "r2j9musi": "4.6"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0967",
@@ -3993,7 +4037,9 @@
     "r2j9orig": "-4.3",
     "r2j9exec": "-4.8",
     "r2j9musi": "-4.5"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "RSA"
   },
   {
    "id": "seed-WDSFSystem-0968",
@@ -4143,7 +4189,9 @@
     "r2j9orig": "4.3",
     "r2j9exec": "4.9",
     "r2j9musi": "4.8"
-   }
+   },
+   "red_country": "RSA",
+   "blue_country": "ALG"
   },
   {
    "id": "seed-WDSFSystem-0969",
@@ -4293,7 +4341,9 @@
     "r2j9orig": "-3.5",
     "r2j9exec": "-5.5",
     "r2j9musi": "-2.2"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0970",
@@ -4443,7 +4493,9 @@
     "r2j9orig": "6.9",
     "r2j9exec": "5.8",
     "r2j9musi": "6.4"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "ALG"
   },
   {
    "id": "seed-WDSFSystem-0971",
@@ -4593,7 +4645,9 @@
     "r2j9orig": "-3.3",
     "r2j9exec": "-3.5",
     "r2j9musi": "4"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0972",
@@ -4743,7 +4797,9 @@
     "r2j9orig": "-2.1",
     "r2j9exec": "3.1",
     "r2j9musi": "-2.3"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "RSA"
   },
   {
    "id": "seed-WDSFSystem-0973",
@@ -4893,7 +4949,9 @@
     "r2j9orig": "-6.2",
     "r2j9exec": "-6.5",
     "r2j9musi": "-5.4"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0974",
@@ -5043,7 +5101,9 @@
     "r2j9orig": "2.4",
     "r2j9exec": "2.7",
     "r2j9musi": "4.7"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "ALG"
   },
   {
    "id": "seed-WDSFSystem-0975",
@@ -5193,7 +5253,9 @@
     "r2j9orig": "6",
     "r2j9exec": "6",
     "r2j9musi": "5.4"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "ALG"
   },
   {
    "id": "seed-WDSFSystem-0976",
@@ -5343,7 +5405,9 @@
     "r2j9orig": "-3.8",
     "r2j9exec": "-4",
     "r2j9musi": "-4.1"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0977",
@@ -5493,7 +5557,9 @@
     "r2j9orig": "-3.9",
     "r2j9exec": "-3.8",
     "r2j9musi": "-3.6"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "ALG"
   },
   {
    "id": "seed-WDSFSystem-0978",
@@ -5643,7 +5709,9 @@
     "r2j9orig": "-2.8",
     "r2j9exec": "-5.1",
     "r2j9musi": "-4.5"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0979",
@@ -5793,7 +5861,9 @@
     "r2j9orig": "3.6",
     "r2j9exec": "3",
     "r2j9musi": "3.9"
-   }
+   },
+   "red_country": "RSA",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0980",
@@ -5943,7 +6013,9 @@
     "r2j9orig": "-1.2",
     "r2j9exec": "4.1",
     "r2j9musi": "4.9"
-   }
+   },
+   "red_country": "SEN",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0981",
@@ -6093,7 +6165,9 @@
     "r2j9orig": "6.4",
     "r2j9exec": "6.1",
     "r2j9musi": "5.7"
-   }
+   },
+   "red_country": "RSA",
+   "blue_country": "SEN"
   },
   {
    "id": "seed-WDSFSystem-0982",
@@ -6243,7 +6317,9 @@
     "r2j9orig": "4",
     "r2j9exec": "6.5",
     "r2j9musi": "3.8"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "MAR"
   },
   {
    "id": "seed-WDSFSystem-0983",
@@ -6393,7 +6469,9 @@
     "r2j9orig": "2.5",
     "r2j9exec": "3.7",
     "r2j9musi": "4.7"
-   }
+   },
+   "red_country": "SEN",
+   "blue_country": "ALG"
   },
   {
    "id": "seed-WDSFSystem-0984",
@@ -6543,7 +6621,9 @@
     "r2j9orig": "2.9",
     "r2j9exec": "-2.5",
     "r2j9musi": "-2.7"
-   }
+   },
+   "red_country": "ALG",
+   "blue_country": "RSA"
   }
  ]
 }

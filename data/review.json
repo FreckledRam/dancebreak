@@ -826,5 +826,23 @@
   "stage": "1vs1 B-Girls Adult Top 8 KnockOut",
   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/South-East-Asian-Games-Phnom-Penh-Adult-Breaking-1-vs-1-B-Girls-59596",
   "reason": "page lists 8 battles, 0 have scores"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8105",
+  "event": "WDSF BfG Challenge Series Breaking - Tokyo 2022",
+  "date": "2022-11-19",
+  "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
+  "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-Challenge-Series-Tokyo-Adult-Breaking-1-vs-1-B-Boys-58889",
+  "reason": "page lists 16 battles, 0 have scores"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8105",
+  "event": "WDSF BfG Challenge Series Breaking - Tokyo 2022",
+  "date": "2022-11-19",
+  "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
+  "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-Challenge-Series-Tokyo-Adult-Breaking-1-vs-1-B-Girls-58890",
+  "reason": "page lists 16 battles, 0 have scores"
  }
 ]
