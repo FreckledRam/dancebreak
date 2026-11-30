@@ -1,0 +1,42 @@
+{
+ "event": "APPLY PRESSURE PRRSENTS FLOORGANGZ 2V2 FOOTWORK LOS ANGELES QUALIFIER",
+ "source": "breakkonnect",
+ "date": "2024-03-30",
+ "year": 2024,
+ "url": "https://breakkonnect.com/event/2729",
+ "battles": [
+  {
+   "system": "PointsPerRound",
+   "red": "H",
+   "blue": "Create",
+   "winner": "Create",
+   "judges": [
+    "Profo Won"
+   ],
+   "cells": {
+    "event": "APPLY PRESSURE PRRSENTS FLOORGANGZ 2V2 FOOTWORK LOS ANGELES QUALIFIER",
+    "stage": "1vs1 1v1 Bboy/Bgirl Top 16 KnockOut",
+    "r1j1over": "10",
+    "r1j1redp": "0",
+    "r1j1blup": "10",
+    "breaker 1 (red)": "H",
+    "breaker 2 (blue)": "Create",
+    "winner": "Create",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "0",
+    "breaker 2 points": "10",
+    "judge 1 name": "Profo Won"
+   },
+   "id": "breakkonnect-2729-1151-17605",
+   "stage": "1vs1 1v1 Bboy/Bgirl Top 16 KnockOut",
+   "url": "https://breakkonnect.com/sparring/17605"
+  }
+ ]
+}

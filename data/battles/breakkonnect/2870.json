@@ -1,0 +1,141 @@
+{
+ "event": "Mi Chantli battle series",
+ "source": "breakkonnect",
+ "date": "2024-03-17",
+ "year": 2024,
+ "url": "https://breakkonnect.com/event/2870",
+ "battles": [
+  {
+   "system": "PointsPerRound",
+   "red": "Tone Tone",
+   "blue": "Luks",
+   "winner": "Luks",
+   "judges": [
+    "Mi Chantli"
+   ],
+   "cells": {
+    "event": "Mi Chantli battle series",
+    "stage": "1vs1 Breakin Top 8 KnockOut",
+    "r1j1over": "1.5",
+    "r1j1redp": "7",
+    "r1j1blup": "8.5",
+    "breaker 1 (red)": "Tone Tone",
+    "breaker 2 (blue)": "Luks",
+    "winner": "Luks",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "7",
+    "breaker 2 points": "8.5",
+    "judge 1 name": "Mi Chantli"
+   },
+   "id": "breakkonnect-2870-1221-21456",
+   "stage": "1vs1 Breakin Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/21456"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Danielson",
+   "blue": "Ismo",
+   "winner": "Danielson",
+   "judges": [
+    "Mi Chantli"
+   ],
+   "cells": {
+    "event": "Mi Chantli battle series",
+    "stage": "1vs1 Breakin Top 8 KnockOut",
+    "r1j1over": "-0.5",
+    "r1j1redp": "8",
+    "r1j1blup": "7.5",
+    "breaker 1 (red)": "Danielson",
+    "breaker 2 (blue)": "Ismo",
+    "winner": "Danielson",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "8",
+    "breaker 2 points": "7.5",
+    "judge 1 name": "Mi Chantli"
+   },
+   "id": "breakkonnect-2870-1221-21457",
+   "stage": "1vs1 Breakin Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/21457"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Bobby",
+   "blue": "Splash",
+   "winner": "Bobby",
+   "judges": [
+    "Mi Chantli"
+   ],
+   "cells": {
+    "event": "Mi Chantli battle series",
+    "stage": "1vs1 Breakin Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "9",
+    "r1j1blup": "8",
+    "breaker 1 (red)": "Bobby",
+    "breaker 2 (blue)": "Splash",
+    "winner": "Bobby",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "9",
+    "breaker 2 points": "8",
+    "judge 1 name": "Mi Chantli"
+   },
+   "id": "breakkonnect-2870-1221-21454",
+   "stage": "1vs1 Breakin Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/21454"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Chundun",
+   "blue": "B-boy Rosario",
+   "winner": "Chundun",
+   "judges": [
+    "Mi Chantli"
+   ],
+   "cells": {
+    "event": "Mi Chantli battle series",
+    "stage": "1vs1 Breakin Top 8 KnockOut",
+    "r1j1over": "-1.5",
+    "r1j1redp": "8.5",
+    "r1j1blup": "7",
+    "breaker 1 (red)": "Chundun",
+    "breaker 2 (blue)": "B-boy Rosario",
+    "winner": "Chundun",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "8.5",
+    "breaker 2 points": "7",
+    "judge 1 name": "Mi Chantli"
+   },
+   "id": "breakkonnect-2870-1221-21455",
+   "stage": "1vs1 Breakin Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/21455"
+  }
+ ]
+}

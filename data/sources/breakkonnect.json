@@ -2900,27 +2900,32 @@
  "2729": {
   "name": "APPLY PRESSURE PRRSENTS FLOORGANGZ 2V2 FOOTWORK LOS ANGELES QUALIFIER",
   "date": "2024-03-30",
-  "status": "pending"
+  "status": "collected",
+  "battles": 1
  },
  "2744": {
   "name": "Footprints Dance Retreat",
   "date": "2024-03-29",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2732": {
   "name": "The Masters Club",
   "date": "2024-03-23",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2876": {
   "name": "Who Runs the World BGIRL CYPHER QUEEN",
   "date": "2024-03-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2870": {
   "name": "Mi Chantli battle series",
   "date": "2024-03-17",
-  "status": "pending"
+  "status": "collected",
+  "battles": 4
  },
  "2845": {
   "name": "Get Down For Gaza",
