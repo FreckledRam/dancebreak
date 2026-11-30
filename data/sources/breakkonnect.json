@@ -3800,27 +3800,32 @@
  "2252": {
   "name": "Levels - YBC Phoenix Qualifier",
   "date": "2023-06-24",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2205": {
   "name": "Best Of The Best Vol. 3",
   "date": "2023-06-24",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2262": {
   "name": "Youth Breaking Championships Denver Qualifier",
   "date": "2023-06-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2221": {
   "name": "Justice 4 All Juneteenth Jam Vol.3!",
   "date": "2023-06-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2213": {
   "name": "Battle of the boroughs",
   "date": "2023-06-17",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "2279": {
   "name": "Friday Night Frowdown: absynthe’s Dirty 30th",
