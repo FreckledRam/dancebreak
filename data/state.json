@@ -4,13 +4,13 @@
    "name": "And8",
    "url": "https://and8.dance/en/stats",
    "status": "broken",
-   "last_checked": "2026-11-30T17:09:40Z",
+   "last_checked": "2026-11-30T17:11:32Z",
    "last_changed": "2026-11-30T17:05:54Z",
    "newest_event": "Breaking K Series - 2026 Final",
    "newest_date": "2026-11-29",
-   "note": "Run cancelled: error scraping event: Austrian Breaking Championships 2021. The site did not respond. Nothing from this run was saved.",
+   "note": "Run cancelled: error scraping event: Austrian Breaking Championships 2021. The site did not respond. Nothing from this run was saved. This event has now been set aside so the next run can carry on without it.",
    "events_seen": 538,
-   "events_pending": 49,
+   "events_pending": 48,
    "detail": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/3630/364/?data=1&x=615&y=175&w=1225&type="
   },
   "wdsf": {

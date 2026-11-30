@@ -529,5 +529,14 @@
   "stage": "1vs1 B-Girl Top 4 Knock-Out",
   "url": "https://and8.dance/en/stats/reports/3927/1034/?data=1&x=980&y=400&w=1225&type=r",
   "reason": "SashaFox vs Emma: no export column for r5j1arti, r5j1inte, r5j1over, r5j1phys"
+ },
+ {
+  "source": "and8",
+  "event_id": "3630",
+  "event": "Austrian Breaking Championships 2021",
+  "date": "2021-06-05",
+  "stage": "",
+  "url": "https://and8.dance/en/stats/reports/3630",
+  "reason": "set aside after 3 failed attempts. The site did not respond."
  }
 ]

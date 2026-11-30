@@ -2481,9 +2481,9 @@
  "3630": {
   "name": "Austrian Breaking Championships 2021",
   "date": "2021-06-05",
-  "status": "failed",
+  "status": "skipped",
   "error": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/3630/364/?data=1&x=615&y=175&w=1225&type=",
-  "attempts": 2
+  "attempts": 3
  },
  "3670": {
   "name": "German Breaking Championship 2021",
