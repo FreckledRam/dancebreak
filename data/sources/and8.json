@@ -1764,7 +1764,8 @@
  "4165": {
   "name": "Outbreak Europe 2023 - 20th anniversary",
   "date": "2023-07-27",
-  "status": "pending"
+  "status": "collected",
+  "battles": 76
  },
  "4459": {
   "name": "Campionato Italiano di Categoria Breaking FIDS",
@@ -1779,7 +1780,8 @@
  "4431": {
   "name": "Munich Mash Streetdance Battles",
   "date": "2023-06-30",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4444": {
   "name": "JDSF Breaking Block Battle Series 2023 – Kansai",
@@ -1804,7 +1806,8 @@
  "4280": {
   "name": "Find your Flow",
   "date": "2023-06-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4419": {
   "name": "Norwegian Championships - Breaking & Hip Hop 2023",
@@ -1929,7 +1932,8 @@
  "4315": {
   "name": "Groove Session Kids (Kids Battle)",
   "date": "2023-03-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4320": {
   "name": "No Limits Battle 2",
@@ -1989,7 +1993,8 @@
  "4182": {
   "name": "Winter Sparks Jam 2022",
   "date": "2022-12-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4252": {
   "name": "Coupe de France Breaking 1vs1",

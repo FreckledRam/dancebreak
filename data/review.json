@@ -421,5 +421,14 @@
   "stage": "1vs1 Breaking Kids Top 8 KnockOut",
   "url": "https://and8.dance/en/stats/reports/4478/1826/?data=1&x=465&y=360&w=1225&type=r",
   "reason": "Breakin F vs Collin: no export column for r4j1over, r4j2over, r4j3over"
+ },
+ {
+  "source": "and8",
+  "event_id": "4315",
+  "event": "Groove Session Kids (Kids Battle)",
+  "date": "2023-03-12",
+  "stage": "1vs1 Kids (-11years) Top 8 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4315/1568/r/",
+  "reason": "no battles found"
  }
 ]
