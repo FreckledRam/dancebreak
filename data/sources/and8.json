@@ -3095,7 +3095,7 @@
   "date": "2015-09-26",
   "status": "failed",
   "error": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/191/21/?data=1&x=615&y=615&w=1225&type=",
-  "attempts": 1
+  "attempts": 2
  },
  "176": {
   "name": "BOTY Germany",
