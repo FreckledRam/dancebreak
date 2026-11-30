@@ -1,0 +1,240 @@
+{
+ "event": "NYC Kids Breaking League YBC Qualifier",
+ "source": "breakkonnect",
+ "date": "2023-05-20",
+ "year": 2023,
+ "url": "https://breakkonnect.com/event/2227",
+ "battles": [
+  {
+   "system": "PointsPerRound",
+   "red": "KidBreak",
+   "blue": "Rinto",
+   "winner": "KidBreak",
+   "judges": [
+    "Felix El Oso"
+   ],
+   "cells": {
+    "event": "NYC Kids Breaking League YBC Qualifier",
+    "stage": "1vs1 Youth Battle Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "breaker 1 (red)": "KidBreak",
+    "breaker 2 (blue)": "Rinto",
+    "winner": "KidBreak",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "9",
+    "judge 1 name": "Felix El Oso"
+   },
+   "id": "breakkonnect-2227-781-4359",
+   "stage": "1vs1 Youth Battle Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/4359"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Rinto",
+   "blue": "BgirlNikkiV",
+   "winner": "Rinto",
+   "judges": [
+    "Felix El Oso"
+   ],
+   "cells": {
+    "event": "NYC Kids Breaking League YBC Qualifier",
+    "stage": "1vs1 Youth Battle Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "breaker 1 (red)": "Rinto",
+    "breaker 2 (blue)": "BgirlNikkiV",
+    "winner": "Rinto",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "9",
+    "judge 1 name": "Felix El Oso"
+   },
+   "id": "breakkonnect-2227-781-4358",
+   "stage": "1vs1 Youth Battle Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/4358"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Krazy",
+   "blue": "KidBreak",
+   "winner": "KidBreak",
+   "judges": [
+    "Felix El Oso"
+   ],
+   "cells": {
+    "event": "NYC Kids Breaking League YBC Qualifier",
+    "stage": "1vs1 Youth Battle Top 8 KnockOut",
+    "r1j1over": "1",
+    "r1j1redp": "9",
+    "r1j1blup": "10",
+    "breaker 1 (red)": "Krazy",
+    "breaker 2 (blue)": "KidBreak",
+    "winner": "KidBreak",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "9",
+    "breaker 2 points": "10",
+    "judge 1 name": "Felix El Oso"
+   },
+   "id": "breakkonnect-2227-781-4357",
+   "stage": "1vs1 Youth Battle Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/4357"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Rinto",
+   "blue": "BBoy Siracha",
+   "winner": "Rinto",
+   "judges": [
+    "Felix El Oso"
+   ],
+   "cells": {
+    "event": "NYC Kids Breaking League YBC Qualifier",
+    "stage": "1vs1 Youth Battle Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "breaker 1 (red)": "Rinto",
+    "breaker 2 (blue)": "BBoy Siracha",
+    "winner": "Rinto",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "9",
+    "judge 1 name": "Felix El Oso"
+   },
+   "id": "breakkonnect-2227-781-4355",
+   "stage": "1vs1 Youth Battle Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/4355"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "BgirlNikkiV",
+   "blue": "DISRUPTER",
+   "winner": "BgirlNikkiV",
+   "judges": [
+    "Felix El Oso"
+   ],
+   "cells": {
+    "event": "NYC Kids Breaking League YBC Qualifier",
+    "stage": "1vs1 Youth Battle Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "breaker 1 (red)": "BgirlNikkiV",
+    "breaker 2 (blue)": "DISRUPTER",
+    "winner": "BgirlNikkiV",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "9",
+    "judge 1 name": "Felix El Oso"
+   },
+   "id": "breakkonnect-2227-781-4356",
+   "stage": "1vs1 Youth Battle Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/4356"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Krazy",
+   "blue": "Cyndia",
+   "winner": "Krazy",
+   "judges": [
+    "Felix El Oso"
+   ],
+   "cells": {
+    "event": "NYC Kids Breaking League YBC Qualifier",
+    "stage": "1vs1 Youth Battle Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "breaker 1 (red)": "Krazy",
+    "breaker 2 (blue)": "Cyndia",
+    "winner": "Krazy",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "9",
+    "judge 1 name": "Felix El Oso"
+   },
+   "id": "breakkonnect-2227-781-4353",
+   "stage": "1vs1 Youth Battle Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/4353"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "KidBreak",
+   "blue": "YuGi",
+   "winner": "KidBreak",
+   "judges": [
+    "Felix El Oso"
+   ],
+   "cells": {
+    "event": "NYC Kids Breaking League YBC Qualifier",
+    "stage": "1vs1 Youth Battle Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "breaker 1 (red)": "KidBreak",
+    "breaker 2 (blue)": "YuGi",
+    "winner": "KidBreak",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "9",
+    "judge 1 name": "Felix El Oso"
+   },
+   "id": "breakkonnect-2227-781-4354",
+   "stage": "1vs1 Youth Battle Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/4354"
+  }
+ ]
+}
