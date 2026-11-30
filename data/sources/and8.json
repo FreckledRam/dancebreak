@@ -1237,27 +1237,32 @@
  "4754": {
   "name": "Streetdance Battle Series Upper Austria – Vol. 2",
   "date": "2024-07-06",
-  "status": "pending"
+  "status": "collected",
+  "battles": 31
  },
  "4677": {
   "name": "Barrio Jam 2024",
   "date": "2024-06-29",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4602": {
   "name": "Find Your Flow Festival 2024",
   "date": "2024-06-28",
-  "status": "pending"
+  "status": "collected",
+  "battles": 3
  },
  "4766": {
   "name": "NBL Kick-Off - Utrecht 2024",
   "date": "2024-06-16",
-  "status": "pending"
+  "status": "collected",
+  "battles": 18
  },
  "4546": {
   "name": "the movement arena 2024",
   "date": "2024-06-15",
-  "status": "pending"
+  "status": "collected",
+  "battles": 24
  },
  "4763": {
   "name": "Selection Competition for World Youth Breaking Championships",
