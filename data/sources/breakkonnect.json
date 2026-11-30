@@ -1220,27 +1220,32 @@
  "3965": {
   "name": "Massive Monkees Day 2025",
   "date": "2025-05-24",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3905": {
   "name": "Out For Fame USA Qualifier",
   "date": "2025-05-18",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3926": {
   "name": "Break TO @ STC 2025",
   "date": "2025-05-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4070": {
   "name": "Bless the Floor",
   "date": "2025-05-10",
-  "status": "pending"
+  "status": "collected",
+  "battles": 7
  },
  "4043": {
   "name": "\"SHOW DOWN\" PRESENTED BY UCSD BODYROCK",
   "date": "2025-05-10",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3994": {
   "name": "AAU BREAKING BAY AREA NOR CAL BREAK LEAGUE FINAL EVENT 3 | VIBE DANCE STUDIO",
