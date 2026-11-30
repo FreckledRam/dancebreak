@@ -2965,7 +2965,8 @@
  "1675": {
   "name": "Flavourama 2017",
   "date": "2017-10-06",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1800": {
   "name": "YOG Continental Qualifier USA",
@@ -2987,12 +2988,14 @@
  "978": {
   "name": "Express Your Style 2017",
   "date": "2017-05-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "898": {
   "name": "the dance",
   "date": "2017-05-20",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "777": {
   "name": "Austrian Hip Hop Championshop 2017",
@@ -3027,7 +3030,8 @@
  "707": {
   "name": "Freestyle Session",
   "date": "2016-11-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "286": {
   "name": "Silverback Open Championship 2016",
@@ -3049,7 +3053,8 @@
  "391": {
   "name": "World Afro Dance 2016",
   "date": "2016-05-13",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "375": {
   "name": "the dance",
