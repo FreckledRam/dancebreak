@@ -2284,17 +2284,20 @@
  "3894": {
   "name": "World Kidz Breaking Championship - Get Together - Dance festival",
   "date": "2022-06-03",
-  "status": "pending"
+  "status": "collected",
+  "battles": 46
  },
  "3973": {
   "name": "Turkish Breaking Championship 2022",
   "date": "2022-05-29",
-  "status": "pending"
+  "status": "collected",
+  "battles": 36
  },
  "3807": {
   "name": "True School Battle 2022",
   "date": "2022-05-28",
-  "status": "pending"
+  "status": "collected",
+  "battles": 20
  },
  "3898": {
   "name": "FISE Montpellier 2022 - WDSF Breaking for Gold World Series",
@@ -2304,12 +2307,14 @@
  "3819": {
   "name": "Belgian Breaking Champs fueled by Jack & Jones",
   "date": "2022-05-21",
-  "status": "pending"
+  "status": "collected",
+  "battles": 32
  },
  "3910": {
   "name": "Norwegian Breaking & Hip Hop League VOL 1",
   "date": "2022-05-21",
-  "status": "pending"
+  "status": "collected",
+  "battles": 9
  },
  "3951": {
   "name": "Le Championnat Breaking Québec",
