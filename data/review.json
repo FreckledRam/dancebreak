@@ -664,5 +664,14 @@
   "stage": "",
   "url": "https://and8.dance/en/stats/reports/187",
   "reason": "set aside after 3 failed attempts. The site did not respond."
+ },
+ {
+  "source": "and8",
+  "event_id": "204",
+  "event": "Back to the Roots Battle 2015",
+  "date": "2015-10-03",
+  "stage": "",
+  "url": "https://and8.dance/en/stats/reports/204",
+  "reason": "set aside after 3 failed attempts. The site did not respond."
  }
 ]

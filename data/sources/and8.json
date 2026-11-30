@@ -3086,9 +3086,9 @@
  "204": {
   "name": "Back to the Roots Battle 2015",
   "date": "2015-10-03",
-  "status": "failed",
+  "status": "skipped",
   "error": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/204/23/?data=1&x=615&y=175&w=1225&type=",
-  "attempts": 2
+  "attempts": 3
  },
  "191": {
   "name": "BOTY Central Europe",
