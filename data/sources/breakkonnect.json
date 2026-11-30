@@ -2270,27 +2270,32 @@
  "3186": {
   "name": "Bastrop Baila and Beats",
   "date": "2024-08-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3148": {
   "name": "Rhyme Fest",
   "date": "2024-08-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3017": {
   "name": "Jersey Fresh Jam",
   "date": "2024-08-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2824": {
   "name": "Break Loose 2",
   "date": "2024-08-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3282": {
   "name": "Profo Won Footwork Fundementals",
   "date": "2024-08-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3302": {
   "name": "The Elements Jam: 1AM Crew Art Show",
