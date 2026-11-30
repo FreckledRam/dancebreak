@@ -3890,27 +3890,32 @@
  "2109": {
   "name": "The Solution",
   "date": "2023-05-07",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2215": {
   "name": "Top Notch",
   "date": "2023-04-29",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2188": {
   "name": "Princeton Battlegrounds",
   "date": "2023-04-23",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2193": {
   "name": "Styles Upon Styles",
   "date": "2023-04-22",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2194": {
   "name": "Forever Rising",
   "date": "2023-04-15",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2154": {
   "name": "RUthless XI",
