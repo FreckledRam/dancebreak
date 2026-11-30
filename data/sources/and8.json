@@ -1063,27 +1063,32 @@
  "4884": {
   "name": "Le Mondial du Breaking Vol 2",
   "date": "2024-11-02",
-  "status": "pending"
+  "status": "collected",
+  "battles": 13
  },
  "4904": {
   "name": "Ultimate Battle",
   "date": "2024-10-27",
-  "status": "pending"
+  "status": "collected",
+  "battles": 6
  },
  "4897": {
   "name": "ISF GYMNASIADE BAHRAIN",
   "date": "2024-10-26",
-  "status": "pending"
+  "status": "collected",
+  "battles": 12
  },
  "4792": {
   "name": "FUJIFILM INSTAX Undisputed Sao Paulo",
   "date": "2024-10-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4853": {
   "name": "NBL Den Haag 2024",
   "date": "2024-10-19",
-  "status": "pending"
+  "status": "collected",
+  "battles": 22
  },
  "4871": {
   "name": "JDSF Breaking Block Battle Series 2024 – Kyushu-Okinawa",
