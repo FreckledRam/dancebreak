@@ -1430,27 +1430,32 @@
  "3931": {
   "name": "Roast the Rhythm",
   "date": "2025-04-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3912": {
   "name": "Take It Personal",
   "date": "2025-04-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3911": {
   "name": "Twin Cities League Event 3",
   "date": "2025-04-05",
-  "status": "pending"
+  "status": "collected",
+  "battles": 13
  },
  "3849": {
   "name": "Planet of The Breaks",
   "date": "2025-04-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3827": {
   "name": "RMT Breaking League Event One",
   "date": "2025-04-05",
-  "status": "pending"
+  "status": "collected",
+  "battles": 6
  },
  "3820": {
   "name": "Master the Art 16",

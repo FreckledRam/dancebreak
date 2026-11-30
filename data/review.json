@@ -1186,5 +1186,14 @@
   "stage": "1vs1 Division 1: Elite Top 8 KnockOut",
   "url": "https://breakkonnect.com/battle/1919/brackets",
   "reason": "7 battles decided, 6 have judge scores"
+ },
+ {
+  "source": "breakkonnect",
+  "event_id": "3911",
+  "event": "Twin Cities League Event 3",
+  "date": "2025-04-05",
+  "stage": "1vs1 D2 Top 8 KnockOut",
+  "url": "https://breakkonnect.com/battle/1885/brackets",
+  "reason": "7 battles decided, 6 have judge scores"
  }
 ]
