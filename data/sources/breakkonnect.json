@@ -1400,27 +1400,32 @@
  "3937": {
   "name": "Salt lake breaking league Event 3.",
   "date": "2025-04-12",
-  "status": "pending"
+  "status": "collected",
+  "battles": 2
  },
  "3760": {
   "name": "The Cool Out",
   "date": "2025-04-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3951": {
   "name": "Boogaloo",
   "date": "2025-04-06",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3856": {
   "name": "AAU - TRISTATE Breaking League - Event 3",
   "date": "2025-04-06",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3807": {
   "name": "Down South Breaking League (Event 2)",
   "date": "2025-04-06",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3931": {
   "name": "Roast the Rhythm",
