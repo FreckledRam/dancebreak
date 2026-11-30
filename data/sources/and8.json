@@ -1495,27 +1495,32 @@
  "4620": {
   "name": "Hip Hop Slam & DTV Ranking Battle 2024",
   "date": "2024-02-03",
-  "status": "pending"
+  "status": "collected",
+  "battles": 64
  },
  "4627": {
   "name": "Rock Harder",
   "date": "2024-02-03",
-  "status": "pending"
+  "status": "collected",
+  "battles": 17
  },
  "4390": {
   "name": "BadenBreaks 2024",
   "date": "2024-01-27",
-  "status": "pending"
+  "status": "collected",
+  "battles": 56
  },
  "4618": {
   "name": "JDSF Breaking Japan Open",
   "date": "2024-01-06",
-  "status": "pending"
+  "status": "collected",
+  "battles": 32
  },
  "4251": {
   "name": "World Kidz Breaking Championship Switzerland Qualifier",
   "date": "2023-12-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4535": {
   "name": "Juste Debout Gold",

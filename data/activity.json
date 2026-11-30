@@ -1,5 +1,14 @@
 [
  {
+  "time": "2026-11-30T16:04:16Z",
+  "kind": "check",
+  "source": "and8",
+  "text": "571 events listed, collected 169 battles from 4 events, 159 waiting.",
+  "battles": 169,
+  "events": 4,
+  "run": "2026-11-30T14:45:43Z"
+ },
+ {
   "time": "2026-11-30T16:00:03Z",
   "kind": "check",
   "source": "and8",

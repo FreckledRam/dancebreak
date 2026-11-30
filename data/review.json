@@ -394,5 +394,14 @@
   "stage": "1vs1 B-Girls starija mladež B (youth) Top 0 KnockOut",
   "url": "https://and8.dance/en/stats/reports/4734/2391/r/",
   "reason": "bracket layout not mapped for 'Top 0 KnockOut'"
+ },
+ {
+  "source": "and8",
+  "event_id": "4251",
+  "event": "World Kidz Breaking Championship Switzerland Qualifier",
+  "date": "2023-12-16",
+  "stage": "1vs1 Breaking Kids Top 16 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4251/1377/r/",
+  "reason": "no battles found"
  }
 ]
