@@ -511,5 +511,14 @@
   "stage": "1vs1 Breaking Junior > 12y Top 4 Knock-Out",
   "url": "https://and8.dance/en/stats/reports/3912/1052/r/",
   "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "3780",
+  "event": "Austrian Breaking Cup 2022",
+  "date": "2022-03-26",
+  "stage": "",
+  "url": "https://and8.dance/en/stats/reports/3780",
+  "reason": "set aside after 3 failed attempts. The site did not respond."
  }
 ]
