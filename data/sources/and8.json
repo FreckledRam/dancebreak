@@ -3059,7 +3059,8 @@
  "375": {
   "name": "the dance",
   "date": "2016-04-30",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "187": {
   "name": "Dance & Style Battle",
@@ -3071,12 +3072,14 @@
  "374": {
   "name": "Castle Rock Battle",
   "date": "2016-03-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "186": {
   "name": "Eve Dance 2015",
   "date": "2015-12-26",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "276": {
   "name": "Silverback Open Championships 2015",
@@ -3100,12 +3103,14 @@
  "176": {
   "name": "BOTY Germany",
   "date": "2015-09-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "178": {
   "name": "8 Kingdoms",
   "date": "2015-07-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "177": {
   "name": "Mini Industry",

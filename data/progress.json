@@ -4,11 +4,11 @@
  "current": "and8",
  "sources": {
   "and8": {
-   "todo": 5,
+   "todo": 1,
    "done": 0,
-   "started": "2026-11-30T18:10:49Z",
-   "eta_seconds": 225
+   "started": "2026-11-30T18:11:03Z",
+   "eta_seconds": 45
   }
  },
- "updated": "2026-11-30T18:10:49Z"
+ "updated": "2026-11-30T18:11:03Z"
 }
