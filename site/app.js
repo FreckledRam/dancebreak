@@ -43,17 +43,18 @@ function orderWords(kind) {
 }
 
 // ---- tabs
-const TABS = ['sources', 'breakers', 'judges', 'events', 'video', 'news', 'home'];
+const TABS = ['sources', 'explore', 'breakers', 'judges', 'person', 'video', 'news', 'home'];
 const VIEW_OF = { systems: 'judges', review: 'sources', dataset: 'sources' };
 function showTab() {
   // Systems is a view inside the Judges tab; Dataset and Null are views inside Data health. Each has its own address.
-  const hash = location.hash.slice(1);
+  // A profile's address carries the person and the role: #person/<key>/<role>. Events is now part of Explore.
+  const [first, , role] = location.hash.slice(1).split('/'), hash = first === 'events' ? 'explore' : first;
   const tab = VIEW_OF[hash] || (TABS.includes(hash) ? hash : 'home'), view = VIEW_OF[hash] ? hash : tab;
   document.body.dataset.tab = tab;
   document.querySelectorAll(`#${tab} .view`).forEach((v) => { v.hidden = v.dataset.view !== view; });
   document.querySelectorAll(`#${tab} .twin a`).forEach((a) => a.classList.toggle('on', a.dataset.view === view));
   document.querySelectorAll('main section').forEach((s) => { s.hidden = s.id !== tab; });
-  document.querySelectorAll('nav a.tab').forEach((a) => a.classList.toggle('on', a.hash === '#' + tab));
+  document.querySelectorAll('nav a.tab').forEach((a) => a.classList.toggle('on', a.hash === '#' + (tab !== 'person' ? tab : role === 'judge' ? 'judges' : 'breakers')));
   window.closeNavMenus?.();
   moveGlass();
   // the tab bar must not move under the pointer: stay where we are, unless we are further down than the new tab's top
@@ -374,8 +375,9 @@ function setupDataset(data) {
   DATA = data;
   const C = Object.fromEntries(data.cols.map((c, i) => [c, i]));
   // the date as two columns: the year, and the month and day (MM-DD) where the event has a full date
-  data.cols.push('md'); C.md = data.cols.length - 1;
-  data.rows.forEach((r) => r.push(r[C.date] ? r[C.date].slice(5) : ''));
+  // and the row's place in the file, which is how the score files name a battle
+  data.cols.push('md', 'n'); C.md = data.cols.length - 2; C.n = data.cols.length - 1;
+  data.rows.forEach((r, i) => r.push(r[C.date] ? r[C.date].slice(5) : '', i));
   DATA.C = C;
   // default order: newest event first; an event's battles keep their order, and year-only events sit with their year
   const when = (r) => r[C.date] || (r[C.year] ? String(r[C.year]) : '');
@@ -616,7 +618,6 @@ function draw() {
 }
 
 $('#battles tbody').addEventListener('click', async (e) => {
-  if (e.target.dataset.act === 'raw') { e.target.closest('td').querySelector('.raw').hidden ^= true; return; }
   if (e.target.closest('a') || e.target.closest('tr.detail')) return;
   const tr = e.target.closest('tr.row');
   if (!tr) return;
@@ -628,7 +629,7 @@ $('#battles tbody').addEventListener('click', async (e) => {
   document.querySelectorAll('#battles tr.open').forEach((r) => r.classList.remove('open'));
   const detail = document.createElement('tr');
   detail.className = 'detail';
-  detail.innerHTML = `<td colspan="9">${battleDetail(eventCache[file].battles[tr.dataset.i], tr.dataset)}</td>`;
+  detail.innerHTML = `<td colspan="9">${battleGrid(eventCache[file].battles[tr.dataset.i], tr.dataset)}</td>`;
   tr.classList.add('open');
   tr.after(detail);
 });
@@ -646,32 +647,6 @@ function scoreCells(b) {
 }
 const roundName = (r) => (r === '0' ? 'Votes' : r === 'tie' ? 'Tiebreaker' : 'Round ' + r);
 const roundOrder = (rounds) => Object.keys(rounds).sort((a, c) => (a === 'tie') - (c === 'tie') || a - c);
-
-// Each judge's overall call per round as a bar: left of centre for red, right for blue.
-// Scored systems use the size of the margin; vote-only systems get a full-length bar.
-function battleDetail(b, keys = {}) {
-  const judge = (j) => { const n = b.judges[j - 1]; return n ? `<a class="plink" data-judge="${esc(n)}" title="Open this judge">${esc(n)}</a>` : 'Judge ' + j; };
-  const breaker = (name, k) => (k ? `<a class="plink" data-breaker="${esc(k)}" title="Open this breaker">${esc(name)}</a>` : esc(name));
-  const rounds = scoreCells(b), order = roundOrder(rounds);
-  if (!order.length) return '<span class="muted">No judge-level scores recorded.</span>';
-  const overall = (cell) => cell.over ?? cell.vote;
-  const numbers = order.flatMap((r) => Object.values(rounds[r]).map(overall)).filter((v) => v !== undefined && !isNaN(v)).map((v) => Math.abs(v));
-  const max = Math.max(...numbers, 0.0001);
-  const bar = (v) => {
-    if (v === undefined || v === '') return ['', '<span class="muted">-</span>'];
-    if (isNaN(v)) return [v === 'red' ? 'red' : v === 'blue' ? 'blue' : '', v === 'tie' ? 'tie' : '', 50];
-    return [+v < 0 ? 'red' : +v > 0 ? 'blue' : '', String(Math.abs(+v)), (50 * Math.abs(+v)) / max];
-  };
-  const blocks = order.map((r) => `<div><h4>${roundName(r)}</h4><table>${Object.keys(rounds[r]).sort((a, c) => a - c).map((j) => {
-    const [side, text, width] = bar(overall(rounds[r][j]));
-    return `<tr><td>${judge(j)}</td><td class="w"><span class="div ${side}"><i style="width:${width || 0}%"></i></span></td><td class="num">${text}</td></tr>`;
-  }).join('')}</table></div>`).join('');
-  const link = (b.url ? ` · <a href="${esc(b.url)}" target="_blank" rel="noopener">Source page</a>` : '')
-    + (b.video ? ` · <a href="${esc(b.video)}" target="_blank" rel="noopener">Watch the battle</a>` : '');
-  return `<div class="rounds">${blocks}</div>
-    <p class="key"><i style="background:var(--red)"></i>${breaker(b.red, keys.rk)}<i style="background:var(--blue)"></i>${breaker(b.blue, keys.bk)} · <a data-act="raw">All scores as numbers</a>${link}</p>
-    <div class="raw" hidden>${scoreTables(rounds, b)}</div>`;
-}
 
 // the same battle as plain numbers, one table per round
 function scoreTables(rounds, b) {
@@ -748,4 +723,4 @@ Promise.all([get('data/status.json'), Promise.resolve([])]).then(([s, a]) => {
   setInterval(() => STATUS && renderStatus(STATUS, ACTIVITY), 15000);   // keep countdowns and the bar moving
 });
 get('data/review.json').then((items) => { REVIEW = items; renderReview(); });
-get('data/battles.json').then(setupDataset);
+const BATTLES_READY = get('data/battles.json').then(setupDataset);

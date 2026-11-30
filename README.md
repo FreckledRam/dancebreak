@@ -50,6 +50,7 @@ pipeline/
   check.py                        The scheduled run: find new events, collect them, all or nothing
   store.py                        Reading the dataset and writing the TSV exports
   analytics.py                    Rankings, judge and system stats, from the dataset
+  explore.py                      Per-battle facts and score files behind the Explore and profile pages
   build_site.py                   Turns data/ into site/data/ (the files the site loads)
   state.py, http.py               Scraper status and run log; polite, cached web requests
   seed.py, videos.py              One-time imports from the original collection
@@ -222,8 +223,8 @@ git diff --stat data     # see what it would add; `git checkout data` to throw i
 ## Working on the site
 
 Plain HTML, CSS and JavaScript in `site/`, no framework and no build step. `index.html` holds every tab;
-`app.js` runs the Scrapers, Dataset and Null pages, `analytics.js` the Breakers, Judges, Events and Systems
-tables, `export.js` downloads, `news.js` and `home.js` their tabs, `nav.js` the header and search.
+`app.js` runs the Scrapers, Dataset and Null pages, `analytics.js` the Breakers, Judges and Systems tables,
+`explore.js` the Explore page, the profiles and the grid shown for one battle, `export.js` downloads, `news.js` and `home.js` their tabs, `nav.js` the header and search.
 
 ```bash
 uv sync
@@ -231,6 +232,12 @@ uv run pytest                                  # scraper tests and data checks
 uv run python -m pipeline.build_site           # data/ -> site/data/
 python3 -m http.server -d site 8000            # then open http://localhost:8000
 ```
+
+**Explore and profiles.** Both use one set of filters and statistics in `site/explore.js`. To add a filter, add
+an entry to `PICKS` there; if it needs a new fact about each battle, work it out in `pipeline/explore.py`
+(`facts` and `COLS`), where input sets, inputs and "decided early" are also defined. Judges' scores are in
+`site/data/scores/<system>.json` and load only when a page needs them, so the first load stays small.
+"Bracket" is the size of the whole bracket: the sources do not say which round of it a battle was.
 
 `pages.yml` refuses to publish if any script fails `node --check` or a data file is not readable.
 

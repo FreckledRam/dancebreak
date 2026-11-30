@@ -11,9 +11,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
 <script>
   // always load the newest styles and script instead of a copy the browser saved earlier
-  document.write('<link rel="stylesheet" href="style.css?v=' + Date.now() + '"><link rel="stylesheet" href="home.css?v=' + Date.now() + '"><link rel="stylesheet" href="news.css?v=' + Date.now() + '"><link rel="stylesheet" href="video.css?v=' + Date.now() + '">');
+  document.write('<link rel="stylesheet" href="style.css?v=' + Date.now() + '"><link rel="stylesheet" href="home.css?v=' + Date.now() + '"><link rel="stylesheet" href="news.css?v=' + Date.now() + '"><link rel="stylesheet" href="video.css?v=' + Date.now() + '"><link rel="stylesheet" href="explore.css?v=' + Date.now() + '">');
 </script>
-<noscript><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="home.css"><link rel="stylesheet" href="news.css"><link rel="stylesheet" href="video.css"></noscript>
+<noscript><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="home.css"><link rel="stylesheet" href="news.css"><link rel="stylesheet" href="video.css"><link rel="stylesheet" href="explore.css"></noscript>
 </head>
 <body>
 <header>
@@ -28,10 +28,10 @@
       <a class="tab" href="#home">Home</a>
       <a class="tab" href="#news">News</a>
       <span class="sep" aria-hidden="true"></span>
-      <span class="nav-label">Explore</span>
+      <span class="nav-label">Data</span>
+      <a class="tab c-events" href="#explore">Explore</a>
       <a class="tab c-breakers" href="#breakers">Breakers</a>
       <a class="tab c-judges" href="#judges">Judges</a>
-      <a class="tab c-events" href="#events">Events</a>
       <a class="tab" href="#video">Video analysis</a>
     </div>
     <div class="nav-side">
@@ -153,7 +153,7 @@
         <a class="rv" href="#dataset"><b>Dataset</b><span>Every battle. Search, sort, filter, open one to see each judge's score, download as CSV.</span></a>
         <a class="rv c-breakers" href="#breakers"><b>Breakers</b><span>An Elo rating for every breaker, from every recorded 1 vs 1 battle.</span></a>
         <a class="rv c-judges" href="#judges"><b>Judges and systems</b><span>How often each judge sides with the panel, and how each judging system behaves.</span></a>
-        <a class="rv c-events" href="#events"><b>Events</b><span>Every event: its size, the strength of its field, and how closely it was judged.</span></a>
+        <a class="rv c-events" href="#explore"><b>Explore</b><span>Filter every event and battle, open one to see each judge's score, and compare dates.</span></a>
         <a class="rv" href="#news"><b>News</b><span>Upcoming events around the world and the latest headlines.</span></a>
         <a class="rv" href="#sources"><b>Scraper status</b><span>Whether today's collection ran, and what it added.</span></a>
         <a class="rv" href="#review"><b>Null</b><span>What is missing from the data, and why.</span></a>
@@ -242,7 +242,7 @@
 
   <section id="breakers" hidden>
     <h1 class="c-breakers">Breaker rankings</h1>
-    <p class="sub">Elo rating from every recorded 1 vs 1 battle. A breaker is ranked after 5 battles. Click a breaker for their history.</p>
+    <p class="sub">Elo rating from every recorded 1 vs 1 battle. A breaker is ranked after 5 battles. Click a breaker for their profile.</p>
     <div class="filters">
       <input id="bq" type="search" placeholder="Search breaker" autocomplete="off">
       <div class="seg" id="bdiv" role="group" aria-label="Division">
@@ -257,7 +257,7 @@
   <section id="judges" hidden>
     <h1 class="twin"><i class="nav-glass" aria-hidden="true"></i><a href="#judges" data-view="judges">Judges</a><a href="#systems" data-view="systems">Systems</a></h1>
     <div class="view" data-view="judges">
-      <p class="sub">How each judge votes compared with the rest of the panel. Click a judge for the systems they have judged.</p>
+      <p class="sub">How each judge votes compared with the rest of the panel. Click a judge for their profile.</p>
       <div class="filters"><input id="jq" type="search" placeholder="Search judge" autocomplete="off"></div>
       <div class="scroll"><table id="judges-table" class="rank"></table></div>
       <div class="pager" id="judges-pager"></div>
@@ -271,18 +271,39 @@
     </div>
   </section>
 
-  <section id="events" hidden>
-    <h1 class="c-events">Events</h1>
-    <p class="sub">Every event in the dataset: how big it was, how strong the field, and how closely it was judged. Click an event for its winners and its panel.</p>
-    <div class="filters">
-      <input id="eq" type="search" placeholder="Search event" autocomplete="off">
-      <div class="seg" id="esrc" role="group" aria-label="Source">
-        <button data-v="" class="on">All</button><button data-v="and8">And8</button><button data-v="wdsf">WDSF</button><button data-v="breakkonnect">Break Konnect</button><button data-v="seed">Original</button>
-      </div>
-    </div>
+  <section id="explore" hidden>
+    <h1 class="c-events">Explore</h1>
+    <p class="sub" id="explore-count">Loading…</p>
+    <div id="explore-filters"></div>
     <div class="scroll"><table id="events-table" class="rank"></table></div>
     <div class="pager" id="events-pager"></div>
-    <p class="note">Field: the average Elo rating today of the eight highest-rated breakers who entered, shown when at least four are ranked. Unanimous: rounds where every judge picked the same side. One-vote: rounds decided by a single judge.</p>
+    <div class="filters stats-tools">
+      <button id="compare-toggle">Compare dates</button>
+      <span id="compare-dates" hidden>
+        <label>From<input type="date" name="from"></label>
+        <label>To<input type="date" name="to"></label>
+      </span>
+      <button id="stats-download">Download as</button>
+    </div>
+    <div class="stats" id="explore-stats"></div>
+  </section>
+
+  <section id="person" hidden>
+    <h1 id="person-name">Loading…</h1>
+    <div id="person-body">
+      <div class="filters"><div class="seg" id="person-role" role="group" aria-label="Role"></div></div>
+      <div id="person-elo"></div>
+      <div id="person-filters"></div>
+      <div class="filters stats-tools">
+        <label>Compare with<button id="person-other"></button></label>
+        <button id="person-download">Download as</button>
+      </div>
+      <div class="stats" id="person-stats"></div>
+      <div class="filters" id="person-battle-tools"><h2>Battles</h2></div>
+      <div class="scroll"><table id="person-battles" class="rank"></table></div>
+      <div class="pager" id="person-pager"></div>
+      <p class="note">People are matched by name. Two people who share a name, or a competitor and a judge with the same name, are shown as one.</p>
+    </div>
   </section>
 
 </main>
@@ -306,6 +327,6 @@
 <footer>
   <p>Data from <a href="https://and8.dance">And8</a>, <a href="https://www.worlddancesport.org">WDSF</a> and <a href="https://breakkonnect.com">Break Konnect</a>. <a id="repo" href="https://github.com/FreckledRam/dancebreak">Code and data on GitHub</a>.</p>
 </footer>
-<script>document.write('<script src="export.js?v=' + Date.now() + '"><\/script><script src="app.js?v=' + Date.now() + '"><\/script><script src="analytics.js?v=' + Date.now() + '"><\/script><script src="home.js?v=' + Date.now() + '"><\/script><script src="news.js?v=' + Date.now() + '"><\/script><script src="video.js?v=' + Date.now() + '"><\/script><script src="nav.js?v=' + Date.now() + '"><\/script>');</script>
+<script>document.write('<script src="export.js?v=' + Date.now() + '"><\/script><script src="app.js?v=' + Date.now() + '"><\/script><script src="analytics.js?v=' + Date.now() + '"><\/script><script src="explore.js?v=' + Date.now() + '"><\/script><script src="home.js?v=' + Date.now() + '"><\/script><script src="news.js?v=' + Date.now() + '"><\/script><script src="video.js?v=' + Date.now() + '"><\/script><script src="nav.js?v=' + Date.now() + '"><\/script>');</script>
 </body>
 </html>

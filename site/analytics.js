@@ -1,16 +1,19 @@
-// Breakers, Judges and Systems tabs: rankings and statistics computed by pipeline/analytics.py
+// Breakers, Judges and Systems tabs, and the table every page uses (rankTable): rankings and statistics computed by pipeline/analytics.py
 
 // A paged table that works like a spreadsheet. cols: [key, heading, {num, fmt, tip, csv}].
 // Clicking a heading opens a menu: put the column in order either way, and filter it (text that it
 // contains, or ticked groups of values). The rows left can be downloaded as CSV, Excel or PDF.
 // csv: [[heading, fn], ...] when a column should be written as different columns than it is shown.
+// onRow: the HTML of an opened row; onOpen(td, row) then fills it in. onPick(row): go somewhere instead of opening.
+// onView(rows): the rows left after the headings' filters, whenever they change.
 // outside: () => [[what, value], ...] for the search box and buttons above the table, which narrow the rows
 // before they get here; total: () => how many rows there are with none of that. Both are for the download prompt.
-function rankTable(el, pagerEl, cols, { pageSize = 50, onRow, sort, dir = -1, tools, file = 'table', title, outside, total } = {}) {
+function rankTable(el, pagerEl, cols, { pageSize = 50, onRow, onOpen, onPick, onView, sort, dir = -1, tools, file = 'table', title, outside, total } = {}) {
   let rows = [], page = 0, sortKey = sort, sortDir = dir, openKey = null, chosen = false;    // chosen: the visitor picked the order
   const filters = {};                 // column key -> { text } (contains) or { groups, on } (ticked groups of values)
   const blank = (v) => v === null || v === undefined || v === '';
-  const passes = (r) => Object.entries(filters).every(([k, f]) => {
+  const passes = (r, only) => Object.entries(filters).every(([k, f]) => {
+    if (only !== undefined && k !== only) return true;
     if (f.text !== undefined) return String(r[k] ?? '').toLowerCase().includes(f.text);
     return f.groups.some((g, i) => f.on.has(i) && g.has(r[k]));
   });
@@ -55,7 +58,7 @@ function rankTable(el, pagerEl, cols, { pageSize = 50, onRow, sort, dir = -1, to
     return out;
   }
   function view() {
-    const kept = Object.keys(filters).length ? rows.filter(passes) : rows;
+    const kept = Object.keys(filters).length ? rows.filter((r) => passes(r)) : rows;
     if (!sortKey) return kept;
     return [...kept].sort((a, b) => {
       const x = a[sortKey], y = b[sortKey];
@@ -69,8 +72,9 @@ function rankTable(el, pagerEl, cols, { pageSize = 50, onRow, sort, dir = -1, to
   bar.innerHTML = '<button data-act="clear" hidden>Clear filters</button><button data-act="save" class="save-as">Download as</button>';
   tools?.append(bar);
 
-  function draw() {
+  function draw(turning) {
     const sorted = view();
+    if (!turning) onView?.(sorted);
     const pages = Math.max(1, Math.ceil(sorted.length / pageSize));
     page = Math.min(page, pages - 1);
     el.innerHTML = `<thead><tr>${cols.map(([k, h, o = {}]) => `<th data-k="${k}" class="${o.num ? 'num' : ''} ${k in filters ? 'filtered' : ''}" ${o.tip ? `title="${esc(o.tip)}"` : ''}
@@ -107,10 +111,11 @@ function rankTable(el, pagerEl, cols, { pageSize = 50, onRow, sort, dir = -1, to
       make: () => ({ header: out.map(([h]) => h), rows: shown.map((r) => out.map(([, fn]) => fn(r) ?? '')) }),
     });
   }
+  function reset() { Object.keys(filters).forEach((k) => delete filters[k]); sortKey = sort; sortDir = dir; chosen = false; page = 0; }
   bar.addEventListener('click', (e) => {
     const act = e.target.dataset.act;
     if (act === 'save') download();
-    if (act === 'clear') { Object.keys(filters).forEach((k) => delete filters[k]); sortKey = sort; sortDir = dir; chosen = false; page = 0; draw(); }
+    if (act === 'clear') { reset(); draw(); }
   });
 
   // the heading menu, drawn in the same box the Dataset's headings use
@@ -168,7 +173,11 @@ function rankTable(el, pagerEl, cols, { pageSize = 50, onRow, sort, dir = -1, to
     const th = e.target.closest('th[data-k]');
     if (th) { e.stopPropagation(); openMenu(th); return; }
     const tr = e.target.closest('tr.row');
-    if (!tr || !onRow || e.target.closest('tr.detail') || e.target.closest('a')) return;
+    // a table can sit inside another table's opened row: only a detail of this table's own counts
+    const inside = e.target.closest('tr.detail');
+    if (!tr || (inside && el.contains(inside)) || e.target.closest('a')) return;
+    if (onPick) { onPick(rows.find((r) => String(r.k) === tr.dataset.key)); return; }
+    if (!onRow) return;
     toggle(tr);
   });
   function toggle(tr, keepOpen) {
@@ -184,10 +193,15 @@ function rankTable(el, pagerEl, cols, { pageSize = 50, onRow, sort, dir = -1, to
     detail.innerHTML = `<td colspan="${cols.length}">${onRow(row)}</td>`;
     tr.classList.add('open'); openKey = row.k;
     tr.after(detail);
+    onOpen?.(detail.firstChild, row);
   }
-  pagerEl?.addEventListener('click', (e) => { if (e.target.dataset.go) { page += +e.target.dataset.go; draw(); } });
+  pagerEl?.addEventListener('click', (e) => { if (e.target.dataset.go) { page += +e.target.dataset.go; draw(true); } });
   return {
     set(next) { rows = next; page = 0; openKey = null; draw(); },
+    applied,
+    clear: reset,               // the caller sets new rows next, which draws them
+    // would the headings' filters keep this row? skip: columns to ignore
+    keeps: (r, skip = []) => Object.keys(filters).every((k) => skip.includes(k) || passes(r, k)),
     // show one row's detail, wherever it is in the current order
     open(k) {
       const tr = [...el.querySelectorAll('tr.row')].find((r) => r.dataset.key === String(k));
@@ -237,75 +251,9 @@ document.addEventListener('mousemove', (e) => {
   tip.style.left = `${Math.min(box.width - 110, Math.max(0, (cx / W) * box.width - 50))}px`;
 });
 
-// a breaker's record, opponents and latest battles, worked out from the dataset rows already loaded
-function breakerDetail(b) {
-  if (!DATA) return '<span class="muted">Loading battles…</span>';
-  const C = DATA.C, mine = DATA.rows.filter((r) => (r[C.rk] === b.k || r[C.bk] === b.k) && r[C.system] !== UNCERTAIN);
-  const systems = {}, foes = {};
-  for (const r of mine) {
-    const red = r[C.rk] === b.k, me = red ? r[C.red] : r[C.blue], foe = red ? r[C.blue] : r[C.red];
-    const won = r[C.winner] === me, lost = r[C.winner] === foe;
-    const fk = red ? r[C.bk] : r[C.rk];
-    const s = (systems[r[C.system]] ??= { w: 0, l: 0 }), f = (foes[fk] ??= { k: fk, name: NAMES[fk] || foe, w: 0, l: 0 });
-    if (won) { s.w++; f.w++; } else if (lost) { s.l++; f.l++; }
-  }
-  const latest = [...mine].sort((a, c) => String(c[C.date] || c[C.year] || '').localeCompare(String(a[C.date] || a[C.year] || ''))).slice(0, 8);
-  const rivals = Object.values(foes).sort((a, c) => c.w + c.l - (a.w + a.l)).slice(0, 6);
-  return `${eloChart(b.hist)}
-  <div class="cols">
-    <div><h4>Record by system</h4><table>${Object.entries(systems).sort((a, c) => c[1].w + c[1].l - a[1].w - a[1].l).map(([s, v]) => `<tr><td><a class="plink" href="#systems">${esc(s)}</a></td><td class="num">${v.w}–${v.l}</td></tr>`).join('')}</table></div>
-    <div><h4>Most faced</h4><table>${rivals.map((f) => `<tr><td><a class="plink" data-breaker="${esc(f.k)}">${esc(f.name)}</a></td><td class="num">${f.w}–${f.l}</td></tr>`).join('')}</table></div>
-    <div class="wide"><h4>Latest battles</h4><table>${latest.map((r) => {
-      const red = r[C.rk] === b.k, me = red ? r[C.red] : r[C.blue], foe = red ? r[C.blue] : r[C.red];
-      const res = r[C.winner] === me ? 'Won' : r[C.winner] === foe ? 'Lost' : 'Tie';
-      return `<tr><td class="muted" style="white-space:nowrap">${r[C.year] || ''}</td><td class="muted" style="white-space:nowrap">${r[C.md] || ''}</td><td style="white-space:nowrap">${res} vs <a class="plink" data-breaker="${esc(red ? r[C.bk] : r[C.rk])}">${esc(NAMES[red ? r[C.bk] : r[C.rk]] || foe)}</a></td><td class="muted">${esc(r[C.event])}</td></tr>`;
-    }).join('')}</table></div>
-  </div>
-  <p class="key"><a data-find="${esc(b.name)}">All ${mine.length} battles in the dataset</a></p>`;
-}
-
-// an event's winners and panel, worked out from the dataset rows already loaded
-function eventDetail(ev) {
-  if (!DATA) return '<span class="muted">Loading battles…</span>';
-  const C = DATA.C, mine = DATA.rows.filter((r) => r[C.event] === ev.name && r[C.system] !== UNCERTAIN);
-  const wins = {}, panel = {}, stages = {};
-  for (const r of mine) {
-    for (const [k, name] of [[r[C.rk], r[C.red]], [r[C.bk], r[C.blue]]]) {
-      const w = (wins[k] ??= { k, name: NAMES[k] || name, w: 0, n: 0 });
-      w.n++; w.w += r[C.winner] === name;
-    }
-    for (const n of String(r[C.judge_names] || '').split(', ').filter(Boolean)) panel[n] = (panel[n] || 0) + 1;
-    stages[r[C.stage]] = (stages[r[C.stage]] || 0) + 1;
-  }
-  const top = Object.values(wins).sort((a, c) => c.w - a.w || a.n - c.n).slice(0, 8);
-  const judges = Object.entries(panel).sort((a, c) => c[1] - a[1]);
-  const link = ev.url ? ` · <a href="${esc(ev.url)}" target="_blank" rel="noopener">Source page</a>` : '';
-  return `<div class="cols">
-    <div><h4>Most battles won</h4><table>${top.map((w) => `<tr><td><a class="plink" data-breaker="${esc(w.k)}">${esc(w.name)}</a></td><td class="num">${w.w} of ${w.n}</td></tr>`).join('')}</table></div>
-    <div><h4>The panel</h4><table>${judges.map(([n, c]) => `<tr><td><a class="plink" data-judge="${esc(n)}">${esc(n)}</a></td><td class="num">${c}</td></tr>`).join('') || '<tr><td class="muted">Not recorded</td></tr>'}</table></div>
-    <div><h4>Stages</h4><table>${Object.entries(stages).slice(0, 10).map(([s, n]) => `<tr><td>${esc(s || '(none)')}</td><td class="num">${n}</td></tr>`).join('')}${Object.keys(stages).length > 10 ? `<tr><td class="muted">and ${Object.keys(stages).length - 10} more</td><td></td></tr>` : ''}</table></div>
-  </div>
-  <p class="key"><a data-find="${esc(ev.name)}">All ${mine.length} battles in the dataset</a>${link}</p>`;
-}
-
-function judgeDetail(j) {
-  return `<div class="cols"><div><h4>Battles judged by system</h4><table>${j.systems.map(([s, n]) => `<tr><td><a class="plink" href="#systems">${esc(s)}</a></td><td class="num">${n.toLocaleString()}</td></tr>`).join('')}</table></div></div>
-  <p class="key"><a data-find="${esc(j.name)}">All battles this judge sat on</a></p>`;
-}
-
-// "All battles" links jump to the Dataset tab searched for that name
-document.addEventListener('click', (e) => {
-  const name = e.target.dataset?.find;
-  if (!name || !DATA) return;
-  Object.keys(colFilters).forEach((k) => delete colFilters[k]);
-  qualityCode = null; sortCol = null; $('#q').value = name; page = 0;
-  filter();
-  goTab('dataset');
-});
-
 const NAMES = {};      // person key -> the spelling used most often
 
-// A name anywhere on the site opens that person. Set once the rankings have loaded.
+// A name anywhere on the site opens that person's profile. Set by explore.js once the battles have loaded.
 const OPEN = { breaker: null, judge: null, event: null };
 function findInDataset(text) {
   if (!DATA) return;
@@ -322,7 +270,7 @@ document.addEventListener('click', (e) => {
   else if (!OPEN.judge?.(el.dataset.judge)) findInDataset(el.dataset.judge);
 });
 
-get('data/analytics.json').then((A) => {
+const RANKS_READY = get('data/analytics.json').then((A) => {
   let rank = 0;
   A.breakers.forEach((b) => { NAMES[b.k] = b.name; });
   A.breakers.forEach((b) => { b.rank = b.n >= A.min_battles ? ++rank : null; b.pct = b.w + b.l ? Math.round((100 * b.w) / (b.w + b.l)) : null; });
@@ -337,7 +285,7 @@ get('data/analytics.json').then((A) => {
     ['events', 'Events', { num: true, tip: 'Number of events they have battled at' }],
     ['div', 'Division', { tip: 'The category they most often enter' }],
     ['to', 'Active', { fmt: years, tip: 'First and last year they appear in the dataset', csv: ACTIVE }],
-  ], { onRow: breakerDetail, sort: 'rank', dir: 1, tools: $('#breakers .filters'), file: 'breakers', title: 'Breaker rankings', total: () => A.breakers.length,
+  ], { onPick: (r) => OPEN.breaker?.(r.k), sort: 'rank', dir: 1, tools: $('#breakers .filters'), file: 'breakers', title: 'Breaker rankings', total: () => A.breakers.length,
     outside: () => [['Search', $('#bq').value.trim()], ['Division', $('#bdiv .on').dataset.v && $('#bdiv .on').textContent]].filter((f) => f[1]) });
   const showBreakers = () => {
     const q = $('#bq').value.trim().toLowerCase(), d = $('#bdiv .on').dataset.v;
@@ -350,15 +298,6 @@ get('data/analytics.json').then((A) => {
     showBreakers();
   };
   showBreakers();
-  OPEN.breaker = (k) => {
-    if (!NAMES[k]) return false;
-    $('#bq').value = NAMES[k];
-    $('#bdiv .on').classList.remove('on'); $('#bdiv [data-v=""]').classList.add('on');
-    showBreakers();
-    goTab('breakers');
-    return breakers.open(k);
-  };
-
   A.judges.sort((a, b) => b.battles - a.battles);   // within a year, busiest judges first
   const judges = rankTable($('#judges-table'), $('#judges-pager'), [
     ['name', 'Judge', { fmt: (r) => `<b>${esc(r.name)}</b>`, tip: 'The name used most often for this judge' }],
@@ -368,55 +307,12 @@ get('data/analytics.json').then((A) => {
     ['alone', 'Lone dissent', { ...pctCell('alone'), tip: 'How often they were the only judge on their side' }],
     ['red', 'Votes for red', { ...pctCell('red'), tip: 'Share of their votes that went to the red side. 50% would be even' }],
     ['to', 'Active', { fmt: years, tip: 'First and last year they appear in the dataset', csv: ACTIVE }],
-  ], { onRow: judgeDetail, sort: 'to', tools: $('#judges [data-view="judges"] .filters'), file: 'judges', title: 'Judges', total: () => A.judges.length,
+  ], { onPick: (r) => OPEN.judge?.(r.k), sort: 'to', tools: $('#judges [data-view="judges"] .filters'), file: 'judges', title: 'Judges', total: () => A.judges.length,
     outside: () => [['Search', $('#jq').value.trim()]].filter((f) => f[1]) });
   const showJudges = () => { const q = $('#jq').value.trim().toLowerCase(); judges.set(A.judges.filter((j) => !q || j.name.toLowerCase().includes(q))); };
   $('#jq').oninput = showJudges;
   showJudges();
-  OPEN.judge = (name) => {
-    const j = A.judges.find((x) => x.k === name) || A.judges.find((x) => x.name.toLowerCase() === String(name).toLowerCase());
-    if (!j) return false;
-    $('#jq').value = j.name;
-    showJudges();
-    goTab('judges');
-    return judges.open(j.k);
-  };
   window.ANALYTICS = A;
-
-  const events = rankTable($('#events-table'), $('#events-pager'), [
-    ['name', 'Event', { fmt: (r) => `<b>${esc(r.name)}</b>`, tip: 'The name of the competition' }],
-    ['when', 'Year', { num: true, fmt: (r) => r.year || '<span class="muted">-</span>', tip: 'The year the event took place. Sorting by it puts events in date order', csv: [['Year', (r) => r.year]], group: { of: (v) => v.slice(0, 4) } }],
-    ['md', 'Month', { fmt: (r) => r.md || '<span class="muted">-</span>', tip: 'Month and day (MM-DD). Older events record only the year', group: { of: (v) => v.slice(0, 2), label: (m) => MONTHS[+m - 1] } }],
-    ['field', 'Field', { num: true, tip: 'Average Elo today of the eight highest-rated breakers who entered' }],
-    ['battles', 'Battles', { num: true, tip: '1 vs 1 battles recorded at this event' }],
-    ['breakers', 'Breakers', { num: true, tip: 'Different breakers who battled' }],
-    ['judges', 'Judges', { num: true, tip: 'Different judges on the panel' }],
-    ['system', 'System', { fmt: (r) => `<a class="plink" href="#systems">${esc(r.system)}</a>`, tip: 'The judging system used most at this event' }],
-    ['unanimous', 'Unanimous', { ...pctCell('unanimous'), tip: 'Rounds where every judge picked the same side' }],
-    ['one_vote', 'One-vote', { ...pctCell('one_vote'), tip: 'Rounds decided by a single judge' }],
-  ], { onRow: eventDetail, sort: 'when', tools: $('#events .filters'), file: 'events', title: 'Events', total: () => A.events.length,
-    outside: () => [['Search', $('#eq').value.trim()], ['Source', $('#esrc .on').dataset.v && $('#esrc .on').textContent]].filter((f) => f[1]) });
-  // Older events have a year and no day. Sorting uses one value for both, so they fall in with their year.
-  A.events.forEach((e) => { e.when = e.date || (e.year ? String(e.year) : null); e.md = e.date ? e.date.slice(5) : null; });
-  const showEvents = () => {
-    const q = $('#eq').value.trim().toLowerCase(), src = $('#esrc .on').dataset.v;
-    events.set(A.events.filter((e) => (!src || e.source === src) && (!q || e.name.toLowerCase().includes(q))));
-  };
-  $('#eq').oninput = showEvents;
-  $('#esrc').onclick = (e) => {
-    if (!e.target.dataset || e.target.dataset.v === undefined) return;
-    $('#esrc .on').classList.remove('on'); e.target.classList.add('on');
-    showEvents();
-  };
-  showEvents();
-  OPEN.event = (name) => {
-    if (!A.events.some((e) => e.name === name)) return false;
-    $('#eq').value = name;
-    $('#esrc .on').classList.remove('on'); $('#esrc [data-v=""]').classList.add('on');
-    showEvents();
-    goTab('events');
-    return events.open(name);
-  };
 
   rankTable($('#systems-table'), null, [
     ['system', 'System', { fmt: (r) => `<b>${esc(r.system)}</b>`, tip: 'The judging system' }],

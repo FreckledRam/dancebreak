@@ -9,7 +9,7 @@ import re
 import shutil
 from datetime import datetime, timedelta, timezone
 
-from . import analytics, state, store
+from . import analytics, explore, state, store
 
 OUT = store.ROOT / "site" / "data"
 
@@ -128,11 +128,12 @@ def main() -> None:
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
 
-    files, rows, per_source = [], [], {}
+    files, places, rows, scored, per_source = [], [], [], [], {}
     for path in store.event_files():
         ev = json.loads(path.read_text(encoding="utf-8"))
         rel = f"{path.parent.name}/{path.name}"
         files.append(rel)
+        places.append([ev.get("city"), ev.get("country")])
         dest = OUT / "events" / rel
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(json.dumps(ev, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -140,17 +141,22 @@ def main() -> None:
             unsure = store.system_uncertain({**b, "source": ev["source"]})
             if not unsure:
                 per_source[ev["source"]] = per_source.get(ev["source"], 0) + 1
+                scored.append((len(rows), b))
             # uncertain battles are listed under their own System value, never under the scraper's guess
             rows.append([len(files) - 1, i, ev.get("year"), ev.get("date"), ev["event"], b["stage"],
                          b["red"], b["blue"], b["winner"], UNCERTAIN if unsure else b["system"], len(b["judges"]),
                          ev["source"], b.get("url") or ev.get("url"), ", ".join(b["judges"]),
-                         quality_codes(b, ev), analytics.key(b["red"]), analytics.key(b["blue"]), b.get("video") or ""])
+                         quality_codes(b, ev), analytics.key(b["red"]), analytics.key(b["blue"]), b.get("video") or "",
+                         *explore.facts(b)])
 
     cols = ["file", "idx", "year", "date", "event", "stage", "red", "blue", "winner",
-            "system", "judges", "source", "url", "judge_names", "q", "rk", "bk", "video"]
+            "system", "judges", "source", "url", "judge_names", "q", "rk", "bk", "video", *explore.COLS]
     (OUT / "battles.json").write_text(
-        json.dumps({"cols": cols, "files": files, "rows": rows}, ensure_ascii=False, separators=(",", ":")),
+        json.dumps({"cols": cols, "files": files, "places": places, "rows": rows}, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8")
+    (OUT / "scores").mkdir()
+    for system, data in explore.scores(scored).items():
+        (OUT / "scores" / f"{system}.json").write_text(json.dumps(data, separators=(",", ":")), encoding="utf-8")
 
     activity = json.loads(state.ACTIVITY.read_text(encoding="utf-8")) if state.ACTIVITY.exists() else []
     review_path = store.DATA / "review.json"

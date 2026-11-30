@@ -100,9 +100,9 @@
   // ---- each tab ends by pointing at the next one, so the site can be walked through without the tab bar
   const TOUR = [
     ['news', 'News', 'Upcoming events and headlines'],
+    ['explore', 'Explore', 'Filter every event and battle'],
     ['breakers', 'Breakers', 'An Elo rating for every breaker'],
     ['judges', 'Judges', 'How each judge votes, and how each system behaves'],
-    ['events', 'Events', 'Size, field strength and closeness of every event'],
     ['video', 'Video analysis', 'Skeleton tracking on battle footage'],
   ];
   TOUR.forEach(([id], i) => {
