@@ -3042,7 +3042,9 @@
  "401": {
   "name": "Austrian Hip Hop Championship 2016",
   "date": "2016-05-14",
-  "status": "pending"
+  "status": "failed",
+  "error": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/401/51/?data=1&x=615&y=615&w=1225&type=",
+  "attempts": 1
  },
  "391": {
   "name": "World Afro Dance 2016",
