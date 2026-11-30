@@ -2390,27 +2390,32 @@
  "3008": {
   "name": "The Elements Volume 3",
   "date": "2024-07-20",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3250": {
   "name": "v",
   "date": "2024-07-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3135": {
   "name": "Breaking Initiative",
   "date": "2024-07-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3245": {
   "name": "2024 Ladies of Hip-Hop Battle",
   "date": "2024-07-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3073": {
   "name": "United Styles - Floor Lords 43rd Anniversary - Boston",
   "date": "2024-07-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3214": {
   "name": "RedBull BC ONE Detroit Cypher",
