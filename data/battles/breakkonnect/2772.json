@@ -1,0 +1,210 @@
+{
+ "event": "Mi Chantli battle series",
+ "source": "breakkonnect",
+ "date": "2024-02-12",
+ "year": 2024,
+ "url": "https://breakkonnect.com/event/2772",
+ "battles": [
+  {
+   "system": "PointsPerRound",
+   "red": "Bobby",
+   "blue": "Luks",
+   "winner": "Luks",
+   "judges": [
+    "Mi Chantli"
+   ],
+   "cells": {
+    "event": "Mi Chantli battle series",
+    "stage": "1vs1 Breakin Top 8 KnockOut",
+    "r1j1over": "0.5",
+    "r1j1redp": "8.5",
+    "r1j1blup": "9",
+    "breaker 1 (red)": "Bobby",
+    "breaker 2 (blue)": "Luks",
+    "winner": "Luks",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "8.5",
+    "breaker 2 points": "9",
+    "judge 1 name": "Mi Chantli"
+   },
+   "id": "breakkonnect-2772-1161-18671",
+   "stage": "1vs1 Breakin Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/18671"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Sophy Smokes",
+   "blue": "Ricky FLO",
+   "winner": "Ricky FLO",
+   "judges": [
+    "Mi Chantli"
+   ],
+   "cells": {
+    "event": "Mi Chantli battle series",
+    "stage": "1vs1 Breakin Top 8 KnockOut",
+    "r1j1over": "1",
+    "r1j1redp": "7",
+    "r1j1blup": "8",
+    "breaker 1 (red)": "Sophy Smokes",
+    "breaker 2 (blue)": "Ricky FLO",
+    "winner": "Ricky FLO",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "7",
+    "breaker 2 points": "8",
+    "judge 1 name": "Mi Chantli"
+   },
+   "id": "breakkonnect-2772-1161-18670",
+   "stage": "1vs1 Breakin Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/18670"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Bobby",
+   "blue": "MEKU",
+   "winner": "Bobby",
+   "judges": [
+    "Mi Chantli"
+   ],
+   "cells": {
+    "event": "Mi Chantli battle series",
+    "stage": "1vs1 Breakin Top 8 KnockOut",
+    "r1j1over": "-2.5",
+    "r1j1redp": "8.5",
+    "r1j1blup": "6",
+    "breaker 1 (red)": "Bobby",
+    "breaker 2 (blue)": "MEKU",
+    "winner": "Bobby",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "8.5",
+    "breaker 2 points": "6",
+    "judge 1 name": "Mi Chantli"
+   },
+   "id": "breakkonnect-2772-1161-18668",
+   "stage": "1vs1 Breakin Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/18668"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Taino",
+   "blue": "Luks",
+   "winner": "Luks",
+   "judges": [
+    "Mi Chantli"
+   ],
+   "cells": {
+    "event": "Mi Chantli battle series",
+    "stage": "1vs1 Breakin Top 8 KnockOut",
+    "r1j1over": "1",
+    "r1j1redp": "7",
+    "r1j1blup": "8",
+    "breaker 1 (red)": "Taino",
+    "breaker 2 (blue)": "Luks",
+    "winner": "Luks",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "7",
+    "breaker 2 points": "8",
+    "judge 1 name": "Mi Chantli"
+   },
+   "id": "breakkonnect-2772-1161-18669",
+   "stage": "1vs1 Breakin Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/18669"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Sophy Smokes",
+   "blue": "Evynne",
+   "winner": "Sophy Smokes",
+   "judges": [
+    "Mi Chantli"
+   ],
+   "cells": {
+    "event": "Mi Chantli battle series",
+    "stage": "1vs1 Breakin Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "8",
+    "r1j1blup": "7",
+    "breaker 1 (red)": "Sophy Smokes",
+    "breaker 2 (blue)": "Evynne",
+    "winner": "Sophy Smokes",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "8",
+    "breaker 2 points": "7",
+    "judge 1 name": "Mi Chantli"
+   },
+   "id": "breakkonnect-2772-1161-18666",
+   "stage": "1vs1 Breakin Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/18666"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Justin",
+   "blue": "Ricky FLO",
+   "winner": "Ricky FLO",
+   "judges": [
+    "Mi Chantli"
+   ],
+   "cells": {
+    "event": "Mi Chantli battle series",
+    "stage": "1vs1 Breakin Top 8 KnockOut",
+    "r1j1over": "0",
+    "r1j1redp": "8",
+    "r1j1blup": "8",
+    "r2j1over": "1",
+    "r2j1redp": "7",
+    "r2j1blup": "8",
+    "breaker 1 (red)": "Justin",
+    "breaker 2 (blue)": "Ricky FLO",
+    "winner": "Ricky FLO",
+    "battle rounds": "2",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "1",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "1",
+    "breaker 1 points": "15",
+    "breaker 2 points": "16",
+    "judge 1 name": "Mi Chantli"
+   },
+   "id": "breakkonnect-2772-1161-18667",
+   "stage": "1vs1 Breakin Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/18667"
+  }
+ ]
+}

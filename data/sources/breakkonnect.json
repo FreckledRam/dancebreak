@@ -3050,27 +3050,32 @@
  "2697": {
   "name": "Make History Vol III",
   "date": "2024-02-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2626": {
   "name": "SATURDAY LOVE VOL. 2",
   "date": "2024-02-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2772": {
   "name": "Mi Chantli battle series",
   "date": "2024-02-12",
-  "status": "pending"
+  "status": "collected",
+  "battles": 6
  },
  "2728": {
   "name": "Styles on sunday",
   "date": "2024-02-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2754": {
   "name": "Claim to Fame 2024",
   "date": "2024-02-10",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "2669": {
   "name": "Style On Em 2",
