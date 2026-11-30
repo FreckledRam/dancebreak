@@ -2154,27 +2154,32 @@
  "4159": {
   "name": "IDSF Israel National Breaking Championship",
   "date": "2022-08-25",
-  "status": "pending"
+  "status": "collected",
+  "battles": 52
  },
  "4091": {
   "name": "NBL Challenger - Amsterdam 2022",
   "date": "2022-08-21",
-  "status": "pending"
+  "status": "collected",
+  "battles": 18
  },
  "4095": {
   "name": "CDS NATIONAL CHAMPIONSHIP",
   "date": "2022-08-19",
-  "status": "pending"
+  "status": "collected",
+  "battles": 24
  },
  "3871": {
   "name": "a.fatti Philly Open 2022/Breaking for Gold USA National Championships",
   "date": "2022-08-12",
-  "status": "pending"
+  "status": "collected",
+  "battles": 96
  },
  "4098": {
   "name": "IBE x FUJIFILM instax Undisputed Masters",
   "date": "2022-08-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3752": {
   "name": "Outbreak Europe 2022",

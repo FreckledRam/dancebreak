@@ -448,5 +448,14 @@
   "stage": "1vs1 B-Girls (18+ ani) Top 1 KnockOut",
   "url": "https://and8.dance/en/stats/reports/4250/1372/r/",
   "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "3871",
+  "event": "a.fatti Philly Open 2022/Breaking for Gold USA National Championships",
+  "date": "2022-08-12",
+  "stage": "1vs1 Youth Top 16 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/3871/1201/?data=1&x=615&y=175&w=1225&type=r",
+  "reason": "Master Matteo vs Babalu: no export column for r5j1arti, r5j1inte, r5j1over, r5j1phys"
  }
 ]
