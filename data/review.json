@@ -655,5 +655,14 @@
   "stage": "",
   "url": "https://and8.dance/en/stats/reports/401",
   "reason": "set aside after 3 failed attempts. The site did not respond."
+ },
+ {
+  "source": "and8",
+  "event_id": "187",
+  "event": "Dance & Style Battle",
+  "date": "2016-03-12",
+  "stage": "",
+  "url": "https://and8.dance/en/stats/reports/187",
+  "reason": "set aside after 3 failed attempts. The site did not respond."
  }
 ]

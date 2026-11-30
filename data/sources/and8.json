@@ -3064,9 +3064,9 @@
  "187": {
   "name": "Dance & Style Battle",
   "date": "2016-03-12",
-  "status": "failed",
+  "status": "skipped",
   "error": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/187/36/?data=1&x=615&y=615&w=1225&type=",
-  "attempts": 2
+  "attempts": 3
  },
  "374": {
   "name": "Castle Rock Battle",
