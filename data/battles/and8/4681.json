@@ -4,6 +4,9 @@
  "date": "2024-04-13",
  "year": 2024,
  "url": "https://and8.dance/en/stats/reports/4681",
+ "city": "Vienna",
+ "country": "Austria",
+ "place_url": "https://and8.dance/en/e/4681",
  "battles": [
   {
    "system": "SingleSlider",
@@ -39,7 +42,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=1&s=1",
    "id": "and8-4681-2289-top12roundrobin-01",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group A"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -75,7 +80,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=1&s=2",
    "id": "and8-4681-2289-top12roundrobin-02",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group A"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -111,7 +118,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=1&s=3",
    "id": "and8-4681-2289-top12roundrobin-03",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group A"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -147,7 +156,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=1&s=4",
    "id": "and8-4681-2289-top12roundrobin-04",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group A"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -183,7 +194,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=1&s=5",
    "id": "and8-4681-2289-top12roundrobin-05",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group A"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -219,7 +232,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=1&s=6",
    "id": "and8-4681-2289-top12roundrobin-06",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group A"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -255,7 +270,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=2&s=1",
    "id": "and8-4681-2289-top12roundrobin-07",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group B"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -291,7 +308,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=2&s=2",
    "id": "and8-4681-2289-top12roundrobin-08",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group B"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -327,7 +346,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=2&s=3",
    "id": "and8-4681-2289-top12roundrobin-09",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group B"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -363,7 +384,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=2&s=4",
    "id": "and8-4681-2289-top12roundrobin-10",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group B"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -399,7 +422,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=2&s=5",
    "id": "and8-4681-2289-top12roundrobin-11",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group B"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -435,7 +460,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=2&s=6",
    "id": "and8-4681-2289-top12roundrobin-12",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group B"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -471,7 +498,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=3&s=1",
    "id": "and8-4681-2289-top12roundrobin-13",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group C"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -507,7 +536,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=3&s=2",
    "id": "and8-4681-2289-top12roundrobin-14",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group C"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -543,7 +574,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=3&s=3",
    "id": "and8-4681-2289-top12roundrobin-15",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group C"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -579,7 +612,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=3&s=4",
    "id": "and8-4681-2289-top12roundrobin-16",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group C"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -615,7 +650,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=3&s=5",
    "id": "and8-4681-2289-top12roundrobin-17",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group C"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -651,7 +688,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2289/r?l=3&s=6",
    "id": "and8-4681-2289-top12roundrobin-18",
-   "stage": "1vs1 B-Girl Top 12 RoundRobin Group C"
+   "stage": "1vs1 B-Girl Top 12 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -687,7 +726,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=1&s=1",
    "id": "and8-4681-2290-top16roundrobin-01",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group A"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -723,7 +764,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=1&s=2",
    "id": "and8-4681-2290-top16roundrobin-02",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group A"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -759,7 +802,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=1&s=3",
    "id": "and8-4681-2290-top16roundrobin-03",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group A"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -795,7 +840,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=1&s=4",
    "id": "and8-4681-2290-top16roundrobin-04",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group A"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -831,7 +878,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=1&s=5",
    "id": "and8-4681-2290-top16roundrobin-05",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group A"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -867,7 +916,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=1&s=6",
    "id": "and8-4681-2290-top16roundrobin-06",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group A"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -903,7 +954,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=2&s=1",
    "id": "and8-4681-2290-top16roundrobin-07",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group B"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -939,7 +992,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=2&s=2",
    "id": "and8-4681-2290-top16roundrobin-08",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group B"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -975,7 +1030,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=2&s=3",
    "id": "and8-4681-2290-top16roundrobin-09",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group B"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1011,7 +1068,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=2&s=4",
    "id": "and8-4681-2290-top16roundrobin-10",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group B"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1047,7 +1106,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=2&s=5",
    "id": "and8-4681-2290-top16roundrobin-11",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group B"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1083,7 +1144,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=2&s=6",
    "id": "and8-4681-2290-top16roundrobin-12",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group B"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1119,7 +1182,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=3&s=1",
    "id": "and8-4681-2290-top16roundrobin-13",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group C"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1155,7 +1220,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=3&s=2",
    "id": "and8-4681-2290-top16roundrobin-14",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group C"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1191,7 +1258,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=3&s=3",
    "id": "and8-4681-2290-top16roundrobin-15",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group C"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1227,7 +1296,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=3&s=4",
    "id": "and8-4681-2290-top16roundrobin-16",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group C"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1263,7 +1334,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=3&s=5",
    "id": "and8-4681-2290-top16roundrobin-17",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group C"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1299,7 +1372,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=3&s=6",
    "id": "and8-4681-2290-top16roundrobin-18",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group C"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1335,7 +1410,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=4&s=1",
    "id": "and8-4681-2290-top16roundrobin-19",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group D"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1371,7 +1448,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=4&s=2",
    "id": "and8-4681-2290-top16roundrobin-20",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group D"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1407,7 +1486,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=4&s=3",
    "id": "and8-4681-2290-top16roundrobin-21",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group D"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1443,7 +1524,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=4&s=4",
    "id": "and8-4681-2290-top16roundrobin-22",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group D"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1479,7 +1562,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=4&s=5",
    "id": "and8-4681-2290-top16roundrobin-23",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group D"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1515,7 +1600,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4681/2290/r?l=4&s=6",
    "id": "and8-4681-2290-top16roundrobin-24",
-   "stage": "1vs1 B-Boy Top 16 RoundRobin Group D"
+   "stage": "1vs1 B-Boy Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

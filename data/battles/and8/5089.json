@@ -4,6 +4,9 @@
  "date": "2025-03-30",
  "year": 2025,
  "url": "https://and8.dance/en/stats/reports/5089",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/5089",
  "battles": [
   {
    "system": "Threefold",
@@ -57,7 +60,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=1",
    "id": "and8-5089-3367-top6roundrobin-01",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -111,7 +116,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=2",
    "id": "and8-5089-3367-top6roundrobin-02",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -165,7 +172,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=3",
    "id": "and8-5089-3367-top6roundrobin-03",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -219,7 +228,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=4",
    "id": "and8-5089-3367-top6roundrobin-04",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -273,7 +284,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=5",
    "id": "and8-5089-3367-top6roundrobin-05",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -327,7 +340,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=6",
    "id": "and8-5089-3367-top6roundrobin-06",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -381,7 +396,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=7",
    "id": "and8-5089-3367-top6roundrobin-07",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -435,7 +452,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=8",
    "id": "and8-5089-3367-top6roundrobin-08",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -489,7 +508,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=9",
    "id": "and8-5089-3367-top6roundrobin-09",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -543,7 +564,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=10",
    "id": "and8-5089-3367-top6roundrobin-10",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -597,7 +620,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=11",
    "id": "and8-5089-3367-top6roundrobin-11",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -651,7 +676,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=12",
    "id": "and8-5089-3367-top6roundrobin-12",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -705,7 +732,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=13",
    "id": "and8-5089-3367-top6roundrobin-13",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -759,7 +788,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=14",
    "id": "and8-5089-3367-top6roundrobin-14",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -813,7 +844,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3367/r?l=1&s=15",
    "id": "and8-5089-3367-top6roundrobin-15",
-   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles"
+   "stage": "1vs1 Breaking Advanced Top 6 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -867,7 +900,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3368/r?l=1&s=1",
    "id": "and8-5089-3368-top3roundrobin-01",
-   "stage": "1vs1 Breaking Intermediate Top 3 RoundRobin Battles"
+   "stage": "1vs1 Breaking Intermediate Top 3 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -921,7 +956,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3368/r?l=1&s=2",
    "id": "and8-5089-3368-top3roundrobin-02",
-   "stage": "1vs1 Breaking Intermediate Top 3 RoundRobin Battles"
+   "stage": "1vs1 Breaking Intermediate Top 3 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -975,7 +1012,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3368/r?l=1&s=3",
    "id": "and8-5089-3368-top3roundrobin-03",
-   "stage": "1vs1 Breaking Intermediate Top 3 RoundRobin Battles"
+   "stage": "1vs1 Breaking Intermediate Top 3 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1017,7 +1056,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3369/r?l=1&s=1",
    "id": "and8-5089-3369-top5roundrobin-01",
-   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles"
+   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1059,7 +1100,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3369/r?l=1&s=2",
    "id": "and8-5089-3369-top5roundrobin-02",
-   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles"
+   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1101,7 +1144,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3369/r?l=1&s=3",
    "id": "and8-5089-3369-top5roundrobin-03",
-   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles"
+   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1143,7 +1188,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3369/r?l=1&s=4",
    "id": "and8-5089-3369-top5roundrobin-04",
-   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles"
+   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1185,7 +1232,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3369/r?l=1&s=5",
    "id": "and8-5089-3369-top5roundrobin-05",
-   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles"
+   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1227,7 +1276,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3369/r?l=1&s=6",
    "id": "and8-5089-3369-top5roundrobin-06",
-   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles"
+   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1269,7 +1320,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3369/r?l=1&s=7",
    "id": "and8-5089-3369-top5roundrobin-07",
-   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles"
+   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1311,7 +1364,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3369/r?l=1&s=8",
    "id": "and8-5089-3369-top5roundrobin-08",
-   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles"
+   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1353,7 +1408,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3369/r?l=1&s=9",
    "id": "and8-5089-3369-top5roundrobin-09",
-   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles"
+   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1395,7 +1452,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5089/3369/r?l=1&s=10",
    "id": "and8-5089-3369-top5roundrobin-10",
-   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles"
+   "stage": "1vs1 Breaking Beginners Top 5 RoundRobin Battles",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

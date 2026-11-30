@@ -4,6 +4,8 @@
  "date": null,
  "year": null,
  "url": null,
+ "country": null,
+ "city": null,
  "battles": [
   {
    "id": "seed-Trivium-1452",
@@ -119,7 +121,9 @@
     "r4j3musi": "0",
     "r4j3crea": "-4.8",
     "r4j3pers": "-0.13"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1453",
@@ -234,7 +238,9 @@
     "r4j3musi": "0",
     "r4j3crea": "0",
     "r4j3pers": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1454",
@@ -348,7 +354,9 @@
     "r4j3musi": "-0.93",
     "r4j3crea": "0",
     "r4j3pers": "-2.8"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

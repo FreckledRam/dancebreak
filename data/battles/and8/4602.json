@@ -4,6 +4,9 @@
  "date": "2024-06-28",
  "year": 2024,
  "url": "https://and8.dance/en/stats/reports/4602",
+ "city": "Solothurn",
+ "country": "Switzerland",
+ "place_url": "https://and8.dance/en/e/4602",
  "battles": [
   {
    "system": "SingleSlider",
@@ -52,7 +55,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4602/2190/?data=1&x=615&y=615&w=1225&type=r",
    "id": "and8-4602-2190-top32knockout-01",
-   "stage": "Breaking 1vs1 Top 32 KnockOut"
+   "stage": "Breaking 1vs1 Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -101,7 +106,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4602/2190/?data=1&x=695&y=375&w=1225&type=r",
    "id": "and8-4602-2190-top32knockout-02",
-   "stage": "Breaking 1vs1 Top 32 KnockOut"
+   "stage": "Breaking 1vs1 Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -150,7 +157,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4602/2190/?data=1&x=535&y=375&w=1225&type=r",
    "id": "and8-4602-2190-top32knockout-03",
-   "stage": "Breaking 1vs1 Top 32 KnockOut"
+   "stage": "Breaking 1vs1 Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

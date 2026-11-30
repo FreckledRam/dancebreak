@@ -4,6 +4,9 @@
  "date": "2025-09-20",
  "year": 2025,
  "url": "https://and8.dance/en/stats/reports/5207",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/5207",
  "battles": [
   {
    "system": "SingleSlider",
@@ -52,7 +55,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=615&y=175&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-01",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -101,7 +106,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=615&y=525&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-02",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -145,7 +152,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=745&y=360&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-03",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -189,7 +198,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=480&y=360&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-04",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -233,7 +244,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=785&y=495&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-05",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -277,7 +290,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=785&y=225&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-06",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -321,7 +336,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=440&y=495&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-07",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -365,7 +382,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=440&y=225&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-08",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -404,7 +423,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=1085&y=540&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-09",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -443,7 +464,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=1085&y=405&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-10",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -482,7 +505,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=1085&y=270&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-11",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -521,7 +546,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=1085&y=135&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-12",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -560,7 +587,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=135&y=540&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-13",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -599,7 +628,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=135&y=405&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-14",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -638,7 +669,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=135&y=270&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-15",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -677,7 +710,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3624/?data=1&x=135&y=135&w=1225&type=r",
    "id": "and8-5207-3624-top16knockout-16",
-   "stage": "PRO - BBoys Top 16 KnockOut"
+   "stage": "PRO - BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -726,7 +761,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3618/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5207-3618-top4knockout-01",
-   "stage": "PRO - BGirls Top 4 KnockOut"
+   "stage": "PRO - BGirls Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -775,7 +812,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3618/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-5207-3618-top4knockout-02",
-   "stage": "PRO - BGirls Top 4 KnockOut"
+   "stage": "PRO - BGirls Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -819,7 +858,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3618/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-5207-3618-top4knockout-03",
-   "stage": "PRO - BGirls Top 4 KnockOut"
+   "stage": "PRO - BGirls Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -863,7 +904,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3618/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-5207-3618-top4knockout-04",
-   "stage": "PRO - BGirls Top 4 KnockOut"
+   "stage": "PRO - BGirls Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -912,7 +955,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=615&y=175&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-01",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -956,7 +1001,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=615&y=525&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-02",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1000,7 +1047,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=745&y=360&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-03",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1044,7 +1093,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=480&y=360&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-04",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1083,7 +1134,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=785&y=495&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-05",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1122,7 +1175,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=785&y=225&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-06",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1161,7 +1216,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=440&y=495&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-07",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1200,7 +1257,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=440&y=225&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-08",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1239,7 +1298,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=1085&y=540&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-09",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1278,7 +1339,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=1085&y=405&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-10",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1317,7 +1380,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=1085&y=270&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-11",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1356,7 +1421,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=1085&y=135&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-12",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1395,7 +1462,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=135&y=540&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-13",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1434,7 +1503,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=135&y=405&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-14",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1473,7 +1544,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=135&y=270&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-15",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1512,7 +1585,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3619/?data=1&x=135&y=135&w=1225&type=r",
    "id": "and8-5207-3619-top16knockout-16",
-   "stage": "U13 - Kids: BBoys Top 16 KnockOut"
+   "stage": "U13 - Kids: BBoys Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1561,7 +1636,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3620/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5207-3620-top4knockout-01",
-   "stage": "U13 - Kids: BGirls Top 4 KnockOut"
+   "stage": "U13 - Kids: BGirls Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1605,7 +1682,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3620/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-5207-3620-top4knockout-02",
-   "stage": "U13 - Kids: BGirls Top 4 KnockOut"
+   "stage": "U13 - Kids: BGirls Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1654,7 +1733,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3620/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-5207-3620-top4knockout-03",
-   "stage": "U13 - Kids: BGirls Top 4 KnockOut"
+   "stage": "U13 - Kids: BGirls Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1703,7 +1784,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3620/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-5207-3620-top4knockout-04",
-   "stage": "U13 - Kids: BGirls Top 4 KnockOut"
+   "stage": "U13 - Kids: BGirls Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1752,7 +1835,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3621/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-5207-3621-top8knockout-01",
-   "stage": "U17 - Juniors: BBoys Top 8 KnockOut"
+   "stage": "U17 - Juniors: BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1796,7 +1881,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3621/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-5207-3621-top8knockout-02",
-   "stage": "U17 - Juniors: BBoys Top 8 KnockOut"
+   "stage": "U17 - Juniors: BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1840,7 +1927,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3621/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-5207-3621-top8knockout-03",
-   "stage": "U17 - Juniors: BBoys Top 8 KnockOut"
+   "stage": "U17 - Juniors: BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1889,7 +1978,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3621/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-5207-3621-top8knockout-04",
-   "stage": "U17 - Juniors: BBoys Top 8 KnockOut"
+   "stage": "U17 - Juniors: BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1928,7 +2019,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3621/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-5207-3621-top8knockout-05",
-   "stage": "U17 - Juniors: BBoys Top 8 KnockOut"
+   "stage": "U17 - Juniors: BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1967,7 +2060,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3621/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-5207-3621-top8knockout-06",
-   "stage": "U17 - Juniors: BBoys Top 8 KnockOut"
+   "stage": "U17 - Juniors: BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -2006,7 +2101,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3621/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-5207-3621-top8knockout-07",
-   "stage": "U17 - Juniors: BBoys Top 8 KnockOut"
+   "stage": "U17 - Juniors: BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -2045,7 +2142,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5207/3621/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-5207-3621-top8knockout-08",
-   "stage": "U17 - Juniors: BBoys Top 8 KnockOut"
+   "stage": "U17 - Juniors: BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

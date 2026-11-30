@@ -4,6 +4,9 @@
  "date": "2026-03-22",
  "year": 2026,
  "url": "https://and8.dance/en/stats/reports/5350",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/5350",
  "battles": [
   {
    "system": "SingleSlider",
@@ -62,7 +65,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5350/4175/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5350-4175-top4knockout-01",
-   "stage": "1vs1 B-Boy Top 4 KnockOut"
+   "stage": "1vs1 B-Boy Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -121,7 +126,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5350/4175/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-5350-4175-top4knockout-02",
-   "stage": "1vs1 B-Boy Top 4 KnockOut"
+   "stage": "1vs1 B-Boy Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -180,7 +187,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5350/4175/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-5350-4175-top4knockout-03",
-   "stage": "1vs1 B-Boy Top 4 KnockOut"
+   "stage": "1vs1 B-Boy Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -239,7 +248,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5350/4174/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5350-4174-top4knockout-01",
-   "stage": "1vs1 B-Girl Top 4 KnockOut"
+   "stage": "1vs1 B-Girl Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -298,7 +309,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5350/4174/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-5350-4174-top4knockout-02",
-   "stage": "1vs1 B-Girl Top 4 KnockOut"
+   "stage": "1vs1 B-Girl Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -357,7 +370,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5350/4174/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-5350-4174-top4knockout-03",
-   "stage": "1vs1 B-Girl Top 4 KnockOut"
+   "stage": "1vs1 B-Girl Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

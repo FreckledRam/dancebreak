@@ -4,6 +4,9 @@
  "date": "2023-11-04",
  "year": 2023,
  "url": "https://and8.dance/en/stats/reports/4568",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/4568",
  "battles": [
   {
    "system": "Threefold",
@@ -69,7 +72,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1979/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4568-1979-top4knockout-01",
-   "stage": "B-Girls 1on1 Adults 16+ Top 4 KnockOut"
+   "stage": "B-Girls 1on1 Adults 16+ Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -123,7 +128,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1979/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-4568-1979-top4knockout-02",
-   "stage": "B-Girls 1on1 Adults 16+ Top 4 KnockOut"
+   "stage": "B-Girls 1on1 Adults 16+ Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -177,7 +184,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1979/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-4568-1979-top4knockout-03",
-   "stage": "B-Girls 1on1 Adults 16+ Top 4 KnockOut"
+   "stage": "B-Girls 1on1 Adults 16+ Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -243,7 +252,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=615&y=615&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-01",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -297,7 +308,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=745&y=360&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-02",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -363,7 +376,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=480&y=360&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-03",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -417,7 +432,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=785&y=495&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-04",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -471,7 +488,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=785&y=225&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-05",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -525,7 +544,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=440&y=495&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-06",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -579,7 +600,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=440&y=225&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-07",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -633,7 +656,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=1085&y=540&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-08",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -687,7 +712,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=1085&y=405&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-09",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -741,7 +768,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=1085&y=270&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-10",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -795,7 +824,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=1085&y=135&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-11",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -849,7 +880,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=135&y=540&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-12",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -903,7 +936,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=135&y=405&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-13",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -957,7 +992,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=135&y=270&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-14",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1011,7 +1048,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4568/1976/?data=1&x=135&y=135&w=1225&type=r",
    "id": "and8-4568-1976-top16knockout-15",
-   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut"
+   "stage": "B-Boys 1on1 Adults 16+ Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

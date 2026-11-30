@@ -4,6 +4,9 @@
  "date": "2025-10-28",
  "year": 2025,
  "url": "https://breakkonnect.com/event/4372",
+ "city": "Brooklyn, NY",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/4372",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -39,7 +42,9 @@
    },
    "id": "breakkonnect-4372-2198-58371",
    "stage": "1vs1 KIDS 1 VS 1 Top 4 KnockOut",
-   "url": "https://breakkonnect.com/sparring/58371"
+   "url": "https://breakkonnect.com/sparring/58371",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -75,7 +80,9 @@
    },
    "id": "breakkonnect-4372-2198-58370",
    "stage": "1vs1 KIDS 1 VS 1 Top 4 KnockOut",
-   "url": "https://breakkonnect.com/sparring/58370"
+   "url": "https://breakkonnect.com/sparring/58370",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -111,7 +118,9 @@
    },
    "id": "breakkonnect-4372-2198-58369",
    "stage": "1vs1 KIDS 1 VS 1 Top 4 KnockOut",
-   "url": "https://breakkonnect.com/sparring/58369"
+   "url": "https://breakkonnect.com/sparring/58369",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

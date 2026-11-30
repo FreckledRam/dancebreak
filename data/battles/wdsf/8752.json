@@ -4,6 +4,9 @@
  "date": "2026-08-27",
  "year": 2026,
  "url": "https://www.worlddancesport.org/Events/Porto-Portugal-27082026-8752",
+ "city": "Porto",
+ "country": "Portugal",
+ "place_url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
  "battles": [
   {
    "system": "WDSFSystem",
@@ -97,7 +100,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-01",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "DEN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -191,7 +196,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-02",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "CHN",
+   "blue_country": "BLR"
   },
   {
    "system": "WDSFSystem",
@@ -315,7 +322,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-03",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "CHN",
+   "blue_country": "ITA"
   },
   {
    "system": "WDSFSystem",
@@ -439,7 +448,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-04",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -533,7 +544,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-05",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "MAR",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -657,7 +670,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-06",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "POL",
+   "blue_country": "BLR"
   },
   {
    "system": "WDSFSystem",
@@ -751,7 +766,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-07",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "KOR",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -845,7 +862,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-08",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -939,7 +958,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-09",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1033,7 +1054,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-10",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1157,7 +1180,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-11",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1281,7 +1306,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-12",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "BLR",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1405,7 +1432,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-13",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1529,7 +1558,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-14",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1653,7 +1684,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-15",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1777,7 +1810,9 @@
    },
    "id": "wdsf-8752-66909-finalbracket-16",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1871,7 +1906,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-01",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "USA",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1965,7 +2002,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-02",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "BUL",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -2059,7 +2098,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-03",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "GER",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -2153,7 +2194,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-04",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "POL",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -2247,7 +2290,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-05",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -2341,7 +2386,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-06",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "BLR",
+   "blue_country": "UKR"
   },
   {
    "system": "WDSFSystem",
@@ -2435,7 +2482,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-07",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "SUI",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -2529,7 +2578,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-08",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "CHN",
+   "blue_country": "NED"
   },
   {
    "system": "WDSFSystem",
@@ -2623,7 +2674,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-09",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "ITA",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -2717,7 +2770,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-10",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "POL",
+   "blue_country": "HKG"
   },
   {
    "system": "WDSFSystem",
@@ -2811,7 +2866,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-11",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "BLR",
+   "blue_country": "ITA"
   },
   {
    "system": "WDSFSystem",
@@ -2905,7 +2962,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-12",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "BLR",
+   "blue_country": "MAR"
   },
   {
    "system": "WDSFSystem",
@@ -2999,7 +3058,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-13",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "KOR",
+   "blue_country": "UKR"
   },
   {
    "system": "WDSFSystem",
@@ -3093,7 +3154,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-14",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "GER",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -3187,7 +3250,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-15",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "UKR",
+   "blue_country": "DEN"
   },
   {
    "system": "WDSFSystem",
@@ -3281,7 +3346,9 @@
    },
    "id": "wdsf-8752-66909-prequalifier-16",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Boys-66909",
+   "red_country": "DEN",
+   "blue_country": "BLR"
   },
   {
    "system": "WDSFSystem",
@@ -3375,7 +3442,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-01",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "EST",
+   "blue_country": "UKR"
   },
   {
    "system": "WDSFSystem",
@@ -3469,7 +3538,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-02",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "NED",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -3563,7 +3634,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-03",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "CHN",
+   "blue_country": "UKR"
   },
   {
    "system": "WDSFSystem",
@@ -3657,7 +3730,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-04",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "JPN",
+   "blue_country": "GER"
   },
   {
    "system": "WDSFSystem",
@@ -3751,7 +3826,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-05",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "POL",
+   "blue_country": "ESP"
   },
   {
    "system": "WDSFSystem",
@@ -3845,7 +3922,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-06",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "POL",
+   "blue_country": "GER"
   },
   {
    "system": "WDSFSystem",
@@ -3939,7 +4018,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-07",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "ITA",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -4033,7 +4114,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-08",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "CHN",
+   "blue_country": "SVK"
   },
   {
    "system": "WDSFSystem",
@@ -4157,7 +4240,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-09",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "UKR",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -4251,7 +4336,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-10",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "ESP",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -4345,7 +4432,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-11",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "CHN",
+   "blue_country": "GER"
   },
   {
    "system": "WDSFSystem",
@@ -4469,7 +4558,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-12",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "CHN",
+   "blue_country": "UKR"
   },
   {
    "system": "WDSFSystem",
@@ -4593,7 +4684,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-13",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "JPN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -4717,7 +4810,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-14",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "UKR",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -4841,7 +4936,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-15",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "UKR",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -4965,7 +5062,9 @@
    },
    "id": "wdsf-8752-66910-finalbracket-16",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Porto-Youth-Breaking-1-vs-1-B-Girls-66910",
+   "red_country": "CHN",
+   "blue_country": "JPN"
   }
  ]
 }

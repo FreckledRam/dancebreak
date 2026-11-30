@@ -4,6 +4,9 @@
  "date": "2023-02-25",
  "year": 2023,
  "url": "https://and8.dance/en/stats/reports/4268",
+ "city": "Baden",
+ "country": "Switzerland",
+ "place_url": "https://and8.dance/en/e/4268",
  "battles": [
   {
    "id": "seed-Threefold-1127",
@@ -69,7 +72,9 @@
     "r3j3phys": "-2",
     "r3j3arti": "0",
     "r3j3inte": "1"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1128",
@@ -135,7 +140,9 @@
     "r3j3phys": "-2",
     "r3j3arti": "-2",
     "r3j3inte": "-1.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1129",
@@ -189,7 +196,9 @@
     "r2j3phys": "1.33",
     "r2j3arti": "0",
     "r2j3inte": "2.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1130",
@@ -243,7 +252,9 @@
     "r2j3phys": "-3.33",
     "r2j3arti": "0",
     "r2j3inte": "-4"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1131",
@@ -309,7 +320,9 @@
     "r3j3phys": "-4",
     "r3j3arti": "1",
     "r3j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1132",
@@ -375,7 +388,9 @@
     "r3j3phys": "3.33",
     "r3j3arti": "-2.33",
     "r3j3inte": "1.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1133",
@@ -429,7 +444,9 @@
     "r2j3phys": "2.33",
     "r2j3arti": "0",
     "r2j3inte": "6.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1134",
@@ -483,7 +500,9 @@
     "r2j3phys": "4.33",
     "r2j3arti": "0",
     "r2j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1135",
@@ -537,7 +556,9 @@
     "r2j3phys": "1.33",
     "r2j3arti": "0.33",
     "r2j3inte": "2.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1136",
@@ -591,7 +612,9 @@
     "r2j3phys": "0",
     "r2j3arti": "-0.33",
     "r2j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1137",
@@ -645,7 +668,9 @@
     "r2j3phys": "4.67",
     "r2j3arti": "-3.67",
     "r2j3inte": "3"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1138",
@@ -711,7 +736,9 @@
     "r3j3phys": "-0.67",
     "r3j3arti": "-1",
     "r3j3inte": "-2"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1139",
@@ -765,7 +792,9 @@
     "r2j3phys": "-5",
     "r2j3arti": "-4",
     "r2j3inte": "-5"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1140",
@@ -819,7 +848,9 @@
     "r2j3phys": "2.33",
     "r2j3arti": "0",
     "r2j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1141",
@@ -873,7 +904,9 @@
     "r2j3phys": "6.67",
     "r2j3arti": "0",
     "r2j3inte": "1"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1142",
@@ -927,7 +960,9 @@
     "r2j3phys": "-2.33",
     "r2j3arti": "0",
     "r2j3inte": "-1.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1143",
@@ -981,7 +1016,9 @@
     "r2j3phys": "-3",
     "r2j3arti": "0",
     "r2j3inte": "-1.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1144",
@@ -1035,7 +1072,9 @@
     "r2j3phys": "2.33",
     "r2j3arti": "1.67",
     "r2j3inte": "1.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1145",
@@ -1089,7 +1128,9 @@
     "r2j3phys": "1.33",
     "r2j3arti": "-3",
     "r2j3inte": "3.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1146",
@@ -1143,7 +1184,9 @@
     "r2j3phys": "-6.33",
     "r2j3arti": "-4.67",
     "r2j3inte": "-5.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1147",
@@ -1209,7 +1252,9 @@
     "r3j3phys": "0",
     "r3j3arti": "0",
     "r3j3inte": "-3.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1148",
@@ -1275,7 +1320,9 @@
     "r3j3phys": "-6.67",
     "r3j3arti": "1.67",
     "r3j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1149",
@@ -1329,7 +1376,9 @@
     "r2j3phys": "1.67",
     "r2j3arti": "0",
     "r2j3inte": "-0.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1150",
@@ -1383,7 +1432,9 @@
     "r2j3phys": "5",
     "r2j3arti": "0",
     "r2j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1151",
@@ -1449,7 +1500,9 @@
     "r3j3phys": "-6",
     "r3j3arti": "0",
     "r3j3inte": "-3.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1152",
@@ -1515,7 +1568,9 @@
     "r3j3phys": "-7.33",
     "r3j3arti": "0",
     "r3j3inte": "-5.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1153",
@@ -1569,7 +1624,9 @@
     "r2j3phys": "2",
     "r2j3arti": "1",
     "r2j3inte": "1"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1154",
@@ -1635,7 +1692,9 @@
     "r3j3phys": "7",
     "r3j3arti": "0",
     "r3j3inte": "2.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1155",
@@ -1701,7 +1760,9 @@
     "r3j3phys": "4",
     "r3j3arti": "0",
     "r3j3inte": "-2"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1156",
@@ -1755,7 +1816,9 @@
     "r2j3phys": "-3.67",
     "r2j3arti": "2.67",
     "r2j3inte": "0.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1157",
@@ -1809,7 +1872,9 @@
     "r2j3phys": "-1",
     "r2j3arti": "0",
     "r2j3inte": "1.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1158",
@@ -1863,7 +1928,9 @@
     "r2j3phys": "4.67",
     "r2j3arti": "0",
     "r2j3inte": "-1.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1159",
@@ -1917,7 +1984,9 @@
     "r2j3phys": "-2.33",
     "r2j3arti": "0",
     "r2j3inte": "-5.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1160",
@@ -1983,7 +2052,9 @@
     "r3j3phys": "0.33",
     "r3j3arti": "0",
     "r3j3inte": "-2.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1161",
@@ -2037,7 +2108,9 @@
     "r2j3phys": "1",
     "r2j3arti": "-2.33",
     "r2j3inte": "-4"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1162",
@@ -2091,7 +2164,9 @@
     "r2j3phys": "0",
     "r2j3arti": "0",
     "r2j3inte": "-2.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1163",
@@ -2145,7 +2220,9 @@
     "r2j3phys": "-7.33",
     "r2j3arti": "0",
     "r2j3inte": "-6"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1164",
@@ -2211,7 +2288,9 @@
     "r3j3phys": "-2.33",
     "r3j3arti": "-1.33",
     "r3j3inte": "-0.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1165",
@@ -2265,7 +2344,9 @@
     "r2j3phys": "3.67",
     "r2j3arti": "0",
     "r2j3inte": "4"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-1166",
@@ -2331,7 +2412,9 @@
     "r3j3phys": "2.33",
     "r3j3arti": "0",
     "r3j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

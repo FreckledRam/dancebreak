@@ -4,6 +4,9 @@
  "date": "2023-11-19",
  "year": 2023,
  "url": "https://and8.dance/en/stats/reports/4582",
+ "city": "Bucharest",
+ "country": "Romania",
+ "place_url": "https://and8.dance/en/e/4582",
  "battles": [
   {
    "system": "Threefold",
@@ -69,7 +72,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2005/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4582-2005-top4knockout-01",
-   "stage": "1vs1 B-Boys Kids I (until 9 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Kids I (until 9 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -135,7 +140,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2005/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-4582-2005-top4knockout-02",
-   "stage": "1vs1 B-Boys Kids I (until 9 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Kids I (until 9 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -189,7 +196,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2005/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-4582-2005-top4knockout-03",
-   "stage": "1vs1 B-Boys Kids I (until 9 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Kids I (until 9 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -243,7 +252,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2005/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-4582-2005-top4knockout-04",
-   "stage": "1vs1 B-Boys Kids I (until 9 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Kids I (until 9 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -309,7 +320,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=615&y=175&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-01",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -375,7 +388,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=615&y=525&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-02",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -429,7 +444,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=745&y=360&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-03",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -483,7 +500,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=480&y=360&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-04",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -537,7 +556,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=785&y=495&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-05",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -591,7 +612,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=785&y=225&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-06",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -645,7 +668,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=440&y=495&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-07",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -699,7 +724,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=440&y=225&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-08",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -753,7 +780,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=1085&y=540&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-09",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -819,7 +848,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=1085&y=405&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-10",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -873,7 +904,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=1085&y=270&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-11",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -927,7 +960,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=1085&y=135&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-12",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -981,7 +1016,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=135&y=540&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-13",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1035,7 +1072,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=135&y=405&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-14",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1089,7 +1128,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=135&y=270&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-15",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1143,7 +1184,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2006/?data=1&x=135&y=135&w=1225&type=r",
    "id": "and8-4582-2006-top16knockout-16",
-   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut"
+   "stage": "1vs1 B-Boys Kids II (10-12 ani) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1209,7 +1252,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2007/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4582-2007-top4knockout-01",
-   "stage": "1vs1 B-Boys Juniors (13-15 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Juniors (13-15 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1275,7 +1320,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2007/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-4582-2007-top4knockout-02",
-   "stage": "1vs1 B-Boys Juniors (13-15 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Juniors (13-15 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1329,7 +1376,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2007/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-4582-2007-top4knockout-03",
-   "stage": "1vs1 B-Boys Juniors (13-15 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Juniors (13-15 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1383,7 +1432,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2007/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-4582-2007-top4knockout-04",
-   "stage": "1vs1 B-Boys Juniors (13-15 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Juniors (13-15 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1449,7 +1500,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2008/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4582-2008-top4knockout-01",
-   "stage": "1vs1 B-Boys Varsity (16-18 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Varsity (16-18 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1515,7 +1568,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2008/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-4582-2008-top4knockout-02",
-   "stage": "1vs1 B-Boys Varsity (16-18 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Varsity (16-18 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1569,7 +1624,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2008/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-4582-2008-top4knockout-03",
-   "stage": "1vs1 B-Boys Varsity (16-18 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Varsity (16-18 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1623,7 +1680,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2008/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-4582-2008-top4knockout-04",
-   "stage": "1vs1 B-Boys Varsity (16-18 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Varsity (16-18 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1689,7 +1748,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2009/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4582-2009-top4knockout-01",
-   "stage": "1vs1 B-Boys Adults (18+ ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Adults (18+ ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1755,7 +1816,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2009/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-4582-2009-top4knockout-02",
-   "stage": "1vs1 B-Boys Adults (18+ ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Adults (18+ ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1809,7 +1872,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2009/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-4582-2009-top4knockout-03",
-   "stage": "1vs1 B-Boys Adults (18+ ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Adults (18+ ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1863,7 +1928,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2009/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-4582-2009-top4knockout-04",
-   "stage": "1vs1 B-Boys Adults (18+ ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Boys Adults (18+ ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1929,7 +1996,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2010/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4582-2010-top4knockout-01",
-   "stage": "1vs1 B-Girls Kids I (until 9 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Girls Kids I (until 9 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1995,7 +2064,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2010/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-4582-2010-top4knockout-02",
-   "stage": "1vs1 B-Girls Kids I (until 9 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Girls Kids I (until 9 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2049,7 +2120,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2010/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-4582-2010-top4knockout-03",
-   "stage": "1vs1 B-Girls Kids I (until 9 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Girls Kids I (until 9 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2115,7 +2188,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2010/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-4582-2010-top4knockout-04",
-   "stage": "1vs1 B-Girls Kids I (until 9 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Girls Kids I (until 9 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2181,7 +2256,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2011/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4582-2011-top4knockout-01",
-   "stage": "1vs1 B-Girls Kids II (10-12 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Girls Kids II (10-12 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2247,7 +2324,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2011/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-4582-2011-top4knockout-02",
-   "stage": "1vs1 B-Girls Kids II (10-12 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Girls Kids II (10-12 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2301,7 +2380,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2011/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-4582-2011-top4knockout-03",
-   "stage": "1vs1 B-Girls Kids II (10-12 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Girls Kids II (10-12 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2355,7 +2436,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2011/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-4582-2011-top4knockout-04",
-   "stage": "1vs1 B-Girls Kids II (10-12 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Girls Kids II (10-12 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2421,7 +2504,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2012/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4582-2012-top4knockout-01",
-   "stage": "1vs1 B-Girls Juniors (13-15 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Girls Juniors (13-15 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2487,7 +2572,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2012/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-4582-2012-top4knockout-02",
-   "stage": "1vs1 B-Girls Juniors (13-15 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Girls Juniors (13-15 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2541,7 +2628,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2012/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-4582-2012-top4knockout-03",
-   "stage": "1vs1 B-Girls Juniors (13-15 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Girls Juniors (13-15 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2595,7 +2684,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2012/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-4582-2012-top4knockout-04",
-   "stage": "1vs1 B-Girls Juniors (13-15 ani) Top 4 KnockOut"
+   "stage": "1vs1 B-Girls Juniors (13-15 ani) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2661,7 +2752,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2013/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4582-2013-finalknockout-01",
-   "stage": "1vs1 B-Girls Varsity (16-18 ani) Final KnockOut"
+   "stage": "1vs1 B-Girls Varsity (16-18 ani) Final KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2727,7 +2820,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4582/2014/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4582-2014-finalknockout-01",
-   "stage": "1vs1 B-Girls Adults (18+ ani) Final KnockOut"
+   "stage": "1vs1 B-Girls Adults (18+ ani) Final KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

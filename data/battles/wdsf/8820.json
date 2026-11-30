@@ -4,6 +4,9 @@
  "date": "2026-09-13",
  "year": 2026,
  "url": "https://www.worlddancesport.org/Events/Chengdu-Peoples-Republic-of-China-12092026-13092026-8820",
+ "city": "chengdu",
+ "country": "People's Republic of China",
+ "place_url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
  "battles": [
   {
    "system": "WDSFSystem",
@@ -207,7 +210,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-01",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "ITA"
   },
   {
    "system": "WDSFSystem",
@@ -357,7 +362,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-02",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "JPN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -507,7 +514,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-03",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -657,7 +666,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-04",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "DEN"
   },
   {
    "system": "WDSFSystem",
@@ -807,7 +818,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-05",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "TPE",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -957,7 +970,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-06",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1107,7 +1122,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-07",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1257,7 +1274,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-08",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1407,7 +1426,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-09",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1611,7 +1632,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-10",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "TPE",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -1761,7 +1784,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-11",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1911,7 +1936,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-12",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -2115,7 +2142,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-13",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -2319,7 +2348,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-14",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "JPN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -2523,7 +2554,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-15",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -2727,7 +2760,9 @@
    },
    "id": "wdsf-8820-68021-finalbracket-16",
    "stage": "1vs1 B-Boys Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -2877,7 +2912,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-01",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -3027,7 +3064,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-02",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -3177,7 +3216,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-03",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "TPE",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -3327,7 +3368,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-04",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "KOR",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -3477,7 +3520,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-05",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "DEN",
+   "blue_country": "TPE"
   },
   {
    "system": "WDSFSystem",
@@ -3627,7 +3672,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-06",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "FRA"
   },
   {
    "system": "WDSFSystem",
@@ -3777,7 +3824,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-07",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "KOR"
   },
   {
    "system": "WDSFSystem",
@@ -3927,7 +3976,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-08",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -4077,7 +4128,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-09",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "BEL",
+   "blue_country": "ITA"
   },
   {
    "system": "WDSFSystem",
@@ -4227,7 +4280,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-10",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "BLR",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -4377,7 +4432,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-11",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -4527,7 +4584,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-12",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "BEL"
   },
   {
    "system": "WDSFSystem",
@@ -4677,7 +4736,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-13",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -4827,7 +4888,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-14",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "DEN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -4977,7 +5040,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-15",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -5127,7 +5192,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-16",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -5277,7 +5344,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-17",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -5427,7 +5496,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-18",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "BLR",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -5577,7 +5648,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-19",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "GER",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -5727,7 +5800,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-20",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -5877,7 +5952,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-21",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "JPN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -6027,7 +6104,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-22",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "ITA",
+   "blue_country": "UKR"
   },
   {
    "system": "WDSFSystem",
@@ -6177,7 +6256,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-23",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -6327,7 +6408,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-24",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "HKG"
   },
   {
    "system": "WDSFSystem",
@@ -6477,7 +6560,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-25",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -6627,7 +6712,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-26",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "POL",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -6777,7 +6864,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-27",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "UKR",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -6927,7 +7016,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-28",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "POL"
   },
   {
    "system": "WDSFSystem",
@@ -7077,7 +7168,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-29",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "THA"
   },
   {
    "system": "WDSFSystem",
@@ -7227,7 +7320,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-30",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "KOR",
+   "blue_country": "FRA"
   },
   {
    "system": "WDSFSystem",
@@ -7377,7 +7472,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-31",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "GER",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -7581,7 +7678,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-32",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -7731,7 +7830,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-33",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -7935,7 +8036,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-34",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -8085,7 +8188,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-35",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -8235,7 +8340,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-36",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -8385,7 +8492,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-37",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "TPE",
+   "blue_country": "POL"
   },
   {
    "system": "WDSFSystem",
@@ -8535,7 +8644,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-38",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -8685,7 +8796,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-39",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "POL",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -8835,7 +8948,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-40",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -9039,7 +9154,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-41",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "ITA",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -9189,7 +9306,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-42",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -9339,7 +9458,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-43",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "UKR"
   },
   {
    "system": "WDSFSystem",
@@ -9489,7 +9610,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-44",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "KOR"
   },
   {
    "system": "WDSFSystem",
@@ -9639,7 +9762,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-45",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -9789,7 +9914,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-46",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "DEN"
   },
   {
    "system": "WDSFSystem",
@@ -9939,7 +10066,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-47",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -10089,7 +10218,9 @@
    },
    "id": "wdsf-8820-68021-prequalifier-48",
    "stage": "1vs1 B-Boys Youth PreQualifier",
-   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021"
+   "url": "https://www.worlddancesport.org/Competitions/PreQualifier/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Boys-68021",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -10239,7 +10370,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-01",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "JPN",
+   "blue_country": "SVK"
   },
   {
    "system": "WDSFSystem",
@@ -10389,7 +10522,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-02",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "ESP",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -10593,7 +10728,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-03",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "JPN",
+   "blue_country": "UKR"
   },
   {
    "system": "WDSFSystem",
@@ -10743,7 +10880,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-04",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "FRA",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -10893,7 +11032,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-05",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "CHN",
+   "blue_country": "TPE"
   },
   {
    "system": "WDSFSystem",
@@ -11043,7 +11184,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-06",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "CHN",
+   "blue_country": "UKR"
   },
   {
    "system": "WDSFSystem",
@@ -11193,7 +11336,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-07",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "ROU",
+   "blue_country": "TPE"
   },
   {
    "system": "WDSFSystem",
@@ -11343,7 +11488,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-08",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -11547,7 +11694,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-09",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "ESP",
+   "blue_country": "FRA"
   },
   {
    "system": "WDSFSystem",
@@ -11697,7 +11846,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-10",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "UKR",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -11901,7 +12052,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-11",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "CHN",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -12105,7 +12258,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-12",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "ROU",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -12309,7 +12464,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-13",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "CHN",
+   "blue_country": "ESP"
   },
   {
    "system": "WDSFSystem",
@@ -12513,7 +12670,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-14",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "CHN",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -12717,7 +12876,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-15",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "CHN",
+   "blue_country": "ESP"
   },
   {
    "system": "WDSFSystem",
@@ -12921,7 +13082,9 @@
    },
    "id": "wdsf-8820-68208-finalbracket-16",
    "stage": "1vs1 B-Girls Youth Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/World-Championships-chengdu-Youth-Breaking-1-vs-1-B-Girls-68208",
+   "red_country": "JPN",
+   "blue_country": "CHN"
   }
  ]
 }

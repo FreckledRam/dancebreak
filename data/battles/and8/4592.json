@@ -4,6 +4,9 @@
  "date": "2023-12-02",
  "year": 2023,
  "url": "https://and8.dance/en/stats/reports/4592",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/4592",
  "battles": [
   {
    "system": "SingleSlider",
@@ -47,7 +50,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4592/2051/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4592-2051-finalknockout-01",
-   "stage": "Future Challenge B-Boys Final KnockOut"
+   "stage": "Future Challenge B-Boys Final KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -91,7 +96,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4592/2063/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4592-2063-finalknockout-01",
-   "stage": "Future Challenge B-Girls Final KnockOut"
+   "stage": "Future Challenge B-Girls Final KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

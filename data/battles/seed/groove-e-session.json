@@ -4,6 +4,8 @@
  "date": null,
  "year": null,
  "url": null,
+ "country": null,
+ "city": null,
  "battles": [
   {
    "id": "seed-Traditional-0356",
@@ -35,7 +37,9 @@
     "j1vote": "blue",
     "j2vote": "blue",
     "j3vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0357",
@@ -67,7 +71,9 @@
     "j1vote": "blue",
     "j2vote": "red",
     "j3vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0358",
@@ -99,7 +105,9 @@
     "j1vote": "blue",
     "j2vote": "blue",
     "j3vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0359",
@@ -131,7 +139,9 @@
     "j1vote": "blue",
     "j2vote": "blue",
     "j3vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0360",
@@ -163,7 +173,9 @@
     "j1vote": "blue",
     "j2vote": "blue",
     "j3vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0361",
@@ -195,7 +207,9 @@
     "j1vote": "blue",
     "j2vote": "blue",
     "j3vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0362",
@@ -227,7 +241,9 @@
     "j1vote": "red",
     "j2vote": "red",
     "j3vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

@@ -4,6 +4,9 @@
  "date": "2024-01-28",
  "year": 2024,
  "url": "https://breakkonnect.com/event/2692",
+ "city": "Lamma Island",
+ "country": "Hong Kong",
+ "place_url": "https://breakkonnect.com/event/2692",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -36,7 +39,9 @@
    },
    "id": "breakkonnect-2692-1141-17213",
    "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/17213"
+   "url": "https://breakkonnect.com/sparring/17213",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -69,7 +74,9 @@
    },
    "id": "breakkonnect-2692-1141-17212",
    "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/17212"
+   "url": "https://breakkonnect.com/sparring/17212",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -102,7 +109,9 @@
    },
    "id": "breakkonnect-2692-1141-17211",
    "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/17211"
+   "url": "https://breakkonnect.com/sparring/17211",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -135,7 +144,9 @@
    },
    "id": "breakkonnect-2692-1141-17209",
    "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/17209"
+   "url": "https://breakkonnect.com/sparring/17209",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -168,7 +179,9 @@
    },
    "id": "breakkonnect-2692-1141-17210",
    "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/17210"
+   "url": "https://breakkonnect.com/sparring/17210",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -201,7 +214,9 @@
    },
    "id": "breakkonnect-2692-1141-17207",
    "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/17207"
+   "url": "https://breakkonnect.com/sparring/17207",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -234,7 +249,9 @@
    },
    "id": "breakkonnect-2692-1141-17208",
    "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/17208"
+   "url": "https://breakkonnect.com/sparring/17208",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

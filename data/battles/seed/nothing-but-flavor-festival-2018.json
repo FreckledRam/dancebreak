@@ -4,6 +4,8 @@
  "date": null,
  "year": 2018,
  "url": null,
+ "country": null,
+ "city": null,
  "battles": [
   {
    "id": "seed-RoundByRound-0107",
@@ -44,7 +46,9 @@
     "r3j1over": "blue",
     "r3j2over": "red",
     "r3j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0108",
@@ -82,7 +86,9 @@
     "r2j1over": "blue",
     "r2j2over": "blue",
     "r2j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0109",
@@ -120,7 +126,9 @@
     "r2j1over": "red",
     "r2j2over": "red",
     "r2j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0110",
@@ -155,7 +163,9 @@
     "r1j1over": "red",
     "r1j2over": "red",
     "r1j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0111",
@@ -190,7 +200,9 @@
     "r1j1over": "blue",
     "r1j2over": "blue",
     "r1j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0112",
@@ -225,7 +237,9 @@
     "r1j1over": "blue",
     "r1j2over": "blue",
     "r1j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0113",
@@ -260,7 +274,9 @@
     "r1j1over": "blue",
     "r1j2over": "red",
     "r1j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0114",
@@ -298,7 +314,9 @@
     "r2j1over": "red",
     "r2j2over": "blue",
     "r2j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0115",
@@ -342,7 +360,9 @@
     "_c49": "red",
     "_c50": "red",
     "_c51": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0116",
@@ -380,7 +400,9 @@
     "r2j1over": "blue",
     "r2j2over": "blue",
     "r2j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0117",
@@ -415,7 +437,9 @@
     "r1j1over": "blue",
     "r1j2over": "blue",
     "r1j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0118",
@@ -450,7 +474,9 @@
     "r1j1over": "blue",
     "r1j2over": "blue",
     "r1j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0119",
@@ -485,7 +511,9 @@
     "r1j1over": "blue",
     "r1j2over": "blue",
     "r1j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0120",
@@ -520,7 +548,9 @@
     "r1j1over": "blue",
     "r1j2over": "blue",
     "r1j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0121",
@@ -558,7 +588,9 @@
     "r2j1over": "red",
     "r2j2over": "red",
     "r2j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0122",
@@ -602,7 +634,9 @@
     "_c49": "blue",
     "_c50": "red",
     "_c51": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0123",
@@ -640,7 +674,9 @@
     "r2j1over": "red",
     "r2j2over": "red",
     "r2j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0124",
@@ -678,7 +714,9 @@
     "r2j1over": "blue",
     "r2j2over": "red",
     "r2j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0125",
@@ -716,7 +754,9 @@
     "r2j1over": "blue",
     "r2j2over": "blue",
     "r2j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0126",
@@ -757,7 +797,9 @@
     "r3j1over": "blue",
     "r3j2over": "blue",
     "r3j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0127",
@@ -795,7 +837,9 @@
     "r2j1over": "blue",
     "r2j2over": "blue",
     "r2j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0128",
@@ -830,7 +874,9 @@
     "r1j1over": "blue",
     "r1j2over": "red",
     "r1j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0129",
@@ -865,7 +911,9 @@
     "r1j1over": "red",
     "r1j2over": "red",
     "r1j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0130",
@@ -900,7 +948,9 @@
     "r1j1over": "blue",
     "r1j2over": "blue",
     "r1j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0131",
@@ -935,7 +985,9 @@
     "r1j1over": "blue",
     "r1j2over": "red",
     "r1j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0132",
@@ -970,7 +1022,9 @@
     "r1j1over": "blue",
     "r1j2over": "blue",
     "r1j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0133",
@@ -1005,7 +1059,9 @@
     "r1j1over": "blue",
     "r1j2over": "blue",
     "r1j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0134",
@@ -1043,7 +1099,9 @@
     "r2j1over": "red",
     "r2j2over": "red",
     "r2j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0135",
@@ -1078,7 +1136,9 @@
     "r1j1over": "blue",
     "r1j2over": "blue",
     "r1j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

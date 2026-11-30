@@ -4,6 +4,8 @@
  "date": null,
  "year": 2022,
  "url": null,
+ "country": null,
+ "city": null,
  "battles": [
   {
    "id": "seed-PseudoThreefold-0176",
@@ -17,7 +19,9 @@
    "cells": {
     "event": "WDSF BfG Challenge Series - Cambrils 2022",
     "stage": "1vs1 B-Girls Adult Top 16 KnockOut"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-PseudoThreefold-0177",
@@ -31,7 +35,9 @@
    "cells": {
     "event": "WDSF BfG Challenge Series - Cambrils 2022",
     "stage": "1vs1 B-Boys Adult Top 16 KnockOut"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

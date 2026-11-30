@@ -4,6 +4,9 @@
  "date": "2018-04-07",
  "year": 2018,
  "url": "https://and8.dance/en/stats/reports/2612",
+ "city": "Hiroshima",
+ "country": "Japan",
+ "place_url": "https://and8.dance/en/e/2612",
  "battles": [
   {
    "id": "seed-Trivium-1285",
@@ -168,7 +171,9 @@
     "r3j5crea": "2.2",
     "r3j5pers": "0",
     "r3j5but1": "1x Execution"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1286",
@@ -331,7 +336,9 @@
     "r3j5crea": "-1.6",
     "r3j5pers": "-1.33",
     "r3j5but1": "1x Confidence"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1287",
@@ -454,7 +461,9 @@
     "r2j5pers": "0",
     "r2j5but1": "1x Execution",
     "r2j5but2": "1x Execution"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1288",
@@ -576,7 +585,9 @@
     "r2j5crea": "0",
     "r2j5pers": "0",
     "r2j5but2": "1x Execution"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1289",
@@ -697,7 +708,9 @@
     "r2j5musi": "0",
     "r2j5crea": "-3.8",
     "r2j5pers": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1290",
@@ -862,7 +875,9 @@
     "r3j5crea": "0",
     "r3j5pers": "0",
     "r3j5but1": "1x Execution"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1291",
@@ -984,7 +999,9 @@
     "r2j5crea": "1",
     "r2j5pers": "0.4",
     "r2j5but1": "2x Execution"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

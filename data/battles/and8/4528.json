@@ -4,6 +4,9 @@
  "date": "2024-06-07",
  "year": 2024,
  "url": "https://and8.dance/en/stats/reports/4528",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/4528",
  "battles": [
   {
    "system": "SingleSlider",
@@ -52,7 +55,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=615&y=615&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-01",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -96,7 +101,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=745&y=360&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-02",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -140,7 +147,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=480&y=360&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-03",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -184,7 +193,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=785&y=495&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-04",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -228,7 +239,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=785&y=225&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-05",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -272,7 +285,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=440&y=495&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-06",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -316,7 +331,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=440&y=225&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-07",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -360,7 +377,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=1085&y=540&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-08",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -404,7 +423,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=1085&y=405&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-09",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -448,7 +469,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=1085&y=270&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-10",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -492,7 +515,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=1085&y=135&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-11",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -536,7 +561,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=135&y=540&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-12",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -585,7 +612,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=135&y=405&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-13",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -629,7 +658,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=135&y=270&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-14",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -673,7 +704,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2319/?data=1&x=135&y=135&w=1225&type=r",
    "id": "and8-4528-2319-top16knockout-15",
-   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut"
+   "stage": "1vs1 Breaking 16'n'under Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -722,7 +755,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=615&y=615&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-01",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -766,7 +801,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=745&y=360&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-02",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -810,7 +847,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=480&y=360&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-03",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -859,7 +898,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=785&y=495&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-04",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -903,7 +944,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=785&y=225&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-05",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -947,7 +990,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=440&y=495&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-06",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -991,7 +1036,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=440&y=225&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-07",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1030,7 +1077,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=1085&y=540&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-08",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1069,7 +1118,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=1085&y=405&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-09",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1108,7 +1159,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=1085&y=270&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-10",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1147,7 +1200,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=1085&y=135&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-11",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1186,7 +1241,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=135&y=540&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-12",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1225,7 +1282,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=135&y=405&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-13",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1264,7 +1323,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=135&y=270&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-14",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -1303,7 +1364,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4528/2320/?data=1&x=135&y=135&w=1225&type=r",
    "id": "and8-4528-2320-top16knockout-15",
-   "stage": "1vs1 Open Breaking Top 16 KnockOut"
+   "stage": "1vs1 Open Breaking Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

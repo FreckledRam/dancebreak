@@ -4,6 +4,9 @@
  "date": "2025-12-20",
  "year": 2025,
  "url": "https://and8.dance/en/stats/reports/5067",
+ "city": "Dubai",
+ "country": "United Arab Emirates",
+ "place_url": "https://and8.dance/en/e/5067",
  "battles": [
   {
    "system": "Threefold",
@@ -153,7 +156,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5067/3692/?data=1&x=740&y=245&w=1225&type=r",
    "id": "and8-5067-3692-top32knockout-01",
-   "stage": "1vs1 B-Boy Top 32 KnockOut"
+   "stage": "1vs1 B-Boy Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -267,7 +272,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5067/3691/?data=1&x=1085&y=405&w=1225&type=r",
    "id": "and8-5067-3691-top16knockout-01",
-   "stage": "1vs1 B-Girl Top 16 KnockOut"
+   "stage": "1vs1 B-Girl Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -381,7 +388,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5067/3691/?data=1&x=1085&y=135&w=1225&type=r",
    "id": "and8-5067-3691-top16knockout-02",
-   "stage": "1vs1 B-Girl Top 16 KnockOut"
+   "stage": "1vs1 B-Girl Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -495,7 +504,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5067/3691/?data=1&x=135&y=405&w=1225&type=r",
    "id": "and8-5067-3691-top16knockout-03",
-   "stage": "1vs1 B-Girl Top 16 KnockOut"
+   "stage": "1vs1 B-Girl Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -609,7 +620,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5067/3691/?data=1&x=135&y=135&w=1225&type=r",
    "id": "and8-5067-3691-top16knockout-04",
-   "stage": "1vs1 B-Girl Top 16 KnockOut"
+   "stage": "1vs1 B-Girl Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

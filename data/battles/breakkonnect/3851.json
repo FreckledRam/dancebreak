@@ -4,6 +4,9 @@
  "date": "2025-03-22",
  "year": 2025,
  "url": "https://breakkonnect.com/event/3851",
+ "city": "New York, NY",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/3851",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -46,7 +49,9 @@
    },
    "id": "breakkonnect-3851-1829-46064",
    "stage": "1vs1 Division 2 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/46064"
+   "url": "https://breakkonnect.com/sparring/46064",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -89,7 +94,9 @@
    },
    "id": "breakkonnect-3851-1829-46063",
    "stage": "1vs1 Division 2 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/46063"
+   "url": "https://breakkonnect.com/sparring/46063",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -132,7 +139,9 @@
    },
    "id": "breakkonnect-3851-1829-46062",
    "stage": "1vs1 Division 2 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/46062"
+   "url": "https://breakkonnect.com/sparring/46062",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -175,7 +184,9 @@
    },
    "id": "breakkonnect-3851-1829-46060",
    "stage": "1vs1 Division 2 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/46060"
+   "url": "https://breakkonnect.com/sparring/46060",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -218,7 +229,9 @@
    },
    "id": "breakkonnect-3851-1829-46061",
    "stage": "1vs1 Division 2 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/46061"
+   "url": "https://breakkonnect.com/sparring/46061",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -261,7 +274,9 @@
    },
    "id": "breakkonnect-3851-1829-46058",
    "stage": "1vs1 Division 2 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/46058"
+   "url": "https://breakkonnect.com/sparring/46058",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

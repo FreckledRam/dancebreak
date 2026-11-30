@@ -4,6 +4,9 @@
  "date": "2023-04-15",
  "year": 2023,
  "url": "https://www.worlddancesport.org/Events/Rio-de-Janerio-Brazil-14042023-15042023-8141",
+ "city": "Rio de Janerio",
+ "country": "Brazil",
+ "place_url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-World-Series-Rio-de-Janerio-Adult-Breaking-1-vs-1-B-Boys-59233",
  "battles": [
   {
    "id": "seed-WDSFSystem-1113",
@@ -1129,7 +1132,9 @@
     "r2j9orig": "-1.1",
     "r2j9exec": "0.7",
     "r2j9musi": "-1"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-WDSFSystem-1119",
@@ -2701,7 +2706,9 @@
     "r2j9orig": "1.2",
     "r2j9exec": "-2",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-WDSFSystem-1129",
@@ -2851,7 +2858,9 @@
     "r2j9orig": "0.9",
     "r2j9exec": "0",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-WDSFSystem-1130",
@@ -3305,7 +3314,9 @@
     "r2j9orig": "1.1",
     "r2j9exec": "-0.9",
     "r2j9musi": "0.8"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-WDSFSystem-1133",
@@ -5991,7 +6002,9 @@
     "r2j5orig": "1.1",
     "r2j5exec": "2",
     "r2j5musi": "2.3"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-WDSFSystem-1154",
@@ -6469,7 +6482,9 @@
     "r2j5orig": "1.5",
     "r2j5exec": "1.1",
     "r2j5musi": "2.5"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-WDSFSystem-1159",

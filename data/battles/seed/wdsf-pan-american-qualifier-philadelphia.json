@@ -4,6 +4,8 @@
  "date": null,
  "year": null,
  "url": null,
+ "country": null,
+ "city": null,
  "battles": [
   {
    "id": "seed-Trivium-1492",
@@ -120,7 +122,9 @@
     "r2j5crea": "0",
     "r2j5pers": "-1.07",
     "r2j5but1": "1x Form"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1493",
@@ -238,7 +242,9 @@
     "r2j5pers": "0",
     "r2j5but1": "-1x Execution",
     "r2j5but2": "1x Confidence"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1494",
@@ -355,7 +361,9 @@
     "r2j5crea": "0.6",
     "r2j5pers": "0.4",
     "r2j5but1": "-1x Execution1x Slip"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1495",
@@ -475,7 +483,9 @@
     "r2j5pers": "0",
     "r2j5but1": "1x Slip",
     "r2j5but2": "-1x Execution1x Slip"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1496",
@@ -591,7 +601,9 @@
     "r2j5crea": "2",
     "r2j5pers": "1.87",
     "r2j5but2": "1x Slip"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1497",
@@ -709,7 +721,9 @@
     "r2j5crea": "2.6",
     "r2j5pers": "0",
     "r2j5but1": "1x Execution"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1498",
@@ -904,7 +918,9 @@
     "r4j5crea": "-0.8",
     "r4j5pers": "0",
     "r4j5but1": "1x Execution"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1499",
@@ -1096,7 +1112,9 @@
     "r4j5musi": "-0.67",
     "r4j5crea": "-0.6",
     "r4j5pers": "1.6"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1500",
@@ -1299,7 +1317,9 @@
     "r4j5pers": "-0.67",
     "r4j5but1": "1x Execution",
     "r4j5but2": "-1x Confidence"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1501",
@@ -1501,7 +1521,9 @@
     "r4j5crea": "0",
     "r4j5pers": "0",
     "r4j5but1": "1x Execution"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1502",
@@ -1616,7 +1638,9 @@
     "r2j5crea": "0",
     "r2j5pers": "0",
     "r2j5but1": "1x Form"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1503",
@@ -1730,7 +1754,9 @@
     "r2j5musi": "0",
     "r2j5crea": "0",
     "r2j5pers": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1504",
@@ -1844,7 +1870,9 @@
     "r2j5musi": "-1.33",
     "r2j5crea": "0",
     "r2j5pers": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1505",
@@ -1963,7 +1991,9 @@
     "r2j5musi": "-0.53",
     "r2j5crea": "-1",
     "r2j5pers": "-1.73"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1506",
@@ -2084,7 +2114,9 @@
     "r2j5crea": "0",
     "r2j5pers": "0",
     "r2j5but1": "-1x Execution"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1507",
@@ -2204,7 +2236,9 @@
     "r2j5crea": "2.6",
     "r2j5pers": "0.4",
     "r2j5but1": "1x Slip"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1508",
@@ -2318,7 +2352,9 @@
     "r2j5crea": "0",
     "r2j5pers": "0.67",
     "r2j5but2": "1x Confidence1x Form"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1509",
@@ -2439,7 +2475,9 @@
     "r2j5crea": "-0.6",
     "r2j5pers": "-0.4",
     "r2j5but2": "1x Slip"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1510",
@@ -2552,7 +2590,9 @@
     "r2j5musi": "2.13",
     "r2j5crea": "0",
     "r2j5pers": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1511",
@@ -2667,7 +2707,9 @@
     "r2j5crea": "0",
     "r2j5pers": "0.67",
     "r2j5but2": "1x Confidence"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1512",
@@ -2782,7 +2824,9 @@
     "r2j5musi": "1.47",
     "r2j5crea": "0",
     "r2j5pers": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1513",
@@ -2901,7 +2945,9 @@
     "r2j5crea": "0",
     "r2j5pers": "0",
     "r2j5but2": "1x Execution"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1514",
@@ -3019,7 +3065,9 @@
     "r2j5musi": "-1.47",
     "r2j5crea": "0",
     "r2j5pers": "-0.13"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1515",
@@ -3137,7 +3185,9 @@
     "r2j5crea": "0",
     "r2j5pers": "0",
     "r2j5but1": "-1x Form"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1516",
@@ -3257,7 +3307,9 @@
     "r2j5crea": "2.8",
     "r2j5pers": "0",
     "r2j5but2": "1x Execution"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1517",
@@ -3376,7 +3428,9 @@
     "r2j5crea": "0",
     "r2j5pers": "0",
     "r2j5but2": "1x Execution"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1518",
@@ -3496,7 +3550,9 @@
     "r2j5crea": "0",
     "r2j5pers": "0",
     "r2j5but1": "1x Execution"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1519",
@@ -3614,7 +3670,9 @@
     "r2j5musi": "0",
     "r2j5crea": "0",
     "r2j5pers": "1.2"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1520",
@@ -3733,7 +3791,9 @@
     "r2j5crea": "3.8",
     "r2j5pers": "0.67",
     "r2j5but2": "1x Confidence1x Spontaneity"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1521",
@@ -3850,7 +3910,9 @@
     "r2j5musi": "1.2",
     "r2j5crea": "2.6",
     "r2j5pers": "2.27"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1522",
@@ -3970,7 +4032,9 @@
     "r2j5musi": "0",
     "r2j5crea": "1.6",
     "r2j5pers": "1.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1523",
@@ -4085,7 +4149,9 @@
     "r2j5crea": "3",
     "r2j5pers": "2.67",
     "r2j5but1": "-1x Execution"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1524",
@@ -4203,7 +4269,9 @@
     "r2j5musi": "1.73",
     "r2j5crea": "2.8",
     "r2j5pers": "2.27"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-1525",
@@ -4323,7 +4391,9 @@
     "r2j5crea": "-1.2",
     "r2j5pers": "0",
     "r2j5but1": "1x Form"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

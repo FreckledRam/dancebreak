@@ -4,6 +4,9 @@
  "date": "2023-10-07",
  "year": 2023,
  "url": "https://breakkonnect.com/event/2463",
+ "city": "Boulder, CO",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/2463",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -42,7 +45,9 @@
    },
    "id": "breakkonnect-2463-961-10240",
    "stage": "1vs1  Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/10240"
+   "url": "https://breakkonnect.com/sparring/10240",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -78,7 +83,9 @@
    },
    "id": "breakkonnect-2463-961-10239",
    "stage": "1vs1  Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/10239"
+   "url": "https://breakkonnect.com/sparring/10239",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -114,7 +121,9 @@
    },
    "id": "breakkonnect-2463-961-10237",
    "stage": "1vs1  Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/10237"
+   "url": "https://breakkonnect.com/sparring/10237",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -153,7 +162,9 @@
    },
    "id": "breakkonnect-2463-961-10238",
    "stage": "1vs1  Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/10238"
+   "url": "https://breakkonnect.com/sparring/10238",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -192,7 +203,9 @@
    },
    "id": "breakkonnect-2463-961-10235",
    "stage": "1vs1  Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/10235"
+   "url": "https://breakkonnect.com/sparring/10235",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -228,7 +241,9 @@
    },
    "id": "breakkonnect-2463-961-10236",
    "stage": "1vs1  Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/10236"
+   "url": "https://breakkonnect.com/sparring/10236",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

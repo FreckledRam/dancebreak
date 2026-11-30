@@ -4,6 +4,9 @@
  "date": "2019-09-28",
  "year": 2019,
  "url": "https://and8.dance/en/stats/reports/3215",
+ "city": "Biel",
+ "country": "Switzerland",
+ "place_url": "https://and8.dance/en/e/3215",
  "battles": [
   {
    "id": "seed-SingleSlider-0350",
@@ -36,7 +39,9 @@
     "r1j1over": "100",
     "r1j2over": "20",
     "r1j3over": "40"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0351",
@@ -69,7 +74,9 @@
     "r1j1over": "30",
     "r1j2over": "24",
     "r1j3over": "15"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0352",
@@ -102,7 +109,9 @@
     "r1j1over": "29",
     "r1j2over": "21",
     "r1j3over": "14"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0353",
@@ -135,7 +144,9 @@
     "r1j1over": "-3",
     "r1j2over": "-7",
     "r1j3over": "4"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0354",
@@ -168,7 +179,9 @@
     "r1j1over": "-30",
     "r1j2over": "-37",
     "r1j3over": "-16"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0355",
@@ -201,7 +214,9 @@
     "r1j1over": "17",
     "r1j2over": "3",
     "r1j3over": "9"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0356",
@@ -234,7 +249,9 @@
     "r1j1over": "-21",
     "r1j2over": "-12",
     "r1j3over": "44"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0357",
@@ -267,7 +284,9 @@
     "r1j1over": "4",
     "r1j2over": "13",
     "r1j3over": "-24"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0358",
@@ -300,7 +319,9 @@
     "r1j1over": "-20",
     "r1j2over": "-12",
     "r1j3over": "-21"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0359",
@@ -333,7 +354,9 @@
     "r1j1over": "-25",
     "r1j2over": "-19",
     "r1j3over": "-37"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0360",
@@ -366,7 +389,9 @@
     "r1j1over": "15",
     "r1j2over": "-11",
     "r1j3over": "4"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0361",
@@ -399,7 +424,9 @@
     "r1j1over": "-15",
     "r1j2over": "-26",
     "r1j3over": "-2"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0362",
@@ -432,7 +459,9 @@
     "r1j1over": "40",
     "r1j2over": "3",
     "r1j3over": "2"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0363",
@@ -465,7 +494,9 @@
     "r1j1over": "16",
     "r1j2over": "-7",
     "r1j3over": "-3"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0364",
@@ -498,7 +529,9 @@
     "r1j1over": "-51",
     "r1j2over": "16",
     "r1j3over": "6"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0365",
@@ -531,7 +564,9 @@
     "r1j1over": "-22",
     "r1j2over": "10",
     "r1j3over": "-2"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0366",
@@ -564,7 +599,9 @@
     "r1j1over": "42",
     "r1j2over": "60",
     "r1j3over": "1"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0367",
@@ -597,7 +634,9 @@
     "r1j1over": "27",
     "r1j2over": "4",
     "r1j3over": "1"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0368",
@@ -630,7 +669,9 @@
     "r1j1over": "6",
     "r1j2over": "35",
     "r1j3over": "9"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0369",
@@ -663,7 +704,9 @@
     "r1j1over": "-20",
     "r1j2over": "-27",
     "r1j3over": "-6"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0370",
@@ -696,7 +739,9 @@
     "r1j1over": "-100",
     "r1j2over": "-65",
     "r1j3over": "-32"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0371",
@@ -729,7 +774,9 @@
     "r1j1over": "34",
     "r1j2over": "7",
     "r1j3over": "16"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0372",
@@ -762,7 +809,9 @@
     "r1j1over": "37",
     "r1j2over": "11",
     "r1j3over": "6"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0373",
@@ -795,7 +844,9 @@
     "r1j1over": "-4",
     "r1j2over": "9",
     "r1j3over": "-15"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0374",
@@ -828,7 +879,9 @@
     "r1j1over": "-1",
     "r1j2over": "-57",
     "r1j3over": "-26"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0375",
@@ -861,7 +914,9 @@
     "r1j1over": "36",
     "r1j2over": "2",
     "r1j3over": "9"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0376",
@@ -897,7 +952,9 @@
     "r2j1over": "42",
     "r2j2over": "32",
     "r2j3over": "80"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0377",
@@ -930,7 +987,9 @@
     "r1j1over": "-39",
     "r1j2over": "-17",
     "r1j3over": "-43"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

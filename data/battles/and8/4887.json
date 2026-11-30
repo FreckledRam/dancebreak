@@ -4,6 +4,9 @@
  "date": "2025-06-07",
  "year": 2025,
  "url": "https://and8.dance/en/stats/reports/4887",
+ "city": "Ljubljana",
+ "country": "Slovenia",
+ "place_url": "https://and8.dance/en/e/4887",
  "battles": [
   {
    "system": "Threefold",
@@ -77,7 +80,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=615&y=615&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-01",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -131,7 +136,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=695&y=375&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-02",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -185,7 +192,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=535&y=375&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-03",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -239,7 +248,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=740&y=500&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-04",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -293,7 +304,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=740&y=245&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-05",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -347,7 +360,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=490&y=500&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-06",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -401,7 +416,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=490&y=245&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-07",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -455,7 +472,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=775&y=565&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-08",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -509,7 +528,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=775&y=435&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-09",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -563,7 +584,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=775&y=310&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-10",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -617,7 +640,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=775&y=180&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-11",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -671,7 +696,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=450&y=565&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-12",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -725,7 +752,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=450&y=435&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-13",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -779,7 +808,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=450&y=310&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-14",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -833,7 +864,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=450&y=180&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-15",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -887,7 +920,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=935&y=610&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-16",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -941,7 +976,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=935&y=540&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-17",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -995,7 +1032,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=935&y=475&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-18",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1049,7 +1088,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=935&y=405&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-19",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1103,7 +1144,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=935&y=340&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-20",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1157,7 +1200,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=935&y=270&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-21",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1211,7 +1256,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=935&y=200&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-22",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1265,7 +1312,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=935&y=130&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-23",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1319,7 +1368,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=300&y=610&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-24",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1373,7 +1424,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=300&y=540&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-25",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1427,7 +1480,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=300&y=475&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-26",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1481,7 +1536,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=300&y=405&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-27",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1535,7 +1592,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=300&y=340&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-28",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1589,7 +1648,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=300&y=270&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-29",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1643,7 +1704,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=300&y=200&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-30",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1697,7 +1760,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3555/?data=1&x=300&y=130&w=1225&type=r",
    "id": "and8-4887-3555-top32knockout-31",
-   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut"
+   "stage": "1vs1 B-Girl U18 - TOP 32 - (WKBC) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1771,7 +1836,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=615&y=615&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-01",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1825,7 +1892,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=695&y=375&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-02",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1879,7 +1948,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=535&y=375&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-03",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1933,7 +2004,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=740&y=500&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-04",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1987,7 +2060,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=740&y=245&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-05",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2041,7 +2116,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=490&y=500&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-06",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2095,7 +2172,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=490&y=245&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-07",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2149,7 +2228,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=775&y=565&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-08",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2203,7 +2284,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=775&y=435&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-09",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2257,7 +2340,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=775&y=310&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-10",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2311,7 +2396,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=775&y=180&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-11",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2365,7 +2452,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=450&y=565&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-12",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2419,7 +2508,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=450&y=435&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-13",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2473,7 +2564,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=450&y=310&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-14",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2527,7 +2620,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=450&y=180&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-15",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2581,7 +2676,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=935&y=610&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-16",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2635,7 +2732,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=935&y=540&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-17",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2689,7 +2788,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=935&y=475&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-18",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2743,7 +2844,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=935&y=405&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-19",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2797,7 +2900,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=935&y=340&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-20",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2851,7 +2956,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=935&y=270&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-21",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2905,7 +3012,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=935&y=200&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-22",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2959,7 +3068,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=935&y=130&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-23",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3013,7 +3124,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=300&y=610&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-24",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3067,7 +3180,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=300&y=540&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-25",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3121,7 +3236,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=300&y=475&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-26",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3175,7 +3292,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=300&y=405&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-27",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3229,7 +3348,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=300&y=340&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-28",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3283,7 +3404,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=300&y=270&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-29",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3337,7 +3460,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=300&y=200&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-30",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3391,7 +3516,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4887/3556/?data=1&x=300&y=130&w=1225&type=r",
    "id": "and8-4887-3556-top32knockout-31",
-   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut"
+   "stage": "1vs1 Breaking Juniors - TOP 32 - (U12) Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

@@ -4,6 +4,9 @@
  "date": "2023-11-02",
  "year": 2023,
  "url": "https://breakkonnect.com/event/2654",
+ "city": null,
+ "country": null,
+ "place_url": "https://breakkonnect.com/event/2654",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -45,7 +48,9 @@
    },
    "id": "breakkonnect-2654-1058-14019",
    "stage": "1vs1 Adult Top 4 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14019"
+   "url": "https://breakkonnect.com/sparring/14019",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -84,7 +89,9 @@
    },
    "id": "breakkonnect-2654-1058-14018",
    "stage": "1vs1 Adult Top 4 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14018"
+   "url": "https://breakkonnect.com/sparring/14018",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -123,7 +130,9 @@
    },
    "id": "breakkonnect-2654-1058-14017",
    "stage": "1vs1 Adult Top 4 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14017"
+   "url": "https://breakkonnect.com/sparring/14017",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

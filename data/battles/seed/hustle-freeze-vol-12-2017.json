@@ -4,6 +4,9 @@
  "date": "2017-12-09",
  "year": 2017,
  "url": "https://and8.dance/en/stats/reports/2278",
+ "city": "Shenzhen",
+ "country": "China",
+ "place_url": "https://and8.dance/en/e/2278",
  "battles": [
   {
    "id": "seed-Traditional-0672",
@@ -38,7 +41,9 @@
     "j2vote": "red",
     "j3vote": "red",
     "j4vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0673",
@@ -73,7 +78,9 @@
     "j2vote": "blue",
     "j3vote": "blue",
     "j4vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0674",
@@ -108,7 +115,9 @@
     "j2vote": "red",
     "j3vote": "red",
     "j4vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0675",
@@ -143,7 +152,9 @@
     "j2vote": "blue",
     "j3vote": "blue",
     "j4vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0676",
@@ -178,7 +189,9 @@
     "j2vote": "red",
     "j3vote": "red",
     "j4vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0677",
@@ -213,7 +226,9 @@
     "j2vote": "red",
     "j3vote": "red",
     "j4vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0678",
@@ -248,7 +263,9 @@
     "j2vote": "red",
     "j3vote": "red",
     "j4vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0679",
@@ -283,7 +300,9 @@
     "j2vote": "blue",
     "j3vote": "blue",
     "j4vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0680",
@@ -318,7 +337,9 @@
     "j2vote": "blue",
     "j3vote": "blue",
     "j4vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0681",
@@ -353,7 +374,9 @@
     "j2vote": "red",
     "j3vote": "red",
     "j4vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0682",
@@ -388,7 +411,9 @@
     "j2vote": "tie",
     "j3vote": "blue",
     "j4vote": "tie"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0683",
@@ -423,7 +448,9 @@
     "j2vote": "red",
     "j3vote": "blue",
     "j4vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0684",
@@ -458,7 +485,9 @@
     "j2vote": "red",
     "j3vote": "red",
     "j4vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0685",
@@ -493,7 +522,9 @@
     "j2vote": "red",
     "j3vote": "red",
     "j4vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0686",
@@ -528,7 +559,9 @@
     "j2vote": "red",
     "j3vote": "red",
     "j4vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0687",
@@ -563,7 +596,9 @@
     "j2vote": "red",
     "j3vote": "tie",
     "j4vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0688",
@@ -598,7 +633,9 @@
     "j2vote": "red",
     "j3vote": "red",
     "j4vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0689",
@@ -633,7 +670,9 @@
     "j2vote": "blue",
     "j3vote": "blue",
     "j4vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0690",
@@ -668,7 +707,9 @@
     "j2vote": "red",
     "j3vote": "blue",
     "j4vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0691",
@@ -703,7 +744,9 @@
     "j2vote": "red",
     "j3vote": "red",
     "j4vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0692",
@@ -738,7 +781,9 @@
     "j2vote": "red",
     "j3vote": "blue",
     "j4vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

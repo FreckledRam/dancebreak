@@ -4,6 +4,9 @@
  "date": "2023-08-13",
  "year": 2023,
  "url": "https://breakkonnect.com/event/2308",
+ "city": "Brooklyn, NY",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/2308",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -36,7 +39,9 @@
    },
    "id": "breakkonnect-2308-859-7716",
    "stage": "1vs1 BGIRL BATTLE Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/7716"
+   "url": "https://breakkonnect.com/sparring/7716",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -69,7 +74,9 @@
    },
    "id": "breakkonnect-2308-859-7715",
    "stage": "1vs1 BGIRL BATTLE Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/7715"
+   "url": "https://breakkonnect.com/sparring/7715",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -102,7 +109,9 @@
    },
    "id": "breakkonnect-2308-859-7714",
    "stage": "1vs1 BGIRL BATTLE Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/7714"
+   "url": "https://breakkonnect.com/sparring/7714",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -135,7 +144,9 @@
    },
    "id": "breakkonnect-2308-859-7712",
    "stage": "1vs1 BGIRL BATTLE Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/7712"
+   "url": "https://breakkonnect.com/sparring/7712",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -168,7 +179,9 @@
    },
    "id": "breakkonnect-2308-859-7713",
    "stage": "1vs1 BGIRL BATTLE Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/7713"
+   "url": "https://breakkonnect.com/sparring/7713",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -201,7 +214,9 @@
    },
    "id": "breakkonnect-2308-859-7710",
    "stage": "1vs1 BGIRL BATTLE Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/7710"
+   "url": "https://breakkonnect.com/sparring/7710",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -234,7 +249,9 @@
    },
    "id": "breakkonnect-2308-859-7711",
    "stage": "1vs1 BGIRL BATTLE Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/7711"
+   "url": "https://breakkonnect.com/sparring/7711",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

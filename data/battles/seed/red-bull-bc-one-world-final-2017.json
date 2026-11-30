@@ -4,6 +4,9 @@
  "date": "2017-11-04",
  "year": 2017,
  "url": "https://and8.dance/en/stats/reports/1399",
+ "city": "Amsterdam",
+ "country": "Netherlands",
+ "place_url": "https://and8.dance/en/e/1399",
  "battles": [
   {
    "id": "seed-Traditional-0715",
@@ -42,7 +45,9 @@
     "j4vote": "tie",
     "j5vote": "tie"
    },
-   "video": "https://www.youtube.com/watch?v=zsE4Lb1-MmE"
+   "video": "https://www.youtube.com/watch?v=zsE4Lb1-MmE",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0716",
@@ -81,7 +86,9 @@
     "j4vote": "blue",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=Ptg3shx8SHQ"
+   "video": "https://www.youtube.com/watch?v=Ptg3shx8SHQ",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0717",
@@ -120,7 +127,9 @@
     "j4vote": "red",
     "j5vote": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=n0RWMrEcm9U"
+   "video": "https://www.youtube.com/watch?v=n0RWMrEcm9U",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0718",
@@ -159,7 +168,9 @@
     "j4vote": "red",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=9Nb7nQmm3Dc"
+   "video": "https://www.youtube.com/watch?v=9Nb7nQmm3Dc",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0719",
@@ -198,7 +209,9 @@
     "j4vote": "blue",
     "j5vote": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=JOB70zcE7IM"
+   "video": "https://www.youtube.com/watch?v=JOB70zcE7IM",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0720",
@@ -237,7 +250,9 @@
     "j4vote": "blue",
     "j5vote": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=yoF-3w5sQQk"
+   "video": "https://www.youtube.com/watch?v=yoF-3w5sQQk",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0721",
@@ -276,7 +291,9 @@
     "j4vote": "blue",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=VYrzsTehlcE"
+   "video": "https://www.youtube.com/watch?v=VYrzsTehlcE",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0722",
@@ -315,7 +332,9 @@
     "j4vote": "blue",
     "j5vote": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=60EX6Tx_GvY"
+   "video": "https://www.youtube.com/watch?v=60EX6Tx_GvY",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0723",
@@ -354,7 +373,9 @@
     "j4vote": "blue",
     "j5vote": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=gPru76IYdEo"
+   "video": "https://www.youtube.com/watch?v=gPru76IYdEo",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0724",
@@ -393,7 +414,9 @@
     "j4vote": "red",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=SZEQrtZUMqo"
+   "video": "https://www.youtube.com/watch?v=SZEQrtZUMqo",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0725",
@@ -432,7 +455,9 @@
     "j4vote": "red",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=HMwRrrpSDVw"
+   "video": "https://www.youtube.com/watch?v=HMwRrrpSDVw",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0726",
@@ -471,7 +496,9 @@
     "j4vote": "red",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=stnvERm9zBc"
+   "video": "https://www.youtube.com/watch?v=stnvERm9zBc",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0727",
@@ -510,7 +537,9 @@
     "j4vote": "red",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=0_Kq3IQQMNA"
+   "video": "https://www.youtube.com/watch?v=0_Kq3IQQMNA",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0728",
@@ -549,7 +578,9 @@
     "j4vote": "red",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=8lugwBoAKrg"
+   "video": "https://www.youtube.com/watch?v=8lugwBoAKrg",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0729",
@@ -588,7 +619,9 @@
     "j4vote": "red",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=-q9ecA3Hq_E"
+   "video": "https://www.youtube.com/watch?v=-q9ecA3Hq_E",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

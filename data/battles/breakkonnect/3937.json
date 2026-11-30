@@ -4,6 +4,9 @@
  "date": "2025-04-12",
  "year": 2025,
  "url": "https://breakkonnect.com/event/3937",
+ "city": "Lehi, UT",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/3937",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -55,7 +58,9 @@
    },
    "id": "breakkonnect-3937-1915-48324",
    "stage": "1vs1 Amateur Final KnockOut",
-   "url": "https://breakkonnect.com/sparring/48324"
+   "url": "https://breakkonnect.com/sparring/48324",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -107,7 +112,9 @@
    },
    "id": "breakkonnect-3937-1916-48325",
    "stage": "1vs1 Novice Final KnockOut",
-   "url": "https://breakkonnect.com/sparring/48325"
+   "url": "https://breakkonnect.com/sparring/48325",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

@@ -4,6 +4,9 @@
  "date": "2024-05-30",
  "year": 2024,
  "url": "https://and8.dance/en/stats/reports/4773",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/4773",
  "battles": [
   {
    "system": "Threefold",
@@ -57,7 +60,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2507/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-4773-2507-top8knockout-01",
-   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -111,7 +116,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2507/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-4773-2507-top8knockout-02",
-   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -165,7 +172,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2507/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-4773-2507-top8knockout-03",
-   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -219,7 +228,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2507/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-4773-2507-top8knockout-04",
-   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -273,7 +284,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2507/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-4773-2507-top8knockout-05",
-   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -327,7 +340,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2507/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-4773-2507-top8knockout-06",
-   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -381,7 +396,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2507/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-4773-2507-top8knockout-07",
-   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -435,7 +452,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2507/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-4773-2507-top8knockout-08",
-   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "DE Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -509,7 +528,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2508/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-4773-2508-top8knockout-01",
-   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -603,7 +624,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2508/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-4773-2508-top8knockout-02",
-   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -677,7 +700,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2508/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-4773-2508-top8knockout-03",
-   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -771,7 +796,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2508/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-4773-2508-top8knockout-04",
-   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -845,7 +872,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2508/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-4773-2508-top8knockout-05",
-   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -919,7 +948,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2508/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-4773-2508-top8knockout-06",
-   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -993,7 +1024,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2508/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-4773-2508-top8knockout-07",
-   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1067,7 +1100,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2508/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-4773-2508-top8knockout-08",
-   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci djeca Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1141,7 +1176,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2509/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-4773-2509-top8knockout-01",
-   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1215,7 +1252,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2509/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-4773-2509-top8knockout-02",
-   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1289,7 +1328,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2509/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-4773-2509-top8knockout-03",
-   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1383,7 +1424,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2509/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-4773-2509-top8knockout-04",
-   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1457,7 +1500,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2509/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-4773-2509-top8knockout-05",
-   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1531,7 +1576,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2509/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-4773-2509-top8knockout-06",
-   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1605,7 +1652,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2509/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-4773-2509-top8knockout-07",
-   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1679,7 +1728,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2509/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-4773-2509-top8knockout-08",
-   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 1 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1753,7 +1804,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2510/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-4773-2510-top8knockout-01",
-   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1847,7 +1900,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2510/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-4773-2510-top8knockout-02",
-   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1921,7 +1976,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2510/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-4773-2510-top8knockout-03",
-   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1995,7 +2052,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2510/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-4773-2510-top8knockout-04",
-   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2069,7 +2128,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2510/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-4773-2510-top8knockout-05",
-   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2163,7 +2224,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2510/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-4773-2510-top8knockout-06",
-   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2237,7 +2300,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2510/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-4773-2510-top8knockout-07",
-   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2311,7 +2376,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2510/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-4773-2510-top8knockout-08",
-   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut"
+   "stage": "IDO Breaking pojedinci juniori 2 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2405,7 +2472,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2511/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4773-2511-top4knockout-01",
-   "stage": "IDO Breaking pojedinci seniori Top 4 KnockOut"
+   "stage": "IDO Breaking pojedinci seniori Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2479,7 +2548,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2511/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-4773-2511-top4knockout-02",
-   "stage": "IDO Breaking pojedinci seniori Top 4 KnockOut"
+   "stage": "IDO Breaking pojedinci seniori Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2553,7 +2624,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2511/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-4773-2511-top4knockout-03",
-   "stage": "IDO Breaking pojedinci seniori Top 4 KnockOut"
+   "stage": "IDO Breaking pojedinci seniori Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2627,7 +2700,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2511/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-4773-2511-top4knockout-04",
-   "stage": "IDO Breaking pojedinci seniori Top 4 KnockOut"
+   "stage": "IDO Breaking pojedinci seniori Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2701,7 +2776,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4773/2513/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4773-2513-finalknockout-01",
-   "stage": "IDO Breaking pojedinke seniori Final KnockOut"
+   "stage": "IDO Breaking pojedinke seniori Final KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

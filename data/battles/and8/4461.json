@@ -4,6 +4,9 @@
  "date": "2023-07-29",
  "year": 2023,
  "url": "https://and8.dance/en/stats/reports/4461",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/4461",
  "battles": [
   {
    "system": "Threefold",
@@ -57,7 +60,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=935&y=610&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-01",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -111,7 +116,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=935&y=540&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-02",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -165,7 +172,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=935&y=475&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-03",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -219,7 +228,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=935&y=405&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-04",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -273,7 +284,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=935&y=340&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-05",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -327,7 +340,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=935&y=270&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-06",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -381,7 +396,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=935&y=200&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-07",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -435,7 +452,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=935&y=130&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-08",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -489,7 +508,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=300&y=610&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-09",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -543,7 +564,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=300&y=540&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-10",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -597,7 +620,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=300&y=475&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-11",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -651,7 +676,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=300&y=405&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-12",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -705,7 +732,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=300&y=340&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-13",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -759,7 +788,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=300&y=270&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-14",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -813,7 +844,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=300&y=200&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-15",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -867,7 +900,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4461/1800/?data=1&x=300&y=130&w=1225&type=r",
    "id": "and8-4461-1800-top32knockout-16",
-   "stage": "1vs1 Breaking Top 32 KnockOut"
+   "stage": "1vs1 Breaking Top 32 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

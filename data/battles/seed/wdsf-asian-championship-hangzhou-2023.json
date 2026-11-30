@@ -4,6 +4,9 @@
  "date": "2023-07-02",
  "year": 2023,
  "url": "https://www.worlddancesport.org/Events/Hangzhou-Peoples-Republic-of-China-01072023-02072023-8198",
+ "city": "Hangzhou",
+ "country": "People's Republic of China",
+ "place_url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Championship-Hangzhou-Adult-Breaking-1-vs-1-B-Boys-59850",
  "battles": [
   {
    "id": "seed-WDSFSystem-0513",

@@ -4,6 +4,9 @@
  "date": "2018-10-03",
  "year": 2018,
  "url": "https://and8.dance/en/stats/reports/2920",
+ "city": "Beijing",
+ "country": "China",
+ "place_url": "https://and8.dance/en/e/2920",
  "battles": [
   {
    "id": "seed-RoundByRound-0092",
@@ -54,7 +57,9 @@
     "r3j3over": "blue",
     "r3j4over": "red",
     "r3j5over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0093",
@@ -105,7 +110,9 @@
     "r3j3over": "blue",
     "r3j4over": "blue",
     "r3j5over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0094",
@@ -151,7 +158,9 @@
     "r2j3over": "blue",
     "r2j4over": "blue",
     "r2j5over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0095",
@@ -202,7 +211,9 @@
     "r3j3over": "blue",
     "r3j4over": "blue",
     "r3j5over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0096",
@@ -253,7 +264,9 @@
     "r3j3over": "blue",
     "r3j4over": "blue",
     "r3j5over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0097",
@@ -304,7 +317,9 @@
     "r3j3over": "blue",
     "r3j4over": "red",
     "r3j5over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0098",
@@ -350,7 +365,9 @@
     "r2j3over": "blue",
     "r2j4over": "blue",
     "r2j5over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0099",
@@ -396,7 +413,9 @@
     "r2j3over": "red",
     "r2j4over": "red",
     "r2j5over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0100",
@@ -442,7 +461,9 @@
     "r2j3over": "blue",
     "r2j4over": "blue",
     "r2j5over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0101",
@@ -498,7 +519,9 @@
     "_c51": "red",
     "_c52": "red",
     "_c53": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0102",
@@ -549,7 +572,9 @@
     "r3j3over": "blue",
     "r3j4over": "tie",
     "r3j5over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0103",
@@ -595,7 +620,9 @@
     "r2j3over": "red",
     "r2j4over": "red",
     "r2j5over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0104",
@@ -646,7 +673,9 @@
     "r3j3over": "red",
     "r3j4over": "red",
     "r3j5over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0105",
@@ -692,7 +721,9 @@
     "r2j3over": "blue",
     "r2j4over": "red",
     "r2j5over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0106",
@@ -743,7 +774,9 @@
     "r3j3over": "red",
     "r3j4over": "red",
     "r3j5over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

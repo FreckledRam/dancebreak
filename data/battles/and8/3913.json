@@ -4,6 +4,9 @@
  "date": "2022-06-22",
  "year": 2022,
  "url": "https://and8.dance/en/stats/reports/3913",
+ "city": "Skien",
+ "country": "Norway",
+ "place_url": "https://and8.dance/en/e/3913",
  "battles": [
   {
    "system": "Threefold",
@@ -97,7 +100,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3913/1126/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-3913-1126-top8knockout-01",
-   "stage": "1vs1 BBoys Top 8 KnockOut"
+   "stage": "1vs1 BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -191,7 +196,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3913/1126/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-3913-1126-top8knockout-02",
-   "stage": "1vs1 BBoys Top 8 KnockOut"
+   "stage": "1vs1 BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -265,7 +272,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3913/1126/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-3913-1126-top8knockout-03",
-   "stage": "1vs1 BBoys Top 8 KnockOut"
+   "stage": "1vs1 BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -339,7 +348,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3913/1126/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-3913-1126-top8knockout-04",
-   "stage": "1vs1 BBoys Top 8 KnockOut"
+   "stage": "1vs1 BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -413,7 +424,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3913/1126/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-3913-1126-top8knockout-05",
-   "stage": "1vs1 BBoys Top 8 KnockOut"
+   "stage": "1vs1 BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -487,7 +500,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3913/1126/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-3913-1126-top8knockout-06",
-   "stage": "1vs1 BBoys Top 8 KnockOut"
+   "stage": "1vs1 BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -561,7 +576,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3913/1126/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-3913-1126-top8knockout-07",
-   "stage": "1vs1 BBoys Top 8 KnockOut"
+   "stage": "1vs1 BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -655,7 +672,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3913/1126/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-3913-1126-top8knockout-08",
-   "stage": "1vs1 BBoys Top 8 KnockOut"
+   "stage": "1vs1 BBoys Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -749,7 +768,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3913/1127/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-3913-1127-top4knockout-01",
-   "stage": "1vs1 BGirls Top 4 KnockOut"
+   "stage": "1vs1 BGirls Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -843,7 +864,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3913/1127/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-3913-1127-top4knockout-02",
-   "stage": "1vs1 BGirls Top 4 KnockOut"
+   "stage": "1vs1 BGirls Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -917,7 +940,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3913/1127/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-3913-1127-top4knockout-03",
-   "stage": "1vs1 BGirls Top 4 KnockOut"
+   "stage": "1vs1 BGirls Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -991,7 +1016,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3913/1127/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-3913-1127-top4knockout-04",
-   "stage": "1vs1 BGirls Top 4 KnockOut"
+   "stage": "1vs1 BGirls Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

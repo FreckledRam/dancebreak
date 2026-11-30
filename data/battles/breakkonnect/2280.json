@@ -4,6 +4,9 @@
  "date": "2023-08-12",
  "year": 2023,
  "url": "https://breakkonnect.com/event/2280",
+ "city": "Temple City, CA",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/2280",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -42,7 +45,9 @@
    },
    "id": "breakkonnect-2280-830-4905",
    "stage": "1vs1 StyleVStyle, Invite Only Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/4905"
+   "url": "https://breakkonnect.com/sparring/4905",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -78,7 +83,9 @@
    },
    "id": "breakkonnect-2280-830-4904",
    "stage": "1vs1 StyleVStyle, Invite Only Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/4904"
+   "url": "https://breakkonnect.com/sparring/4904",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -114,7 +121,9 @@
    },
    "id": "breakkonnect-2280-830-4903",
    "stage": "1vs1 StyleVStyle, Invite Only Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/4903"
+   "url": "https://breakkonnect.com/sparring/4903",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -150,7 +159,9 @@
    },
    "id": "breakkonnect-2280-830-4901",
    "stage": "1vs1 StyleVStyle, Invite Only Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/4901"
+   "url": "https://breakkonnect.com/sparring/4901",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -186,7 +197,9 @@
    },
    "id": "breakkonnect-2280-830-4902",
    "stage": "1vs1 StyleVStyle, Invite Only Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/4902"
+   "url": "https://breakkonnect.com/sparring/4902",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -222,7 +235,9 @@
    },
    "id": "breakkonnect-2280-830-4899",
    "stage": "1vs1 StyleVStyle, Invite Only Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/4899"
+   "url": "https://breakkonnect.com/sparring/4899",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -258,7 +273,9 @@
    },
    "id": "breakkonnect-2280-830-4900",
    "stage": "1vs1 StyleVStyle, Invite Only Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/4900"
+   "url": "https://breakkonnect.com/sparring/4900",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

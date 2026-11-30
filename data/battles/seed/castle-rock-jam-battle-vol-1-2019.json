@@ -4,6 +4,9 @@
  "date": "2019-10-12",
  "year": 2019,
  "url": "https://and8.dance/en/stats/reports/3246",
+ "city": "Burghausen",
+ "country": "Germany",
+ "place_url": "https://and8.dance/en/e/3246",
  "battles": [
   {
    "id": "seed-RoundByRound-0049",
@@ -49,7 +52,9 @@
     "r2j3over": "red",
     "r2j4over": "red",
     "r2j5over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0050",
@@ -95,7 +100,9 @@
     "r2j3over": "red",
     "r2j4over": "blue",
     "r2j5over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0051",
@@ -146,7 +153,9 @@
     "r3j3over": "red",
     "r3j4over": "red",
     "r3j5over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0052",
@@ -187,7 +196,9 @@
     "r1j3over": "blue",
     "r1j4over": "blue",
     "r1j5over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0053",
@@ -228,7 +239,9 @@
     "r1j3over": "red",
     "r1j4over": "red",
     "r1j5over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0054",
@@ -269,7 +282,9 @@
     "r1j3over": "blue",
     "r1j4over": "blue",
     "r1j5over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0055",
@@ -310,7 +325,9 @@
     "r1j3over": "red",
     "r1j4over": "red",
     "r1j5over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

@@ -4,6 +4,9 @@
  "date": "2023-08-05",
  "year": 2023,
  "url": "https://breakkonnect.com/event/2348",
+ "city": "Brooklyn, NY",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/2348",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -39,7 +42,9 @@
    },
    "id": "breakkonnect-2348-879-7627",
    "stage": "1vs1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/7627"
+   "url": "https://breakkonnect.com/sparring/7627",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -72,7 +77,9 @@
    },
    "id": "breakkonnect-2348-879-7626",
    "stage": "1vs1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/7626"
+   "url": "https://breakkonnect.com/sparring/7626",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -105,7 +112,9 @@
    },
    "id": "breakkonnect-2348-879-7625",
    "stage": "1vs1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/7625"
+   "url": "https://breakkonnect.com/sparring/7625",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -138,7 +147,9 @@
    },
    "id": "breakkonnect-2348-879-7623",
    "stage": "1vs1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/7623"
+   "url": "https://breakkonnect.com/sparring/7623",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -171,7 +182,9 @@
    },
    "id": "breakkonnect-2348-879-7624",
    "stage": "1vs1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/7624"
+   "url": "https://breakkonnect.com/sparring/7624",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -204,7 +217,9 @@
    },
    "id": "breakkonnect-2348-879-7621",
    "stage": "1vs1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/7621"
+   "url": "https://breakkonnect.com/sparring/7621",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -237,7 +252,9 @@
    },
    "id": "breakkonnect-2348-879-7622",
    "stage": "1vs1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/7622"
+   "url": "https://breakkonnect.com/sparring/7622",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

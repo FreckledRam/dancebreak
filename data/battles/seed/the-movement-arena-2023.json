@@ -4,6 +4,9 @@
  "date": "2023-06-24",
  "year": 2023,
  "url": "https://and8.dance/en/stats/reports/4281",
+ "city": "Basel",
+ "country": "Switzerland",
+ "place_url": "https://and8.dance/en/e/4281",
  "battles": [
   {
    "id": "seed-Threefold-0187",
@@ -69,7 +72,9 @@
     "r3j3phys": "-8",
     "r3j3arti": "7.67",
     "r3j3inte": "16"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0188",
@@ -135,7 +140,9 @@
     "r3j3phys": "-7.67",
     "r3j3arti": "-10.67",
     "r3j3inte": "-11"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0189",
@@ -189,7 +196,9 @@
     "r2j3phys": "11.67",
     "r2j3arti": "12.67",
     "r2j3inte": "9.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0190",
@@ -255,7 +264,9 @@
     "r3j3phys": "8",
     "r3j3arti": "-5.33",
     "r3j3inte": "7.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0191",
@@ -321,7 +332,9 @@
     "r3j3phys": "9.33",
     "r3j3arti": "9.67",
     "r3j3inte": "15.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0192",
@@ -387,7 +400,9 @@
     "r3j3phys": "10.67",
     "r3j3arti": "5",
     "r3j3inte": "18"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0193",
@@ -441,7 +456,9 @@
     "r2j3phys": "17.33",
     "r2j3arti": "12.67",
     "r2j3inte": "7.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0194",
@@ -495,7 +512,9 @@
     "r2j3phys": "10",
     "r2j3arti": "-5",
     "r2j3inte": "6"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0195",
@@ -549,7 +568,9 @@
     "r2j3phys": "21.67",
     "r2j3arti": "17.33",
     "r2j3inte": "14.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0196",
@@ -615,7 +636,9 @@
     "r3j3phys": "8",
     "r3j3arti": "-4.67",
     "r3j3inte": "6.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0197",
@@ -669,7 +692,9 @@
     "r2j3phys": "12",
     "r2j3arti": "12.33",
     "r2j3inte": "9.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0198",
@@ -723,7 +748,9 @@
     "r2j3phys": "-15",
     "r2j3arti": "-26",
     "r2j3inte": "-29.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0199",
@@ -765,7 +792,9 @@
     "r1j3phys": "-28.33",
     "r1j3arti": "-17.33",
     "r1j3inte": "-28.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0200",
@@ -807,7 +836,9 @@
     "r1j3phys": "6",
     "r1j3arti": "10.67",
     "r1j3inte": "-4.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0201",
@@ -849,7 +880,9 @@
     "r1j3phys": "-33.33",
     "r1j3arti": "-20.33",
     "r1j3inte": "-33.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0202",
@@ -891,7 +924,9 @@
     "r1j3phys": "-21",
     "r1j3arti": "-18.33",
     "r1j3inte": "-27"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0203",
@@ -933,7 +968,9 @@
     "r1j3phys": "-30.67",
     "r1j3arti": "-17",
     "r1j3inte": "-22"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0204",
@@ -975,7 +1012,9 @@
     "r1j3phys": "22.67",
     "r1j3arti": "14",
     "r1j3inte": "28.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0205",
@@ -1017,7 +1056,9 @@
     "r1j3phys": "-33.33",
     "r1j3arti": "1.33",
     "r1j3inte": "-20.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0206",
@@ -1059,7 +1100,9 @@
     "r1j3phys": "-22.67",
     "r1j3arti": "10.67",
     "r1j3inte": "22.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0207",
@@ -1125,7 +1168,9 @@
     "r3j3phys": "2.33",
     "r3j3arti": "0",
     "r3j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0208",
@@ -1179,7 +1224,9 @@
     "r2j3phys": "0",
     "r2j3arti": "-2.33",
     "r2j3inte": "-2.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0209",
@@ -1245,7 +1292,9 @@
     "r3j3phys": "-3.67",
     "r3j3arti": "0",
     "r3j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0210",
@@ -1311,7 +1360,9 @@
     "r3j3phys": "0",
     "r3j3arti": "-3",
     "r3j3inte": "-2.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0211",
@@ -1353,7 +1404,9 @@
     "r1j3phys": "2.67",
     "r1j3arti": "0",
     "r1j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0212",
@@ -1395,7 +1448,9 @@
     "r1j3phys": "0",
     "r1j3arti": "0",
     "r1j3inte": "3"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0213",
@@ -1437,7 +1492,9 @@
     "r1j3phys": "-3.33",
     "r1j3arti": "-4.33",
     "r1j3inte": "-4"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0214",
@@ -1479,7 +1536,9 @@
     "r1j3phys": "-13.33",
     "r1j3arti": "6",
     "r1j3inte": "-6.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0215",
@@ -1545,7 +1604,9 @@
     "r3j3phys": "0",
     "r3j3arti": "3",
     "r3j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0216",
@@ -1611,7 +1672,9 @@
     "r3j3phys": "0",
     "r3j3arti": "4",
     "r3j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0217",
@@ -1665,7 +1728,9 @@
     "r2j3phys": "2.33",
     "r2j3arti": "0",
     "r2j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0218",
@@ -1719,7 +1784,9 @@
     "r2j3phys": "2.67",
     "r2j3arti": "3",
     "r2j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0219",
@@ -1761,7 +1828,9 @@
     "r1j3phys": "0",
     "r1j3arti": "-4",
     "r1j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0220",
@@ -1803,7 +1872,9 @@
     "r1j3phys": "0",
     "r1j3arti": "0",
     "r1j3inte": "-3.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0221",
@@ -1845,7 +1916,9 @@
     "r1j3phys": "0",
     "r1j3arti": "-4",
     "r1j3inte": "-3.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0222",
@@ -1887,7 +1960,9 @@
     "r1j3phys": "0",
     "r1j3arti": "0",
     "r1j3inte": "2.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0223",
@@ -1953,7 +2028,9 @@
     "r3j3phys": "0",
     "r3j3arti": "-3.33",
     "r3j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0224",
@@ -2007,7 +2084,9 @@
     "r2j3phys": "-2.33",
     "r2j3arti": "0",
     "r2j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0225",
@@ -2061,7 +2140,9 @@
     "r2j3phys": "2.33",
     "r2j3arti": "0",
     "r2j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0226",
@@ -2127,7 +2208,9 @@
     "r3j3phys": "0.33",
     "r3j3arti": "2.67",
     "r3j3inte": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

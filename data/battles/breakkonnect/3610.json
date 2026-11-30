@@ -4,6 +4,9 @@
  "date": "2025-03-01",
  "year": 2025,
  "url": "https://breakkonnect.com/event/3610",
+ "city": "Houston, TX",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/3610",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -46,7 +49,9 @@
    },
    "id": "breakkonnect-3610-1742-42140",
    "stage": "1vs1 Youth Beginner Top 4 KnockOut",
-   "url": "https://breakkonnect.com/sparring/42140"
+   "url": "https://breakkonnect.com/sparring/42140",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -89,7 +94,9 @@
    },
    "id": "breakkonnect-3610-1742-42139",
    "stage": "1vs1 Youth Beginner Top 4 KnockOut",
-   "url": "https://breakkonnect.com/sparring/42139"
+   "url": "https://breakkonnect.com/sparring/42139",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

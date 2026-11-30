@@ -4,6 +4,9 @@
  "date": "2026-11-01",
  "year": 2026,
  "url": "https://and8.dance/en/stats/reports/5700",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/5700",
  "battles": [
   {
    "system": "WDSFSystem",
@@ -87,7 +90,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4657/?data=1&x=615&y=615&w=1225&type=r",
    "id": "and8-5700-4657-top8knockout-01",
-   "stage": "1vs1 Junior B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Junior B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -171,7 +176,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4657/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-5700-4657-top8knockout-02",
-   "stage": "1vs1 Junior B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Junior B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -255,7 +262,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4657/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-5700-4657-top8knockout-03",
-   "stage": "1vs1 Junior B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Junior B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -321,7 +330,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4657/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-5700-4657-top8knockout-04",
-   "stage": "1vs1 Junior B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Junior B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -387,7 +398,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4657/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-5700-4657-top8knockout-05",
-   "stage": "1vs1 Junior B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Junior B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -471,7 +484,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4657/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-5700-4657-top8knockout-06",
-   "stage": "1vs1 Junior B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Junior B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -537,7 +552,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4657/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-5700-4657-top8knockout-07",
-   "stage": "1vs1 Junior B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Junior B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -621,7 +638,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4658/?data=1&x=615&y=615&w=1225&type=r",
    "id": "and8-5700-4658-top8knockout-01",
-   "stage": "1vs1 Junior B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Junior B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -705,7 +724,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4658/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-5700-4658-top8knockout-02",
-   "stage": "1vs1 Junior B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Junior B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -789,7 +810,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4658/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-5700-4658-top8knockout-03",
-   "stage": "1vs1 Junior B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Junior B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -855,7 +878,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4658/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-5700-4658-top8knockout-04",
-   "stage": "1vs1 Junior B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Junior B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -921,7 +946,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4658/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-5700-4658-top8knockout-05",
-   "stage": "1vs1 Junior B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Junior B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -1005,7 +1032,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4658/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-5700-4658-top8knockout-06",
-   "stage": "1vs1 Junior B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Junior B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -1089,7 +1118,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4658/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-5700-4658-top8knockout-07",
-   "stage": "1vs1 Junior B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Junior B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -1173,7 +1204,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4659/?data=1&x=615&y=615&w=1225&type=r",
    "id": "and8-5700-4659-top8knockout-01",
-   "stage": "1vs1 Open B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Open B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -1257,7 +1290,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4659/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-5700-4659-top8knockout-02",
-   "stage": "1vs1 Open B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Open B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -1341,7 +1376,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4659/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-5700-4659-top8knockout-03",
-   "stage": "1vs1 Open B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Open B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -1425,7 +1462,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4659/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-5700-4659-top8knockout-04",
-   "stage": "1vs1 Open B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Open B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -1491,7 +1530,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4659/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-5700-4659-top8knockout-05",
-   "stage": "1vs1 Open B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Open B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -1557,7 +1598,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4659/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-5700-4659-top8knockout-06",
-   "stage": "1vs1 Open B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Open B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -1641,7 +1684,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4660/?data=1&x=615&y=615&w=1225&type=r",
    "id": "and8-5700-4660-top8knockout-01",
-   "stage": "1vs1 Open B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Open B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -1725,7 +1770,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4660/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-5700-4660-top8knockout-02",
-   "stage": "1vs1 Open B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Open B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -1809,7 +1856,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4660/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-5700-4660-top8knockout-03",
-   "stage": "1vs1 Open B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Open B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -1875,7 +1924,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4660/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-5700-4660-top8knockout-04",
-   "stage": "1vs1 Open B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Open B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -1941,7 +1992,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4660/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-5700-4660-top8knockout-05",
-   "stage": "1vs1 Open B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Open B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -2007,7 +2060,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4660/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-5700-4660-top8knockout-06",
-   "stage": "1vs1 Open B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Open B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "WDSFSystem",
@@ -2073,7 +2128,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5700/4660/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-5700-4660-top8knockout-07",
-   "stage": "1vs1 Open B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Open B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

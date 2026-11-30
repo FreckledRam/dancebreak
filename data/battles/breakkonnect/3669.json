@@ -4,6 +4,9 @@
  "date": "2025-06-14",
  "year": 2025,
  "url": "https://breakkonnect.com/event/3669",
+ "city": "San Francisco, CA",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/3669",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -36,7 +39,9 @@
    },
    "id": "breakkonnect-3669-1691-39087",
    "stage": "1vs1 7 TO SMOKE FOOTWORK Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/39087"
+   "url": "https://breakkonnect.com/sparring/39087",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -69,7 +74,9 @@
    },
    "id": "breakkonnect-3669-1691-39086",
    "stage": "1vs1 7 TO SMOKE FOOTWORK Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/39086"
+   "url": "https://breakkonnect.com/sparring/39086",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -102,7 +109,9 @@
    },
    "id": "breakkonnect-3669-1691-39085",
    "stage": "1vs1 7 TO SMOKE FOOTWORK Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/39085"
+   "url": "https://breakkonnect.com/sparring/39085",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -135,7 +144,9 @@
    },
    "id": "breakkonnect-3669-1691-39083",
    "stage": "1vs1 7 TO SMOKE FOOTWORK Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/39083"
+   "url": "https://breakkonnect.com/sparring/39083",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -168,7 +179,9 @@
    },
    "id": "breakkonnect-3669-1691-39084",
    "stage": "1vs1 7 TO SMOKE FOOTWORK Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/39084"
+   "url": "https://breakkonnect.com/sparring/39084",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -201,7 +214,9 @@
    },
    "id": "breakkonnect-3669-1691-39081",
    "stage": "1vs1 7 TO SMOKE FOOTWORK Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/39081"
+   "url": "https://breakkonnect.com/sparring/39081",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -234,7 +249,9 @@
    },
    "id": "breakkonnect-3669-1691-39082",
    "stage": "1vs1 7 TO SMOKE FOOTWORK Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/39082"
+   "url": "https://breakkonnect.com/sparring/39082",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -278,7 +295,9 @@
    },
    "id": "breakkonnect-3669-1691-39077",
    "stage": "1vs1 7 TO SMOKE FOOTWORK Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/39077"
+   "url": "https://breakkonnect.com/sparring/39077",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -319,7 +338,9 @@
    },
    "id": "breakkonnect-3669-1691-39078",
    "stage": "1vs1 7 TO SMOKE FOOTWORK Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/39078"
+   "url": "https://breakkonnect.com/sparring/39078",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -360,7 +381,9 @@
    },
    "id": "breakkonnect-3669-1691-39079",
    "stage": "1vs1 7 TO SMOKE FOOTWORK Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/39079"
+   "url": "https://breakkonnect.com/sparring/39079",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -401,7 +424,9 @@
    },
    "id": "breakkonnect-3669-1691-39080",
    "stage": "1vs1 7 TO SMOKE FOOTWORK Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/39080"
+   "url": "https://breakkonnect.com/sparring/39080",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -445,7 +470,9 @@
    },
    "id": "breakkonnect-3669-1691-39073",
    "stage": "1vs1 7 TO SMOKE FOOTWORK Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/39073"
+   "url": "https://breakkonnect.com/sparring/39073",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -489,7 +516,9 @@
    },
    "id": "breakkonnect-3669-1691-39074",
    "stage": "1vs1 7 TO SMOKE FOOTWORK Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/39074"
+   "url": "https://breakkonnect.com/sparring/39074",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -533,7 +562,9 @@
    },
    "id": "breakkonnect-3669-1691-39075",
    "stage": "1vs1 7 TO SMOKE FOOTWORK Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/39075"
+   "url": "https://breakkonnect.com/sparring/39075",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

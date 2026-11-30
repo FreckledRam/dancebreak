@@ -4,6 +4,9 @@
  "date": "2022-07-01",
  "year": 2022,
  "url": "https://and8.dance/en/stats/reports/3943",
+ "city": "Toronto",
+ "country": "Canada",
+ "place_url": "https://and8.dance/en/e/3943",
  "battles": [
   {
    "system": "Threefold",
@@ -137,7 +140,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3943/1138/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-3943-1138-top4knockout-01",
-   "stage": "1v1 Title Top 4 KnockOut"
+   "stage": "1v1 Title Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -271,7 +276,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3943/1138/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-3943-1138-top4knockout-02",
-   "stage": "1v1 Title Top 4 KnockOut"
+   "stage": "1v1 Title Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -405,7 +412,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3943/1138/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-3943-1138-top4knockout-03",
-   "stage": "1v1 Title Top 4 KnockOut"
+   "stage": "1v1 Title Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

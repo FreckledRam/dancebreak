@@ -4,6 +4,9 @@
  "date": "2026-01-28",
  "year": 2026,
  "url": "https://breakkonnect.com/event/4496",
+ "city": "Brooklyn, NY",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/4496",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -36,7 +39,9 @@
    },
    "id": "breakkonnect-4496-2256-60889",
    "stage": "1vs1 Kill-The-Beat Brawl Top 4 KnockOut",
-   "url": "https://breakkonnect.com/sparring/60889"
+   "url": "https://breakkonnect.com/sparring/60889",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -69,7 +74,9 @@
    },
    "id": "breakkonnect-4496-2256-60888",
    "stage": "1vs1 Kill-The-Beat Brawl Top 4 KnockOut",
-   "url": "https://breakkonnect.com/sparring/60888"
+   "url": "https://breakkonnect.com/sparring/60888",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -102,7 +109,9 @@
    },
    "id": "breakkonnect-4496-2256-60887",
    "stage": "1vs1 Kill-The-Beat Brawl Top 4 KnockOut",
-   "url": "https://breakkonnect.com/sparring/60887"
+   "url": "https://breakkonnect.com/sparring/60887",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

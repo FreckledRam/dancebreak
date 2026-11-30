@@ -4,6 +4,9 @@
  "date": "2024-05-11",
  "year": 2024,
  "url": "https://breakkonnect.com/event/2933",
+ "city": "San Diego, CA",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/2933",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -42,7 +45,9 @@
    },
    "id": "breakkonnect-2933-1266-25232",
    "stage": "1vs1 1v1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/25232"
+   "url": "https://breakkonnect.com/sparring/25232",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -78,7 +83,9 @@
    },
    "id": "breakkonnect-2933-1266-25231",
    "stage": "1vs1 1v1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/25231"
+   "url": "https://breakkonnect.com/sparring/25231",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -114,7 +121,9 @@
    },
    "id": "breakkonnect-2933-1266-25230",
    "stage": "1vs1 1v1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/25230"
+   "url": "https://breakkonnect.com/sparring/25230",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -150,7 +159,9 @@
    },
    "id": "breakkonnect-2933-1266-25228",
    "stage": "1vs1 1v1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/25228"
+   "url": "https://breakkonnect.com/sparring/25228",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -186,7 +197,9 @@
    },
    "id": "breakkonnect-2933-1266-25229",
    "stage": "1vs1 1v1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/25229"
+   "url": "https://breakkonnect.com/sparring/25229",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -222,7 +235,9 @@
    },
    "id": "breakkonnect-2933-1266-25226",
    "stage": "1vs1 1v1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/25226"
+   "url": "https://breakkonnect.com/sparring/25226",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -258,7 +273,9 @@
    },
    "id": "breakkonnect-2933-1266-25227",
    "stage": "1vs1 1v1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/25227"
+   "url": "https://breakkonnect.com/sparring/25227",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

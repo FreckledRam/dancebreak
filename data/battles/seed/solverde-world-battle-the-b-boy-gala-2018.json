@@ -4,6 +4,9 @@
  "date": "2018-11-03",
  "year": 2018,
  "url": "https://and8.dance/en/stats/reports/2906",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/2906",
  "battles": [
   {
    "id": "seed-RoundByRound-0085",
@@ -44,7 +47,9 @@
     "r3j1over": "red",
     "r3j2over": "red",
     "r3j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0086",
@@ -85,7 +90,9 @@
     "r3j1over": "red",
     "r3j2over": "red",
     "r3j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0087",
@@ -123,7 +130,9 @@
     "r2j1over": "red",
     "r2j2over": "blue",
     "r2j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0088",
@@ -161,7 +170,9 @@
     "r2j1over": "blue",
     "r2j2over": "red",
     "r2j3over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0089",
@@ -202,7 +213,9 @@
     "r3j1over": "blue",
     "r3j2over": "blue",
     "r3j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0090",
@@ -240,7 +253,9 @@
     "r2j1over": "red",
     "r2j2over": "red",
     "r2j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0091",
@@ -278,7 +293,9 @@
     "r2j1over": "red",
     "r2j2over": "red",
     "r2j3over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

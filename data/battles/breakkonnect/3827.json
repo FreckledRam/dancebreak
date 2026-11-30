@@ -4,6 +4,9 @@
  "date": "2025-04-05",
  "year": 2025,
  "url": "https://breakkonnect.com/event/3827",
+ "city": "Aurora, CO",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/3827",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -46,7 +49,9 @@
    },
    "id": "breakkonnect-3827-1809-43714",
    "stage": "1vs1 Division 1 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/43714"
+   "url": "https://breakkonnect.com/sparring/43714",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -89,7 +94,9 @@
    },
    "id": "breakkonnect-3827-1809-43713",
    "stage": "1vs1 Division 1 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/43713"
+   "url": "https://breakkonnect.com/sparring/43713",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -132,7 +139,9 @@
    },
    "id": "breakkonnect-3827-1809-43711",
    "stage": "1vs1 Division 1 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/43711"
+   "url": "https://breakkonnect.com/sparring/43711",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -175,7 +184,9 @@
    },
    "id": "breakkonnect-3827-1809-43712",
    "stage": "1vs1 Division 1 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/43712"
+   "url": "https://breakkonnect.com/sparring/43712",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -218,7 +229,9 @@
    },
    "id": "breakkonnect-3827-1809-43709",
    "stage": "1vs1 Division 1 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/43709"
+   "url": "https://breakkonnect.com/sparring/43709",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -261,7 +274,9 @@
    },
    "id": "breakkonnect-3827-1809-43710",
    "stage": "1vs1 Division 1 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/43710"
+   "url": "https://breakkonnect.com/sparring/43710",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

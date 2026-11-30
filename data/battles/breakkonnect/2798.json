@@ -4,6 +4,9 @@
  "date": "2024-02-17",
  "year": 2024,
  "url": "https://breakkonnect.com/event/2798",
+ "city": "Ann Arbor, MI",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/2798",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -36,7 +39,9 @@
    },
    "id": "breakkonnect-2798-1171-18373",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18373"
+   "url": "https://breakkonnect.com/sparring/18373",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -69,7 +74,9 @@
    },
    "id": "breakkonnect-2798-1171-18372",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18372"
+   "url": "https://breakkonnect.com/sparring/18372",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -102,7 +109,9 @@
    },
    "id": "breakkonnect-2798-1171-18371",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18371"
+   "url": "https://breakkonnect.com/sparring/18371",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -135,7 +144,9 @@
    },
    "id": "breakkonnect-2798-1171-18369",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18369"
+   "url": "https://breakkonnect.com/sparring/18369",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -168,7 +179,9 @@
    },
    "id": "breakkonnect-2798-1171-18370",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18370"
+   "url": "https://breakkonnect.com/sparring/18370",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -201,7 +214,9 @@
    },
    "id": "breakkonnect-2798-1171-18367",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18367"
+   "url": "https://breakkonnect.com/sparring/18367",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -234,7 +249,9 @@
    },
    "id": "breakkonnect-2798-1171-18368",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18368"
+   "url": "https://breakkonnect.com/sparring/18368",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -267,7 +284,9 @@
    },
    "id": "breakkonnect-2798-1171-18363",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18363"
+   "url": "https://breakkonnect.com/sparring/18363",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -300,7 +319,9 @@
    },
    "id": "breakkonnect-2798-1171-18364",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18364"
+   "url": "https://breakkonnect.com/sparring/18364",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -333,7 +354,9 @@
    },
    "id": "breakkonnect-2798-1171-18365",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18365"
+   "url": "https://breakkonnect.com/sparring/18365",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -366,7 +389,9 @@
    },
    "id": "breakkonnect-2798-1171-18366",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18366"
+   "url": "https://breakkonnect.com/sparring/18366",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -399,7 +424,9 @@
    },
    "id": "breakkonnect-2798-1171-18359",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18359"
+   "url": "https://breakkonnect.com/sparring/18359",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -432,7 +459,9 @@
    },
    "id": "breakkonnect-2798-1171-18360",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18360"
+   "url": "https://breakkonnect.com/sparring/18360",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -465,7 +494,9 @@
    },
    "id": "breakkonnect-2798-1171-18361",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18361"
+   "url": "https://breakkonnect.com/sparring/18361",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -498,7 +529,9 @@
    },
    "id": "breakkonnect-2798-1171-18362",
    "stage": "1vs1  Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/18362"
+   "url": "https://breakkonnect.com/sparring/18362",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

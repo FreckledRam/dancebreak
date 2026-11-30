@@ -4,6 +4,9 @@
  "date": "2023-05-07",
  "year": 2023,
  "url": "https://www.worlddancesport.org/Events/Almeria-Spain-06052023-07052023-8169",
+ "city": "Almeria",
+ "country": "Spain",
+ "place_url": "https://www.worlddancesport.org/Competitions/FinalBracket/European-Championship-Almeria-Adult-Breaking-1-vs-1-B-Boys-59551",
  "battles": [
   {
    "id": "seed-WDSFSystem-0985",
@@ -2497,7 +2500,9 @@
     "r2j9orig": "0",
     "r2j9exec": "1.2",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-WDSFSystem-1000",
@@ -2799,7 +2804,9 @@
     "r2j9orig": "0",
     "r2j9exec": "0.5",
     "r2j9musi": "0.7"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-WDSFSystem-1002",
@@ -3253,7 +3260,9 @@
     "r2j9orig": "0",
     "r2j9exec": "1.2",
     "r2j9musi": "-0.8"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-WDSFSystem-1005",
@@ -5267,7 +5276,9 @@
     "r2j5orig": "0",
     "r2j5exec": "0.9",
     "r2j5musi": "1.1"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-WDSFSystem-1019",
@@ -5871,7 +5882,9 @@
     "r3j5orig": "0",
     "r3j5exec": "0",
     "r3j5musi": "0.5"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-WDSFSystem-1025",
@@ -6475,7 +6488,9 @@
     "r2j5orig": "0.8",
     "r2j5exec": "1",
     "r2j5musi": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-WDSFSystem-1031",

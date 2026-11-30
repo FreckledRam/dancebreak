@@ -4,6 +4,9 @@
  "date": "2020-01-18",
  "year": 2020,
  "url": "https://and8.dance/en/stats/reports/3248",
+ "city": "Burghausen",
+ "country": "Germany",
+ "place_url": "https://and8.dance/en/e/3248",
  "battles": [
   {
    "id": "seed-Traditional-0422",
@@ -41,7 +44,9 @@
     "j3vote": "blue",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0423",
@@ -79,7 +84,9 @@
     "j3vote": "blue",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0424",
@@ -117,7 +124,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0425",
@@ -155,7 +164,9 @@
     "j3vote": "red",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0426",
@@ -193,7 +204,9 @@
     "j3vote": "red",
     "j4vote": "blue",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0427",
@@ -231,7 +244,9 @@
     "j3vote": "blue",
     "j4vote": "red",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0428",
@@ -269,7 +284,9 @@
     "j3vote": "red",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

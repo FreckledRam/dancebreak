@@ -4,6 +4,9 @@
  "date": "2021-11-14",
  "year": 2021,
  "url": "https://and8.dance/en/stats/reports/3767",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/3767",
  "battles": [
   {
    "system": "Threefold",
@@ -69,7 +72,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3767/901/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-3767-901-finalknockout-01",
-   "stage": "NBL 1vs1 Bgirls Final Knock-Out"
+   "stage": "NBL 1vs1 Bgirls Final Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -135,7 +140,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3767/900/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-3767-900-top8knockout-01",
-   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out"
+   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -201,7 +208,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3767/900/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-3767-900-top8knockout-02",
-   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out"
+   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -255,7 +264,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3767/900/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-3767-900-top8knockout-03",
-   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out"
+   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -309,7 +320,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3767/900/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-3767-900-top8knockout-04",
-   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out"
+   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -363,7 +376,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3767/900/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-3767-900-top8knockout-05",
-   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out"
+   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -417,7 +432,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3767/900/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-3767-900-top8knockout-06",
-   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out"
+   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -471,7 +488,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3767/900/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-3767-900-top8knockout-07",
-   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out"
+   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -525,7 +544,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3767/900/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-3767-900-top8knockout-08",
-   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out"
+   "stage": "NBL 1vs1 Bboys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

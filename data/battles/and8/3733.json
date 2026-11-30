@@ -4,6 +4,9 @@
  "date": "2021-10-16",
  "year": 2021,
  "url": "https://and8.dance/en/stats/reports/3733",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/3733",
  "battles": [
   {
    "system": "Threefold",
@@ -97,7 +100,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=615&y=175&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-01",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -191,7 +196,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=615&y=525&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-02",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -265,7 +272,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=745&y=360&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-03",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -339,7 +348,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=480&y=360&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-04",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -413,7 +424,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=785&y=495&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-05",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -507,7 +520,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=785&y=225&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-06",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -581,7 +596,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=440&y=495&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-07",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -655,7 +672,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=440&y=225&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-08",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -729,7 +748,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=1085&y=540&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-09",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -823,7 +844,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=1085&y=405&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-10",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -897,7 +920,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=1085&y=270&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-11",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -971,7 +996,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=1085&y=135&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-12",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1045,7 +1072,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=135&y=540&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-13",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1139,7 +1168,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=135&y=405&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-14",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1213,7 +1244,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=135&y=270&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-15",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1287,7 +1320,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/883/?data=1&x=135&y=135&w=1225&type=r",
    "id": "and8-3733-883-top16knockout-16",
-   "stage": "Bboy (age over 17) Top 16 Knock-Out"
+   "stage": "Bboy (age over 17) Top 16 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1381,7 +1416,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/884/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-3733-884-top8knockout-01",
-   "stage": "Bgirl (age over 17) Top 8 Knock-Out"
+   "stage": "Bgirl (age over 17) Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1455,7 +1492,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/884/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-3733-884-top8knockout-02",
-   "stage": "Bgirl (age over 17) Top 8 Knock-Out"
+   "stage": "Bgirl (age over 17) Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1529,7 +1568,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/884/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-3733-884-top8knockout-03",
-   "stage": "Bgirl (age over 17) Top 8 Knock-Out"
+   "stage": "Bgirl (age over 17) Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1603,7 +1644,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/884/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-3733-884-top8knockout-04",
-   "stage": "Bgirl (age over 17) Top 8 Knock-Out"
+   "stage": "Bgirl (age over 17) Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1677,7 +1720,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/884/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-3733-884-top8knockout-05",
-   "stage": "Bgirl (age over 17) Top 8 Knock-Out"
+   "stage": "Bgirl (age over 17) Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1751,7 +1796,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/884/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-3733-884-top8knockout-06",
-   "stage": "Bgirl (age over 17) Top 8 Knock-Out"
+   "stage": "Bgirl (age over 17) Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1825,7 +1872,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/884/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-3733-884-top8knockout-07",
-   "stage": "Bgirl (age over 17) Top 8 Knock-Out"
+   "stage": "Bgirl (age over 17) Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1899,7 +1948,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3733/884/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-3733-884-top8knockout-08",
-   "stage": "Bgirl (age over 17) Top 8 Knock-Out"
+   "stage": "Bgirl (age over 17) Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

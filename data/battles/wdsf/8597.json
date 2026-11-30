@@ -4,6 +4,9 @@
  "date": "2026-11-13",
  "year": 2026,
  "url": "https://www.worlddancesport.org/Events/Dakar-Senegal-12112026-13112026-8597",
+ "city": "Dakar",
+ "country": "Senegal",
+ "place_url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
  "battles": [
   {
    "system": "WDSFSystem",
@@ -207,7 +210,9 @@
    },
    "id": "wdsf-8597-64785-finalbracket-01",
    "stage": "1vs1 B-Girls Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "ESP",
+   "blue_country": "FRA"
   },
   {
    "system": "WDSFSystem",
@@ -411,7 +416,9 @@
    },
    "id": "wdsf-8597-64785-finalbracket-02",
    "stage": "1vs1 B-Girls Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "KOR",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -615,7 +622,9 @@
    },
    "id": "wdsf-8597-64785-finalbracket-03",
    "stage": "1vs1 B-Girls Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "MAR",
+   "blue_country": "KAZ"
   },
   {
    "system": "WDSFSystem",
@@ -819,7 +828,9 @@
    },
    "id": "wdsf-8597-64785-finalbracket-04",
    "stage": "1vs1 B-Girls Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "UKR",
+   "blue_country": "MAS"
   },
   {
    "system": "WDSFSystem",
@@ -1023,7 +1034,9 @@
    },
    "id": "wdsf-8597-64785-finalbracket-05",
    "stage": "1vs1 B-Girls Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "ESP",
+   "blue_country": "UKR"
   },
   {
    "system": "WDSFSystem",
@@ -1227,7 +1240,9 @@
    },
    "id": "wdsf-8597-64785-finalbracket-06",
    "stage": "1vs1 B-Girls Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "JPN",
+   "blue_country": "MAR"
   },
   {
    "system": "WDSFSystem",
@@ -1431,7 +1446,9 @@
    },
    "id": "wdsf-8597-64785-finalbracket-07",
    "stage": "1vs1 B-Girls Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "MAR",
+   "blue_country": "ESP"
   },
   {
    "system": "WDSFSystem",
@@ -1635,7 +1652,9 @@
    },
    "id": "wdsf-8597-64785-finalbracket-08",
    "stage": "1vs1 B-Girls Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "JPN",
+   "blue_country": "UKR"
   },
   {
    "system": "WDSFSystem",
@@ -1785,7 +1804,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-01",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "SEN",
+   "blue_country": "FRA"
   },
   {
    "system": "WDSFSystem",
@@ -1935,7 +1956,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-02",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "FRA",
+   "blue_country": "MAS"
   },
   {
    "system": "WDSFSystem",
@@ -2085,7 +2108,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-03",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "JPN",
+   "blue_country": "FRA"
   },
   {
    "system": "WDSFSystem",
@@ -2235,7 +2260,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-04",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "JPN",
+   "blue_country": "MAS"
   },
   {
    "system": "WDSFSystem",
@@ -2385,7 +2412,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-05",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "SEN",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -2535,7 +2564,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-06",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "MAS",
+   "blue_country": "SEN"
   },
   {
    "system": "WDSFSystem",
@@ -2685,7 +2716,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-07",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "BUL",
+   "blue_country": "USA"
   },
   {
    "system": "WDSFSystem",
@@ -2835,7 +2868,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-08",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "KAZ",
+   "blue_country": "BUL"
   },
   {
    "system": "WDSFSystem",
@@ -2985,7 +3020,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-09",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "UKR",
+   "blue_country": "BUL"
   },
   {
    "system": "WDSFSystem",
@@ -3135,7 +3172,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-10",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "KAZ",
+   "blue_country": "UKR"
   },
   {
    "system": "WDSFSystem",
@@ -3285,7 +3324,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-11",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "USA",
+   "blue_country": "KAZ"
   },
   {
    "system": "WDSFSystem",
@@ -3435,7 +3476,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-12",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "UKR",
+   "blue_country": "USA"
   },
   {
    "system": "WDSFSystem",
@@ -3585,7 +3628,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-13",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "MAR",
+   "blue_country": "ESP"
   },
   {
    "system": "WDSFSystem",
@@ -3735,7 +3780,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-14",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "GER",
+   "blue_country": "ESP"
   },
   {
    "system": "WDSFSystem",
@@ -3885,7 +3932,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-15",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "ESP",
+   "blue_country": "KOR"
   },
   {
    "system": "WDSFSystem",
@@ -4035,7 +4084,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-16",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "MAR",
+   "blue_country": "GER"
   },
   {
    "system": "WDSFSystem",
@@ -4185,7 +4236,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-17",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "GER",
+   "blue_country": "KOR"
   },
   {
    "system": "WDSFSystem",
@@ -4335,7 +4388,9 @@
    },
    "id": "wdsf-8597-64785-roundrobin-18",
    "stage": "1vs1 B-Girls Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Girls-64785",
+   "red_country": "KOR",
+   "blue_country": "MAR"
   },
   {
    "system": "WDSFSystem",
@@ -4539,7 +4594,9 @@
    },
    "id": "wdsf-8597-64786-finalbracket-01",
    "stage": "1vs1 B-Boys Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "DEN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -4743,7 +4800,9 @@
    },
    "id": "wdsf-8597-64786-finalbracket-02",
    "stage": "1vs1 B-Boys Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "ITA",
+   "blue_country": "BLR"
   },
   {
    "system": "WDSFSystem",
@@ -4947,7 +5006,9 @@
    },
    "id": "wdsf-8597-64786-finalbracket-03",
    "stage": "1vs1 B-Boys Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "MAR",
+   "blue_country": "TPE"
   },
   {
    "system": "WDSFSystem",
@@ -5151,7 +5212,9 @@
    },
    "id": "wdsf-8597-64786-finalbracket-04",
    "stage": "1vs1 B-Boys Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "POL",
+   "blue_country": "NED"
   },
   {
    "system": "WDSFSystem",
@@ -5355,7 +5418,9 @@
    },
    "id": "wdsf-8597-64786-finalbracket-05",
    "stage": "1vs1 B-Boys Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "CHN",
+   "blue_country": "BLR"
   },
   {
    "system": "WDSFSystem",
@@ -5559,7 +5624,9 @@
    },
    "id": "wdsf-8597-64786-finalbracket-06",
    "stage": "1vs1 B-Boys Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "TPE",
+   "blue_country": "POL"
   },
   {
    "system": "WDSFSystem",
@@ -5763,7 +5830,9 @@
    },
    "id": "wdsf-8597-64786-finalbracket-07",
    "stage": "1vs1 B-Boys Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "BLR",
+   "blue_country": "POL"
   },
   {
    "system": "WDSFSystem",
@@ -5967,7 +6036,9 @@
    },
    "id": "wdsf-8597-64786-finalbracket-08",
    "stage": "1vs1 B-Boys Youth Top 8 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "CHN",
+   "blue_country": "TPE"
   },
   {
    "system": "WDSFSystem",
@@ -6117,7 +6188,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-01",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "CHN",
+   "blue_country": "MAR"
   },
   {
    "system": "WDSFSystem",
@@ -6267,7 +6340,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-02",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "NED",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -6417,7 +6492,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-03",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "CHN",
+   "blue_country": "SEN"
   },
   {
    "system": "WDSFSystem",
@@ -6567,7 +6644,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-04",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "SEN",
+   "blue_country": "MAR"
   },
   {
    "system": "WDSFSystem",
@@ -6717,7 +6796,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-05",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "MAR",
+   "blue_country": "NED"
   },
   {
    "system": "WDSFSystem",
@@ -6867,7 +6948,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-06",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "SEN",
+   "blue_country": "NED"
   },
   {
    "system": "WDSFSystem",
@@ -7017,7 +7100,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-07",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "DEN",
+   "blue_country": "COL"
   },
   {
    "system": "WDSFSystem",
@@ -7167,7 +7252,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-08",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "BLR",
+   "blue_country": "COL"
   },
   {
    "system": "WDSFSystem",
@@ -7317,7 +7404,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-09",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "COL",
+   "blue_country": "POL"
   },
   {
    "system": "WDSFSystem",
@@ -7467,7 +7556,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-10",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "POL",
+   "blue_country": "DEN"
   },
   {
    "system": "WDSFSystem",
@@ -7617,7 +7708,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-11",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "DEN",
+   "blue_country": "BLR"
   },
   {
    "system": "WDSFSystem",
@@ -7767,7 +7860,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-12",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "POL",
+   "blue_country": "BLR"
   },
   {
    "system": "WDSFSystem",
@@ -7917,7 +8012,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-13",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "HKG",
+   "blue_country": "LAT"
   },
   {
    "system": "WDSFSystem",
@@ -8067,7 +8164,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-14",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "HKG",
+   "blue_country": "ITA"
   },
   {
    "system": "WDSFSystem",
@@ -8217,7 +8316,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-15",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "TPE",
+   "blue_country": "HKG"
   },
   {
    "system": "WDSFSystem",
@@ -8367,7 +8468,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-16",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "ITA",
+   "blue_country": "TPE"
   },
   {
    "system": "WDSFSystem",
@@ -8517,7 +8620,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-17",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "ITA",
+   "blue_country": "LAT"
   },
   {
    "system": "WDSFSystem",
@@ -8667,7 +8772,9 @@
    },
    "id": "wdsf-8597-64786-roundrobin-18",
    "stage": "1vs1 B-Boys Youth RoundRobin",
-   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786"
+   "url": "https://www.worlddancesport.org/Competitions/RoundRobin/Youth-Olympic-Games-Dakar-Youth-Breaking-1-vs-1-B-Boys-64786",
+   "red_country": "LAT",
+   "blue_country": "TPE"
   }
  ]
 }

@@ -4,6 +4,9 @@
  "date": "2022-09-03",
  "year": 2022,
  "url": "https://and8.dance/en/stats/reports/4174",
+ "city": "Taipeh",
+ "country": "Taiwan",
+ "place_url": "https://and8.dance/en/e/4174",
  "battles": [
   {
    "system": "Threefold",
@@ -97,7 +100,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4174/1243/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4174-1243-top4knockout-01",
-   "stage": "1vs1 Breaking Top 4 KnockOut"
+   "stage": "1vs1 Breaking Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -191,7 +196,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4174/1243/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-4174-1243-top4knockout-02",
-   "stage": "1vs1 Breaking Top 4 KnockOut"
+   "stage": "1vs1 Breaking Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -265,7 +272,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4174/1243/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-4174-1243-top4knockout-03",
-   "stage": "1vs1 Breaking Top 4 KnockOut"
+   "stage": "1vs1 Breaking Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -339,7 +348,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4174/1243/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-4174-1243-top4knockout-04",
-   "stage": "1vs1 Breaking Top 4 KnockOut"
+   "stage": "1vs1 Breaking Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

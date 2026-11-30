@@ -4,6 +4,9 @@
  "date": "2025-05-10",
  "year": 2025,
  "url": "https://breakkonnect.com/event/4070",
+ "city": "Honolulu, HI",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/4070",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -58,7 +61,9 @@
    },
    "id": "breakkonnect-4070-1990-50313",
    "stage": "1vs1 Division 3 Jr Olympic qualifying battle Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/50313"
+   "url": "https://breakkonnect.com/sparring/50313",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -116,7 +121,9 @@
    },
    "id": "breakkonnect-4070-1990-50312",
    "stage": "1vs1 Division 3 Jr Olympic qualifying battle Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/50312"
+   "url": "https://breakkonnect.com/sparring/50312",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -168,7 +175,9 @@
    },
    "id": "breakkonnect-4070-1990-50311",
    "stage": "1vs1 Division 3 Jr Olympic qualifying battle Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/50311"
+   "url": "https://breakkonnect.com/sparring/50311",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -211,7 +220,9 @@
    },
    "id": "breakkonnect-4070-1990-50309",
    "stage": "1vs1 Division 3 Jr Olympic qualifying battle Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/50309"
+   "url": "https://breakkonnect.com/sparring/50309",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -254,7 +265,9 @@
    },
    "id": "breakkonnect-4070-1990-50310",
    "stage": "1vs1 Division 3 Jr Olympic qualifying battle Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/50310"
+   "url": "https://breakkonnect.com/sparring/50310",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -297,7 +310,9 @@
    },
    "id": "breakkonnect-4070-1990-50307",
    "stage": "1vs1 Division 3 Jr Olympic qualifying battle Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/50307"
+   "url": "https://breakkonnect.com/sparring/50307",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -340,7 +355,9 @@
    },
    "id": "breakkonnect-4070-1990-50308",
    "stage": "1vs1 Division 3 Jr Olympic qualifying battle Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/50308"
+   "url": "https://breakkonnect.com/sparring/50308",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

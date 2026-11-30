@@ -4,6 +4,9 @@
  "date": "2025-03-16",
  "year": 2025,
  "url": "https://and8.dance/en/stats/reports/5074",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/5074",
  "battles": [
   {
    "system": "Threefold",
@@ -69,7 +72,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5074/3339/?data=1&x=615&y=615&w=1225&type=r",
    "id": "and8-5074-3339-top8knockout-01",
-   "stage": "1vs1 Breaking Top 8 KnockOut"
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -123,7 +128,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5074/3339/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-5074-3339-top8knockout-02",
-   "stage": "1vs1 Breaking Top 8 KnockOut"
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -177,7 +184,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5074/3339/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-5074-3339-top8knockout-03",
-   "stage": "1vs1 Breaking Top 8 KnockOut"
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -219,7 +228,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5074/3339/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-5074-3339-top8knockout-04",
-   "stage": "1vs1 Breaking Top 8 KnockOut"
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -261,7 +272,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5074/3339/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-5074-3339-top8knockout-05",
-   "stage": "1vs1 Breaking Top 8 KnockOut"
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -303,7 +316,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5074/3339/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-5074-3339-top8knockout-06",
-   "stage": "1vs1 Breaking Top 8 KnockOut"
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -345,7 +360,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5074/3339/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-5074-3339-top8knockout-07",
-   "stage": "1vs1 Breaking Top 8 KnockOut"
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

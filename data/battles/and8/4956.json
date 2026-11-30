@@ -4,6 +4,9 @@
  "date": "2025-02-16",
  "year": 2025,
  "url": "https://and8.dance/en/stats/reports/4956",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/4956",
  "battles": [
   {
    "system": "SingleSlider",
@@ -42,7 +45,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3045/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4956-3045-top4knockout-01",
-   "stage": "Youth 1v1 Breaking U9 Top 4 KnockOut"
+   "stage": "Youth 1v1 Breaking U9 Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -78,7 +83,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3045/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-4956-3045-top4knockout-02",
-   "stage": "Youth 1v1 Breaking U9 Top 4 KnockOut"
+   "stage": "Youth 1v1 Breaking U9 Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -114,7 +121,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3045/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-4956-3045-top4knockout-03",
-   "stage": "Youth 1v1 Breaking U9 Top 4 KnockOut"
+   "stage": "Youth 1v1 Breaking U9 Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -153,7 +162,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3046/?data=1&x=615&y=615&w=1225&type=r",
    "id": "and8-4956-3046-top8knockout-01",
-   "stage": "Youth 1v1 Breaking U13 Top 8 KnockOut"
+   "stage": "Youth 1v1 Breaking U13 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -189,7 +200,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3046/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-4956-3046-top8knockout-02",
-   "stage": "Youth 1v1 Breaking U13 Top 8 KnockOut"
+   "stage": "Youth 1v1 Breaking U13 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -225,7 +238,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3046/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-4956-3046-top8knockout-03",
-   "stage": "Youth 1v1 Breaking U13 Top 8 KnockOut"
+   "stage": "Youth 1v1 Breaking U13 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -258,7 +273,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3046/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-4956-3046-top8knockout-04",
-   "stage": "Youth 1v1 Breaking U13 Top 8 KnockOut"
+   "stage": "Youth 1v1 Breaking U13 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -291,7 +308,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3046/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-4956-3046-top8knockout-05",
-   "stage": "Youth 1v1 Breaking U13 Top 8 KnockOut"
+   "stage": "Youth 1v1 Breaking U13 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -324,7 +343,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3046/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-4956-3046-top8knockout-06",
-   "stage": "Youth 1v1 Breaking U13 Top 8 KnockOut"
+   "stage": "Youth 1v1 Breaking U13 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -357,7 +378,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3046/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-4956-3046-top8knockout-07",
-   "stage": "Youth 1v1 Breaking U13 Top 8 KnockOut"
+   "stage": "Youth 1v1 Breaking U13 Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -396,7 +419,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3047/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4956-3047-top4knockout-01",
-   "stage": "Youth 1v1 Breaking U17 Top 4 KnockOut"
+   "stage": "Youth 1v1 Breaking U17 Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -432,7 +457,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3047/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-4956-3047-top4knockout-02",
-   "stage": "Youth 1v1 Breaking U17 Top 4 KnockOut"
+   "stage": "Youth 1v1 Breaking U17 Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -471,7 +498,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3047/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-4956-3047-top4knockout-03",
-   "stage": "Youth 1v1 Breaking U17 Top 4 KnockOut"
+   "stage": "Youth 1v1 Breaking U17 Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -530,7 +559,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3049/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-4956-3049-top4knockout-01",
-   "stage": "1vs1 Breaking Top 4 KnockOut"
+   "stage": "1vs1 Breaking Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -589,7 +620,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3049/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-4956-3049-top4knockout-02",
-   "stage": "1vs1 Breaking Top 4 KnockOut"
+   "stage": "1vs1 Breaking Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "SingleSlider",
@@ -648,7 +681,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4956/3049/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-4956-3049-top4knockout-03",
-   "stage": "1vs1 Breaking Top 4 KnockOut"
+   "stage": "1vs1 Breaking Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

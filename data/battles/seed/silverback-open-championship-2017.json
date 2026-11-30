@@ -4,6 +4,9 @@
  "date": "2017-10-07",
  "year": 2017,
  "url": "https://and8.dance/en/stats/reports/947",
+ "city": "Philadelphia/Wayne",
+ "country": "USA",
+ "place_url": "https://and8.dance/en/e/947",
  "battles": [
   {
    "id": "seed-RoundByRound-0181",
@@ -79,7 +82,9 @@
     "_c63": "blue",
     "_c64": "red"
    },
-   "video": "https://www.youtube.com/watch?v=FahVBNlOJEI"
+   "video": "https://www.youtube.com/watch?v=FahVBNlOJEI",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0182",
@@ -134,7 +139,9 @@
     "r2j6over": "red",
     "r2j7over": "red"
    },
-   "video": "https://www.youtube.com/watch?v=WDOu2WVIsS0"
+   "video": "https://www.youtube.com/watch?v=WDOu2WVIsS0",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0183",
@@ -189,7 +196,9 @@
     "r2j6over": "red",
     "r2j7over": "red"
    },
-   "video": "https://www.youtube.com/watch?v=du-MXYRPLlw"
+   "video": "https://www.youtube.com/watch?v=du-MXYRPLlw",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0184",
@@ -251,7 +260,9 @@
     "r3j6over": "blue",
     "r3j7over": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=2KgSIq212Cc"
+   "video": "https://www.youtube.com/watch?v=2KgSIq212Cc",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0185",
@@ -306,7 +317,9 @@
     "r2j6over": "blue",
     "r2j7over": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=QquF98eCV-0"
+   "video": "https://www.youtube.com/watch?v=QquF98eCV-0",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0186",
@@ -361,7 +374,9 @@
     "r2j6over": "blue",
     "r2j7over": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=nE7TzdZDN1s"
+   "video": "https://www.youtube.com/watch?v=nE7TzdZDN1s",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0187",
@@ -416,7 +431,9 @@
     "r2j6over": "red",
     "r2j7over": "red"
    },
-   "video": "https://www.youtube.com/watch?v=-pgrl2DoWUg"
+   "video": "https://www.youtube.com/watch?v=-pgrl2DoWUg",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0188",
@@ -471,7 +488,9 @@
     "r2j6over": "blue",
     "r2j7over": "red"
    },
-   "video": "https://www.youtube.com/watch?v=B4V-jEi223o"
+   "video": "https://www.youtube.com/watch?v=B4V-jEi223o",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0189",
@@ -526,7 +545,9 @@
     "r2j6over": "red",
     "r2j7over": "red"
    },
-   "video": "https://www.youtube.com/watch?v=2syXVAlruKc"
+   "video": "https://www.youtube.com/watch?v=2syXVAlruKc",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0190",
@@ -580,7 +601,9 @@
     "r2j5over": "blue",
     "r2j6over": "red",
     "r2j7over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0191",
@@ -635,7 +658,9 @@
     "r2j6over": "blue",
     "r2j7over": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=CaLzjk5t8qE"
+   "video": "https://www.youtube.com/watch?v=CaLzjk5t8qE",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0192",
@@ -690,7 +715,9 @@
     "r2j6over": "blue",
     "r2j7over": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=0Abw4Mhz3Yg"
+   "video": "https://www.youtube.com/watch?v=0Abw4Mhz3Yg",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0193",
@@ -745,7 +772,9 @@
     "r2j6over": "red",
     "r2j7over": "red"
    },
-   "video": "https://www.youtube.com/watch?v=cE1ChXhSK-4"
+   "video": "https://www.youtube.com/watch?v=cE1ChXhSK-4",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0194",
@@ -800,7 +829,9 @@
     "r2j6over": "red",
     "r2j7over": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=Lg6ndRRCXYE"
+   "video": "https://www.youtube.com/watch?v=Lg6ndRRCXYE",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0195",
@@ -855,7 +886,9 @@
     "r2j6over": "red",
     "r2j7over": "red"
    },
-   "video": "https://www.youtube.com/watch?v=WNvyXAq6Awk"
+   "video": "https://www.youtube.com/watch?v=WNvyXAq6Awk",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0196",
@@ -903,7 +936,9 @@
     "r1j6over": "blue",
     "r1j7over": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=6PiLigEzuc8"
+   "video": "https://www.youtube.com/watch?v=6PiLigEzuc8",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0197",
@@ -951,7 +986,9 @@
     "r1j6over": "blue",
     "r1j7over": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=4A4edYosA3I"
+   "video": "https://www.youtube.com/watch?v=4A4edYosA3I",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0198",
@@ -999,7 +1036,9 @@
     "r1j6over": "blue",
     "r1j7over": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=WvFvDLyhN3c"
+   "video": "https://www.youtube.com/watch?v=WvFvDLyhN3c",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0199",
@@ -1047,7 +1086,9 @@
     "r1j6over": "red",
     "r1j7over": "red"
    },
-   "video": "https://www.youtube.com/watch?v=_V2DVZWJds4"
+   "video": "https://www.youtube.com/watch?v=_V2DVZWJds4",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0200",
@@ -1095,7 +1136,9 @@
     "r1j6over": "blue",
     "r1j7over": "red"
    },
-   "video": "https://www.youtube.com/watch?v=RU2_w0E3qD0"
+   "video": "https://www.youtube.com/watch?v=RU2_w0E3qD0",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0201",
@@ -1142,7 +1185,9 @@
     "r1j5over": "red",
     "r1j6over": "red",
     "r1j7over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0202",
@@ -1190,7 +1235,9 @@
     "r1j6over": "red",
     "r1j7over": "red"
    },
-   "video": "https://www.youtube.com/watch?v=c_9L_suBAhU"
+   "video": "https://www.youtube.com/watch?v=c_9L_suBAhU",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0203",
@@ -1238,7 +1285,9 @@
     "r1j6over": "red",
     "r1j7over": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=xHar95hqCq4"
+   "video": "https://www.youtube.com/watch?v=xHar95hqCq4",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0204",
@@ -1285,7 +1334,9 @@
     "r1j5over": "blue",
     "r1j6over": "red",
     "r1j7over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0205",
@@ -1332,7 +1383,9 @@
     "r1j5over": "red",
     "r1j6over": "red",
     "r1j7over": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0206",
@@ -1380,7 +1433,9 @@
     "r1j6over": "blue",
     "r1j7over": "red"
    },
-   "video": "https://www.youtube.com/watch?v=lVnqlEAkneM"
+   "video": "https://www.youtube.com/watch?v=lVnqlEAkneM",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0207",
@@ -1428,7 +1483,9 @@
     "r1j6over": "red",
     "r1j7over": "red"
    },
-   "video": "https://www.youtube.com/watch?v=Kz3wcUXtvP4"
+   "video": "https://www.youtube.com/watch?v=Kz3wcUXtvP4",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0208",
@@ -1476,7 +1533,9 @@
     "r1j6over": "red",
     "r1j7over": "red"
    },
-   "video": "https://www.youtube.com/watch?v=wSAZr-NHw7Q"
+   "video": "https://www.youtube.com/watch?v=wSAZr-NHw7Q",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0209",
@@ -1524,7 +1583,9 @@
     "r1j6over": "blue",
     "r1j7over": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=S0JTHZvcjJw"
+   "video": "https://www.youtube.com/watch?v=S0JTHZvcjJw",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0210",
@@ -1572,7 +1633,9 @@
     "r1j6over": "red",
     "r1j7over": "red"
    },
-   "video": "https://www.youtube.com/watch?v=nXlAsmvfA5w"
+   "video": "https://www.youtube.com/watch?v=nXlAsmvfA5w",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-RoundByRound-0211",
@@ -1619,7 +1682,9 @@
     "r1j5over": "red",
     "r1j6over": "blue",
     "r1j7over": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

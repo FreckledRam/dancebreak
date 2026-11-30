@@ -4,6 +4,9 @@
  "date": "2025-03-16",
  "year": 2025,
  "url": "https://breakkonnect.com/event/3795",
+ "city": "San Jose, CA",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/3795",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -55,7 +58,9 @@
    },
    "id": "breakkonnect-3795-1858-45400",
    "stage": "1vs1 Finals Division 3 Final KnockOut",
-   "url": "https://breakkonnect.com/sparring/45400"
+   "url": "https://breakkonnect.com/sparring/45400",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

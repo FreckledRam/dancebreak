@@ -4,6 +4,9 @@
  "date": "2021-06-26",
  "year": 2021,
  "url": "https://and8.dance/en/stats/reports/3677",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/3677",
  "battles": [
   {
    "id": "seed-Trivium-0902",
@@ -161,7 +164,9 @@
     "r3j5crea": "0",
     "r3j5pers": "0"
    },
-   "video": "https://www.youtube.com/watch?v=DRZ1nIsMTa0"
+   "video": "https://www.youtube.com/watch?v=DRZ1nIsMTa0",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0903",
@@ -316,7 +321,9 @@
     "r3j5crea": "0",
     "r3j5pers": "0"
    },
-   "video": "https://www.youtube.com/watch?v=GuhcnlY2_rk"
+   "video": "https://www.youtube.com/watch?v=GuhcnlY2_rk",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0904",
@@ -433,7 +440,9 @@
     "r2j5crea": "1",
     "r2j5pers": "0.67",
     "r2j5but1": "1x Slip"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0905",
@@ -548,7 +557,9 @@
     "r2j5musi": "1.2",
     "r2j5crea": "0",
     "r2j5pers": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0906",
@@ -663,7 +674,9 @@
     "r2j5musi": "0",
     "r2j5crea": "0",
     "r2j5pers": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0907",
@@ -778,7 +791,9 @@
     "r2j5musi": "0",
     "r2j5crea": "0",
     "r2j5pers": "0.13"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0908",
@@ -895,7 +910,9 @@
     "r2j5crea": "1",
     "r2j5pers": "0.67",
     "r2j5but1": "1x Slip"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0909",
@@ -1009,7 +1026,9 @@
     "r2j5musi": "0",
     "r2j5crea": "0",
     "r2j5pers": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0910",
@@ -1125,7 +1144,9 @@
     "r2j5musi": "1.2",
     "r2j5crea": "-2.2",
     "r2j5pers": "-1.07"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0911",
@@ -1240,7 +1261,9 @@
     "r2j5musi": "0",
     "r2j5crea": "0",
     "r2j5pers": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0912",
@@ -1356,7 +1379,9 @@
     "r2j5musi": "0",
     "r2j5crea": "3.6",
     "r2j5pers": "1.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0913",
@@ -1473,7 +1498,9 @@
     "r2j5crea": "-1",
     "r2j5pers": "-2.67",
     "r2j5but2": "1x Slip"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0914",
@@ -1588,7 +1615,9 @@
     "r2j5musi": "0",
     "r2j5crea": "0",
     "r2j5pers": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0915",
@@ -1745,7 +1774,9 @@
     "r3j5crea": "2",
     "r3j5pers": "1.33",
     "r3j5but1": "1x Bite"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0916",
@@ -1860,7 +1891,9 @@
     "r2j5musi": "1.87",
     "r2j5crea": "2.4",
     "r2j5pers": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0917",
@@ -1976,7 +2009,9 @@
     "r2j5musi": "0",
     "r2j5crea": "1.6",
     "r2j5pers": "0"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0918",
@@ -2131,7 +2166,9 @@
     "r3j5crea": "0",
     "r3j5pers": "-0.13"
    },
-   "video": "https://www.youtube.com/watch?v=-wZyZh0RMLo"
+   "video": "https://www.youtube.com/watch?v=-wZyZh0RMLo",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0919",
@@ -2286,7 +2323,9 @@
     "r3j5crea": "0",
     "r3j5pers": "0.93"
    },
-   "video": "https://www.youtube.com/watch?v=pf78uOxRpuI"
+   "video": "https://www.youtube.com/watch?v=pf78uOxRpuI",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0920",
@@ -2402,7 +2441,9 @@
     "r2j5crea": "0",
     "r2j5pers": "-0.93"
    },
-   "video": "https://www.youtube.com/watch?v=fTNTzo5EF8U"
+   "video": "https://www.youtube.com/watch?v=fTNTzo5EF8U",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0921",
@@ -2518,7 +2559,9 @@
     "r2j5crea": "0",
     "r2j5pers": "0.93"
    },
-   "video": "https://www.youtube.com/watch?v=9EGIdwZp6BA"
+   "video": "https://www.youtube.com/watch?v=9EGIdwZp6BA",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0922",
@@ -2635,7 +2678,9 @@
     "r2j5crea": "4.2",
     "r2j5pers": "0"
    },
-   "video": "https://www.youtube.com/watch?v=L5bbUHrLkMA"
+   "video": "https://www.youtube.com/watch?v=L5bbUHrLkMA",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0923",
@@ -2752,7 +2797,9 @@
     "r2j5crea": "2.4",
     "r2j5pers": "2.13"
    },
-   "video": "https://www.youtube.com/watch?v=x1O96GaZPJk"
+   "video": "https://www.youtube.com/watch?v=x1O96GaZPJk",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0924",
@@ -2867,7 +2914,9 @@
     "r2j5crea": "0",
     "r2j5pers": "2"
    },
-   "video": "https://www.youtube.com/watch?v=MuwK48jp5tE"
+   "video": "https://www.youtube.com/watch?v=MuwK48jp5tE",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0925",
@@ -2983,7 +3032,9 @@
     "r2j5crea": "0",
     "r2j5pers": "0"
    },
-   "video": "https://www.youtube.com/watch?v=nnGug7B_R7Q"
+   "video": "https://www.youtube.com/watch?v=nnGug7B_R7Q",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0926",
@@ -3058,7 +3109,9 @@
     "r1j5crea": "-2",
     "r1j5pers": "-2.4"
    },
-   "video": "https://www.youtube.com/watch?v=PWt2xe2gvzw"
+   "video": "https://www.youtube.com/watch?v=PWt2xe2gvzw",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0927",
@@ -3133,7 +3186,9 @@
     "r1j5crea": "0",
     "r1j5pers": "-0.67"
    },
-   "video": "https://www.youtube.com/watch?v=zw1JOofL5Kg"
+   "video": "https://www.youtube.com/watch?v=zw1JOofL5Kg",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0928",
@@ -3209,7 +3264,9 @@
     "r1j5crea": "0",
     "r1j5pers": "4.8"
    },
-   "video": "https://www.youtube.com/watch?v=uYvhME7OusM"
+   "video": "https://www.youtube.com/watch?v=uYvhME7OusM",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0929",
@@ -3283,7 +3340,9 @@
     "r1j5crea": "0",
     "r1j5pers": "0"
    },
-   "video": "https://www.youtube.com/watch?v=G9cU7R998WI"
+   "video": "https://www.youtube.com/watch?v=G9cU7R998WI",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0930",
@@ -3358,7 +3417,9 @@
     "r1j5crea": "0",
     "r1j5pers": "1.73"
    },
-   "video": "https://www.youtube.com/watch?v=fjDxRH_afBo"
+   "video": "https://www.youtube.com/watch?v=fjDxRH_afBo",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0931",
@@ -3434,7 +3495,9 @@
     "r1j5crea": "1",
     "r1j5pers": "0"
    },
-   "video": "https://www.youtube.com/watch?v=1I6bKpaJ8lo"
+   "video": "https://www.youtube.com/watch?v=1I6bKpaJ8lo",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0932",
@@ -3510,7 +3573,9 @@
     "r1j5crea": "0",
     "r1j5pers": "0"
    },
-   "video": "https://www.youtube.com/watch?v=pq6IktaoOg0"
+   "video": "https://www.youtube.com/watch?v=pq6IktaoOg0",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0933",
@@ -3585,7 +3650,9 @@
     "r1j5crea": "0.6",
     "r1j5pers": "0"
    },
-   "video": "https://www.youtube.com/watch?v=b4Zd2do16gs"
+   "video": "https://www.youtube.com/watch?v=b4Zd2do16gs",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0934",
@@ -3661,7 +3728,9 @@
     "r1j5pers": "2.8",
     "r1j5but1": "1x Slip"
    },
-   "video": "https://www.youtube.com/watch?v=dyHnHW0hP_M"
+   "video": "https://www.youtube.com/watch?v=dyHnHW0hP_M",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0935",
@@ -3737,7 +3806,9 @@
     "r1j5crea": "7.6",
     "r1j5pers": "4.8"
    },
-   "video": "https://www.youtube.com/watch?v=5jmaFQlf70c"
+   "video": "https://www.youtube.com/watch?v=5jmaFQlf70c",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0936",
@@ -3812,7 +3883,9 @@
     "r1j5crea": "0",
     "r1j5pers": "0"
    },
-   "video": "https://www.youtube.com/watch?v=IUWQLkEOUfw"
+   "video": "https://www.youtube.com/watch?v=IUWQLkEOUfw",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0937",
@@ -3887,7 +3960,9 @@
     "r1j5crea": "-6.6",
     "r1j5pers": "2.8"
    },
-   "video": "https://www.youtube.com/watch?v=Z2YYN_6hrU0"
+   "video": "https://www.youtube.com/watch?v=Z2YYN_6hrU0",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0938",
@@ -3963,7 +4038,9 @@
     "r1j5crea": "-2.2",
     "r1j5pers": "-8.53"
    },
-   "video": "https://www.youtube.com/watch?v=QRnPif0Ldu8"
+   "video": "https://www.youtube.com/watch?v=QRnPif0Ldu8",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0939",
@@ -4039,7 +4116,9 @@
     "r1j5crea": "0",
     "r1j5pers": "0"
    },
-   "video": "https://www.youtube.com/watch?v=AQtUK1x8GXk"
+   "video": "https://www.youtube.com/watch?v=AQtUK1x8GXk",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0940",
@@ -4115,7 +4194,9 @@
     "r1j5crea": "3.8",
     "r1j5pers": "-2.53"
    },
-   "video": "https://www.youtube.com/watch?v=B0goDdxwofU"
+   "video": "https://www.youtube.com/watch?v=B0goDdxwofU",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0941",
@@ -4192,7 +4273,9 @@
     "r1j5pers": "0.67",
     "r1j5but1": "1x Slip"
    },
-   "video": "https://www.youtube.com/watch?v=8wK98Zivfzg"
+   "video": "https://www.youtube.com/watch?v=8wK98Zivfzg",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0942",
@@ -4268,7 +4351,9 @@
     "r1j5crea": "0",
     "r1j5pers": "-5.2"
    },
-   "video": "https://www.youtube.com/watch?v=ufJpKPv06Vs"
+   "video": "https://www.youtube.com/watch?v=ufJpKPv06Vs",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0943",
@@ -4343,7 +4428,9 @@
     "r1j5crea": "-2.8",
     "r1j5pers": "-5.87"
    },
-   "video": "https://www.youtube.com/watch?v=vipJD6NXKSQ"
+   "video": "https://www.youtube.com/watch?v=vipJD6NXKSQ",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0944",
@@ -4419,7 +4506,9 @@
     "r1j5crea": "0",
     "r1j5pers": "-2.4"
    },
-   "video": "https://www.youtube.com/watch?v=kxWzn2w01wc"
+   "video": "https://www.youtube.com/watch?v=kxWzn2w01wc",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0945",
@@ -4495,7 +4584,9 @@
     "r1j5crea": "-3.4",
     "r1j5pers": "-1.2"
    },
-   "video": "https://www.youtube.com/watch?v=SZZ1_dX3LLg"
+   "video": "https://www.youtube.com/watch?v=SZZ1_dX3LLg",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0946",
@@ -4572,7 +4663,9 @@
     "r1j5pers": "5.2",
     "r1j5but1": "2x Slip"
    },
-   "video": "https://www.youtube.com/watch?v=J4ac3y5XiBI"
+   "video": "https://www.youtube.com/watch?v=J4ac3y5XiBI",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0947",
@@ -4648,7 +4741,9 @@
     "r1j5crea": "-4.6",
     "r1j5pers": "-1.33"
    },
-   "video": "https://www.youtube.com/watch?v=VJRO9A3DtOs"
+   "video": "https://www.youtube.com/watch?v=VJRO9A3DtOs",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0948",
@@ -4724,7 +4819,9 @@
     "r1j5crea": "0.4",
     "r1j5pers": "0"
    },
-   "video": "https://www.youtube.com/watch?v=7uixOROvOV0"
+   "video": "https://www.youtube.com/watch?v=7uixOROvOV0",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Trivium-0949",
@@ -4800,7 +4897,9 @@
     "r1j5pers": "0",
     "r1j5but1": "1x Slip"
    },
-   "video": "https://www.youtube.com/watch?v=qR-eAJO1gIs"
+   "video": "https://www.youtube.com/watch?v=qR-eAJO1gIs",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

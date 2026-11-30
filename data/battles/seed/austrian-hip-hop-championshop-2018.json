@@ -4,6 +4,9 @@
  "date": "2018-04-28",
  "year": 2018,
  "url": "https://and8.dance/en/stats/reports/1912",
+ "city": "Dornbirn",
+ "country": "Austria",
+ "place_url": "https://and8.dance/en/e/1912",
  "battles": [
   {
    "id": "seed-SingleSlider-0728",
@@ -42,7 +45,9 @@
     "r3j1over": "3",
     "r3j2over": "7",
     "r3j3over": "9"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0729",
@@ -81,7 +86,9 @@
     "r3j1over": "29",
     "r3j2over": "2",
     "r3j3over": "9"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0730",
@@ -117,7 +124,9 @@
     "r2j1over": "1",
     "r2j2over": "-2",
     "r2j3over": "14"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0731",
@@ -150,7 +159,9 @@
     "r1j1over": "4",
     "r1j2over": "24",
     "r1j3over": "16"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0732",
@@ -183,7 +194,9 @@
     "r1j1over": "-4",
     "r1j2over": "12",
     "r1j3over": "-18"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0733",
@@ -216,7 +229,9 @@
     "r1j1over": "4",
     "r1j2over": "-6",
     "r1j3over": "-10"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0734",
@@ -249,7 +264,9 @@
     "r1j1over": "-26",
     "r1j2over": "-5",
     "r1j3over": "23"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0735",
@@ -288,7 +305,9 @@
     "r3j1over": "6",
     "r3j2over": "-1",
     "r3j3over": "6"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0736",
@@ -324,7 +343,9 @@
     "r2j1over": "3",
     "r2j2over": "-6",
     "r2j3over": "8"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0737",
@@ -363,7 +384,9 @@
     "r3j1over": "44",
     "r3j2over": "12",
     "r3j3over": "46"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0738",
@@ -396,7 +419,9 @@
     "r1j1over": "51",
     "r1j2over": "26",
     "r1j3over": "31"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0739",
@@ -429,7 +454,9 @@
     "r1j1over": "-30",
     "r1j2over": "-11",
     "r1j3over": "-33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0740",
@@ -462,7 +489,9 @@
     "r1j1over": "-100",
     "r1j2over": "-64",
     "r1j3over": "-100"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0741",
@@ -495,7 +524,9 @@
     "r1j1over": "16",
     "r1j2over": "17",
     "r1j3over": "15"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

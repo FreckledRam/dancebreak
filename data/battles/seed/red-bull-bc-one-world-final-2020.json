@@ -4,6 +4,9 @@
  "date": "2020-11-28",
  "year": 2020,
  "url": "https://and8.dance/en/stats/reports/3602",
+ "city": "Salzburg",
+ "country": "Austria",
+ "place_url": "https://and8.dance/en/e/3602",
  "battles": [
   {
    "id": "seed-Traditional-0327",
@@ -42,7 +45,9 @@
     "j4vote": "blue",
     "j5vote": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=ne_w_zaNOLs"
+   "video": "https://www.youtube.com/watch?v=ne_w_zaNOLs",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0328",
@@ -81,7 +86,9 @@
     "j4vote": "red",
     "j5vote": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=vgs2VXp78bc"
+   "video": "https://www.youtube.com/watch?v=vgs2VXp78bc",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0329",
@@ -120,7 +127,9 @@
     "j4vote": "red",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=YRdkxsfoo9c"
+   "video": "https://www.youtube.com/watch?v=YRdkxsfoo9c",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0330",
@@ -159,7 +168,9 @@
     "j4vote": "red",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=qrmkQKLEcAw"
+   "video": "https://www.youtube.com/watch?v=qrmkQKLEcAw",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0331",
@@ -198,7 +209,9 @@
     "j4vote": "red",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=R6vHm_97eBA"
+   "video": "https://www.youtube.com/watch?v=R6vHm_97eBA",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0332",
@@ -237,7 +250,9 @@
     "j4vote": "red",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=vWRZ6hdlwYo"
+   "video": "https://www.youtube.com/watch?v=vWRZ6hdlwYo",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0333",
@@ -276,7 +291,9 @@
     "j4vote": "blue",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=pdNP0-pSpTQ"
+   "video": "https://www.youtube.com/watch?v=pdNP0-pSpTQ",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0334",
@@ -315,7 +332,9 @@
     "j4vote": "red",
     "j5vote": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=jmLSoBxxyhc"
+   "video": "https://www.youtube.com/watch?v=jmLSoBxxyhc",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0335",
@@ -354,7 +373,9 @@
     "j4vote": "blue",
     "j5vote": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=zvWiTWT3T2M"
+   "video": "https://www.youtube.com/watch?v=zvWiTWT3T2M",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0336",
@@ -393,7 +414,9 @@
     "j4vote": "red",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=Pan5R6HxlgI"
+   "video": "https://www.youtube.com/watch?v=Pan5R6HxlgI",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0337",
@@ -432,7 +455,9 @@
     "j4vote": "blue",
     "j5vote": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=f4PNzVPs5aY"
+   "video": "https://www.youtube.com/watch?v=f4PNzVPs5aY",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0338",
@@ -470,7 +495,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0339",
@@ -509,7 +536,9 @@
     "j4vote": "red",
     "j5vote": "blue"
    },
-   "video": "https://www.youtube.com/watch?v=J8DNK2qLe-s"
+   "video": "https://www.youtube.com/watch?v=J8DNK2qLe-s",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0340",
@@ -548,7 +577,9 @@
     "j4vote": "red",
     "j5vote": "red"
    },
-   "video": "https://www.youtube.com/watch?v=x3uelTisF6g"
+   "video": "https://www.youtube.com/watch?v=x3uelTisF6g",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

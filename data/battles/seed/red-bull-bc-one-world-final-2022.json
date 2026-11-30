@@ -4,6 +4,9 @@
  "date": "2022-11-12",
  "year": 2022,
  "url": "https://and8.dance/en/stats/reports/3866",
+ "city": "New York",
+ "country": "USA",
+ "place_url": "https://and8.dance/en/e/3866",
  "battles": [
   {
    "id": "seed-Traditional-0144",
@@ -41,7 +44,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0145",
@@ -79,7 +84,9 @@
     "j3vote": "blue",
     "j4vote": "red",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0146",
@@ -117,7 +124,9 @@
     "j3vote": "blue",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0147",
@@ -155,7 +164,9 @@
     "j3vote": "blue",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0148",
@@ -193,7 +204,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0149",
@@ -231,7 +244,9 @@
     "j3vote": "blue",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0150",
@@ -269,7 +284,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0151",
@@ -307,7 +324,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0152",
@@ -345,7 +364,9 @@
     "j3vote": "red",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0153",
@@ -383,7 +404,9 @@
     "j3vote": "red",
     "j4vote": "blue",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0154",
@@ -421,7 +444,9 @@
     "j3vote": "red",
     "j4vote": "blue",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0155",
@@ -459,7 +484,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0156",
@@ -497,7 +524,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0157",
@@ -535,7 +564,9 @@
     "j3vote": "blue",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0158",
@@ -573,7 +604,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0159",
@@ -611,7 +644,9 @@
     "j3vote": "blue",
     "j4vote": "red",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0160",
@@ -649,7 +684,9 @@
     "j3vote": "blue",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0161",
@@ -687,7 +724,9 @@
     "j3vote": "blue",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0162",
@@ -725,7 +764,9 @@
     "j3vote": "blue",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0163",
@@ -763,7 +804,9 @@
     "j3vote": "blue",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0164",
@@ -801,7 +844,9 @@
     "j3vote": "blue",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0165",
@@ -839,7 +884,9 @@
     "j3vote": "blue",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0166",
@@ -877,7 +924,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0167",
@@ -915,7 +964,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0168",
@@ -953,7 +1004,9 @@
     "j3vote": "red",
     "j4vote": "blue",
     "j5vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0169",
@@ -991,7 +1044,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0170",
@@ -1029,7 +1084,9 @@
     "j3vote": "blue",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0171",
@@ -1067,7 +1124,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0172",
@@ -1105,7 +1164,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0173",
@@ -1143,7 +1204,9 @@
     "j3vote": "red",
     "j4vote": "red",
     "j5vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

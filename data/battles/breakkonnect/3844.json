@@ -4,6 +4,9 @@
  "date": "2025-04-19",
  "year": 2025,
  "url": "https://breakkonnect.com/event/3844",
+ "city": "Mesa, AZ",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/3844",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -64,7 +67,9 @@
    },
    "id": "breakkonnect-3844-1823-48624",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48624"
+   "url": "https://breakkonnect.com/sparring/48624",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -107,7 +112,9 @@
    },
    "id": "breakkonnect-3844-1823-48623",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48623"
+   "url": "https://breakkonnect.com/sparring/48623",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -150,7 +157,9 @@
    },
    "id": "breakkonnect-3844-1823-48622",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48622"
+   "url": "https://breakkonnect.com/sparring/48622",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -193,7 +202,9 @@
    },
    "id": "breakkonnect-3844-1823-48620",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48620"
+   "url": "https://breakkonnect.com/sparring/48620",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -236,7 +247,9 @@
    },
    "id": "breakkonnect-3844-1823-48621",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48621"
+   "url": "https://breakkonnect.com/sparring/48621",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -279,7 +292,9 @@
    },
    "id": "breakkonnect-3844-1823-48618",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48618"
+   "url": "https://breakkonnect.com/sparring/48618",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -322,7 +337,9 @@
    },
    "id": "breakkonnect-3844-1823-48619",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48619"
+   "url": "https://breakkonnect.com/sparring/48619",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -365,7 +382,9 @@
    },
    "id": "breakkonnect-3844-1823-48614",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48614"
+   "url": "https://breakkonnect.com/sparring/48614",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -408,7 +427,9 @@
    },
    "id": "breakkonnect-3844-1823-48615",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48615"
+   "url": "https://breakkonnect.com/sparring/48615",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -451,7 +472,9 @@
    },
    "id": "breakkonnect-3844-1823-48616",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48616"
+   "url": "https://breakkonnect.com/sparring/48616",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -494,7 +517,9 @@
    },
    "id": "breakkonnect-3844-1823-48617",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48617"
+   "url": "https://breakkonnect.com/sparring/48617",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -537,7 +562,9 @@
    },
    "id": "breakkonnect-3844-1823-48610",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48610"
+   "url": "https://breakkonnect.com/sparring/48610",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -580,7 +607,9 @@
    },
    "id": "breakkonnect-3844-1823-48611",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48611"
+   "url": "https://breakkonnect.com/sparring/48611",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -623,7 +652,9 @@
    },
    "id": "breakkonnect-3844-1823-48612",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48612"
+   "url": "https://breakkonnect.com/sparring/48612",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -666,7 +697,9 @@
    },
    "id": "breakkonnect-3844-1823-48613",
    "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/48613"
+   "url": "https://breakkonnect.com/sparring/48613",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

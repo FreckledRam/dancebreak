@@ -4,6 +4,9 @@
  "date": "2024-02-17",
  "year": 2024,
  "url": "https://and8.dance/en/stats/reports/4635",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/4635",
  "battles": [
   {
    "system": "Threefold",
@@ -97,7 +100,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2135/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-4635-2135-top8knockout-01",
-   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -191,7 +196,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2135/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-4635-2135-top8knockout-02",
-   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -285,7 +292,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2135/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-4635-2135-top8knockout-03",
-   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -359,7 +368,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2135/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-4635-2135-top8knockout-04",
-   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -433,7 +444,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2135/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-4635-2135-top8knockout-05",
-   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -507,7 +520,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2135/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-4635-2135-top8knockout-06",
-   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -581,7 +596,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2135/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-4635-2135-top8knockout-07",
-   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -655,7 +672,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2135/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-4635-2135-top8knockout-08",
-   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -749,7 +768,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2136/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-4635-2136-top8knockout-01",
-   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -843,7 +864,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2136/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-4635-2136-top8knockout-02",
-   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -917,7 +940,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2136/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-4635-2136-top8knockout-03",
-   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -991,7 +1016,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2136/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-4635-2136-top8knockout-04",
-   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1065,7 +1092,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2136/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-4635-2136-top8knockout-05",
-   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1139,7 +1168,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2136/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-4635-2136-top8knockout-06",
-   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1213,7 +1244,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2136/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-4635-2136-top8knockout-07",
-   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1307,7 +1340,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2136/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-4635-2136-top8knockout-08",
-   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking JUNIOR B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1381,7 +1416,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=1&s=1",
    "id": "and8-4635-2137-top16roundrobin-01",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group A"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1455,7 +1492,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=1&s=2",
    "id": "and8-4635-2137-top16roundrobin-02",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group A"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1529,7 +1568,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=1&s=3",
    "id": "and8-4635-2137-top16roundrobin-03",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group A"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1603,7 +1644,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=1&s=4",
    "id": "and8-4635-2137-top16roundrobin-04",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group A"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1677,7 +1720,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=1&s=5",
    "id": "and8-4635-2137-top16roundrobin-05",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group A"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1751,7 +1796,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=1&s=6",
    "id": "and8-4635-2137-top16roundrobin-06",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group A"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1825,7 +1872,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=2&s=1",
    "id": "and8-4635-2137-top16roundrobin-07",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group B"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1899,7 +1948,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=2&s=2",
    "id": "and8-4635-2137-top16roundrobin-08",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group B"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1973,7 +2024,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=2&s=3",
    "id": "and8-4635-2137-top16roundrobin-09",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group B"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2047,7 +2100,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=2&s=4",
    "id": "and8-4635-2137-top16roundrobin-10",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group B"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2121,7 +2176,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=2&s=5",
    "id": "and8-4635-2137-top16roundrobin-11",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group B"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2195,7 +2252,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=2&s=6",
    "id": "and8-4635-2137-top16roundrobin-12",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group B"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2269,7 +2328,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=3&s=1",
    "id": "and8-4635-2137-top16roundrobin-13",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group C"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2343,7 +2404,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=3&s=2",
    "id": "and8-4635-2137-top16roundrobin-14",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group C"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2417,7 +2480,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=3&s=3",
    "id": "and8-4635-2137-top16roundrobin-15",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group C"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2491,7 +2556,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=3&s=4",
    "id": "and8-4635-2137-top16roundrobin-16",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group C"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2565,7 +2632,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=3&s=5",
    "id": "and8-4635-2137-top16roundrobin-17",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group C"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2639,7 +2708,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=3&s=6",
    "id": "and8-4635-2137-top16roundrobin-18",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group C"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2713,7 +2784,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=4&s=1",
    "id": "and8-4635-2137-top16roundrobin-19",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group D"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2787,7 +2860,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=4&s=2",
    "id": "and8-4635-2137-top16roundrobin-20",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group D"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2861,7 +2936,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=4&s=3",
    "id": "and8-4635-2137-top16roundrobin-21",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group D"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2935,7 +3012,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=4&s=4",
    "id": "and8-4635-2137-top16roundrobin-22",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group D"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3009,7 +3088,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=4&s=5",
    "id": "and8-4635-2137-top16roundrobin-23",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group D"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3083,7 +3164,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2137/r?l=4&s=6",
    "id": "and8-4635-2137-top16roundrobin-24",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group D"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3157,7 +3240,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=1&s=1",
    "id": "and8-4635-2138-top16roundrobin-01",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group A"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3231,7 +3316,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=1&s=2",
    "id": "and8-4635-2138-top16roundrobin-02",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group A"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3305,7 +3392,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=1&s=3",
    "id": "and8-4635-2138-top16roundrobin-03",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group A"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3379,7 +3468,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=1&s=4",
    "id": "and8-4635-2138-top16roundrobin-04",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group A"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3453,7 +3544,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=1&s=5",
    "id": "and8-4635-2138-top16roundrobin-05",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group A"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3527,7 +3620,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=1&s=6",
    "id": "and8-4635-2138-top16roundrobin-06",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group A"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group A",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3601,7 +3696,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=2&s=1",
    "id": "and8-4635-2138-top16roundrobin-07",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group B"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3675,7 +3772,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=2&s=2",
    "id": "and8-4635-2138-top16roundrobin-08",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group B"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3749,7 +3848,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=2&s=3",
    "id": "and8-4635-2138-top16roundrobin-09",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group B"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3823,7 +3924,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=2&s=4",
    "id": "and8-4635-2138-top16roundrobin-10",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group B"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3897,7 +4000,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=2&s=5",
    "id": "and8-4635-2138-top16roundrobin-11",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group B"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3971,7 +4076,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=2&s=6",
    "id": "and8-4635-2138-top16roundrobin-12",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group B"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group B",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -4045,7 +4152,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=3&s=1",
    "id": "and8-4635-2138-top16roundrobin-13",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group C"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -4119,7 +4228,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=3&s=2",
    "id": "and8-4635-2138-top16roundrobin-14",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group C"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -4193,7 +4304,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=3&s=3",
    "id": "and8-4635-2138-top16roundrobin-15",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group C"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -4267,7 +4380,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=3&s=4",
    "id": "and8-4635-2138-top16roundrobin-16",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group C"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -4341,7 +4456,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=3&s=5",
    "id": "and8-4635-2138-top16roundrobin-17",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group C"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -4415,7 +4532,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=3&s=6",
    "id": "and8-4635-2138-top16roundrobin-18",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group C"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group C",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -4489,7 +4608,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=4&s=1",
    "id": "and8-4635-2138-top16roundrobin-19",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group D"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -4563,7 +4684,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=4&s=2",
    "id": "and8-4635-2138-top16roundrobin-20",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group D"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -4637,7 +4760,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=4&s=3",
    "id": "and8-4635-2138-top16roundrobin-21",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group D"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -4711,7 +4836,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=4&s=4",
    "id": "and8-4635-2138-top16roundrobin-22",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group D"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -4785,7 +4912,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=4&s=5",
    "id": "and8-4635-2138-top16roundrobin-23",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group D"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -4859,7 +4988,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2138/r?l=4&s=6",
    "id": "and8-4635-2138-top16roundrobin-24",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group D"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 16 RoundRobin Group D",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -4953,7 +5084,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2139/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-4635-2139-top8knockout-01",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -5047,7 +5180,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2139/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-4635-2139-top8knockout-02",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -5141,7 +5276,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2139/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-4635-2139-top8knockout-03",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -5235,7 +5372,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2139/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-4635-2139-top8knockout-04",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -5309,7 +5448,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2139/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-4635-2139-top8knockout-05",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -5383,7 +5524,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2139/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-4635-2139-top8knockout-06",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -5457,7 +5600,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2139/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-4635-2139-top8knockout-07",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -5531,7 +5676,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2139/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-4635-2139-top8knockout-08",
-   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Boy Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -5625,7 +5772,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2140/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-4635-2140-top8knockout-01",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -5719,7 +5868,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2140/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-4635-2140-top8knockout-02",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -5813,7 +5964,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2140/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-4635-2140-top8knockout-03",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -5907,7 +6060,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2140/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-4635-2140-top8knockout-04",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -5981,7 +6136,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2140/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-4635-2140-top8knockout-05",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -6055,7 +6212,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2140/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-4635-2140-top8knockout-06",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -6129,7 +6288,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2140/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-4635-2140-top8knockout-07",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -6203,7 +6364,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/4635/2140/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-4635-2140-top8knockout-08",
-   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut"
+   "stage": "1vs1 Breaking OPEN B-Girl Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

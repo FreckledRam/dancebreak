@@ -4,6 +4,9 @@
  "date": "2025-04-05",
  "year": 2025,
  "url": "https://breakkonnect.com/event/3911",
+ "city": "Minneapolis, MN",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/3911",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -64,7 +67,9 @@
    },
    "id": "breakkonnect-3911-1884-47701",
    "stage": "1vs1 D3 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/47701"
+   "url": "https://breakkonnect.com/sparring/47701",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -107,7 +112,9 @@
    },
    "id": "breakkonnect-3911-1884-47700",
    "stage": "1vs1 D3 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/47700"
+   "url": "https://breakkonnect.com/sparring/47700",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -150,7 +157,9 @@
    },
    "id": "breakkonnect-3911-1884-47699",
    "stage": "1vs1 D3 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/47699"
+   "url": "https://breakkonnect.com/sparring/47699",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -193,7 +202,9 @@
    },
    "id": "breakkonnect-3911-1884-47697",
    "stage": "1vs1 D3 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/47697"
+   "url": "https://breakkonnect.com/sparring/47697",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -236,7 +247,9 @@
    },
    "id": "breakkonnect-3911-1884-47698",
    "stage": "1vs1 D3 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/47698"
+   "url": "https://breakkonnect.com/sparring/47698",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -279,7 +292,9 @@
    },
    "id": "breakkonnect-3911-1884-47695",
    "stage": "1vs1 D3 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/47695"
+   "url": "https://breakkonnect.com/sparring/47695",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -322,7 +337,9 @@
    },
    "id": "breakkonnect-3911-1884-47696",
    "stage": "1vs1 D3 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/47696"
+   "url": "https://breakkonnect.com/sparring/47696",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -374,7 +391,9 @@
    },
    "id": "breakkonnect-3911-1885-46389",
    "stage": "1vs1 D2 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/46389"
+   "url": "https://breakkonnect.com/sparring/46389",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -426,7 +445,9 @@
    },
    "id": "breakkonnect-3911-1885-46388",
    "stage": "1vs1 D2 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/46388"
+   "url": "https://breakkonnect.com/sparring/46388",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -478,7 +499,9 @@
    },
    "id": "breakkonnect-3911-1885-46387",
    "stage": "1vs1 D2 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/46387"
+   "url": "https://breakkonnect.com/sparring/46387",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -521,7 +544,9 @@
    },
    "id": "breakkonnect-3911-1885-46385",
    "stage": "1vs1 D2 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/46385"
+   "url": "https://breakkonnect.com/sparring/46385",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -564,7 +589,9 @@
    },
    "id": "breakkonnect-3911-1885-46383",
    "stage": "1vs1 D2 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/46383"
+   "url": "https://breakkonnect.com/sparring/46383",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -607,7 +634,9 @@
    },
    "id": "breakkonnect-3911-1885-46384",
    "stage": "1vs1 D2 Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/46384"
+   "url": "https://breakkonnect.com/sparring/46384",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

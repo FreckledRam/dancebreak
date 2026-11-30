@@ -4,6 +4,9 @@
  "date": "2026-10-03",
  "year": 2026,
  "url": "https://www.worlddancesport.org/Events/Nagoya-Japan-02102026-03102026-8676",
+ "city": "Nagoya",
+ "country": "Japan",
+ "place_url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
  "battles": [
   {
    "system": "WDSFSystem",
@@ -207,7 +210,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-01",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "CHN",
+   "blue_country": "TPE"
   },
   {
    "system": "WDSFSystem",
@@ -357,7 +362,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-02",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "MGL",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -507,7 +514,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-03",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "HKG",
+   "blue_country": "KAZ"
   },
   {
    "system": "WDSFSystem",
@@ -657,7 +666,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-04",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "JPN",
+   "blue_country": "VIE"
   },
   {
    "system": "WDSFSystem",
@@ -807,7 +818,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-05",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "JPN",
+   "blue_country": "THA"
   },
   {
    "system": "WDSFSystem",
@@ -957,7 +970,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-06",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "KOR",
+   "blue_country": "KAZ"
   },
   {
    "system": "WDSFSystem",
@@ -1107,7 +1122,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-07",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "THA",
+   "blue_country": "KOR"
   },
   {
    "system": "WDSFSystem",
@@ -1257,7 +1274,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-08",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "TPE",
+   "blue_country": "VIE"
   },
   {
    "system": "WDSFSystem",
@@ -1407,7 +1426,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-09",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "CHN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -1557,7 +1578,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-10",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "JPN",
+   "blue_country": "TPE"
   },
   {
    "system": "WDSFSystem",
@@ -1707,7 +1730,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-11",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "JPN",
+   "blue_country": "KOR"
   },
   {
    "system": "WDSFSystem",
@@ -1857,7 +1882,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-12",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "KAZ",
+   "blue_country": "KOR"
   },
   {
    "system": "WDSFSystem",
@@ -2061,7 +2088,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-13",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "CHN",
+   "blue_country": "KOR"
   },
   {
    "system": "WDSFSystem",
@@ -2265,7 +2294,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-14",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "JPN",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -2469,7 +2500,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-15",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "JPN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -2673,7 +2706,9 @@
    },
    "id": "wdsf-8676-65744-finalbracket-16",
    "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Boys-65744",
+   "red_country": "JPN",
+   "blue_country": "KOR"
   },
   {
    "system": "WDSFSystem",
@@ -2823,7 +2858,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-01",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "TJK",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -2973,7 +3010,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-02",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "MGL",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -3123,7 +3162,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-03",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "THA",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -3273,7 +3314,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-04",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "JPN",
+   "blue_country": "THA"
   },
   {
    "system": "WDSFSystem",
@@ -3477,7 +3520,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-05",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "KAZ",
+   "blue_country": "TPE"
   },
   {
    "system": "WDSFSystem",
@@ -3627,7 +3672,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-06",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "KOR",
+   "blue_country": "KAZ"
   },
   {
    "system": "WDSFSystem",
@@ -3777,7 +3824,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-07",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "VIE",
+   "blue_country": "KOR"
   },
   {
    "system": "WDSFSystem",
@@ -3927,7 +3976,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-08",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "TPE",
+   "blue_country": "VIE"
   },
   {
    "system": "WDSFSystem",
@@ -4077,7 +4128,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-09",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "CHN",
+   "blue_country": "TPE"
   },
   {
    "system": "WDSFSystem",
@@ -4227,7 +4280,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-10",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "CHN",
+   "blue_country": "KOR"
   },
   {
    "system": "WDSFSystem",
@@ -4377,7 +4432,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-11",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "TPE",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -4527,7 +4584,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-12",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "KOR",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -4731,7 +4790,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-13",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "CHN",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -4935,7 +4996,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-14",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "CHN",
+   "blue_country": "JPN"
   },
   {
    "system": "WDSFSystem",
@@ -5139,7 +5202,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-15",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "JPN",
+   "blue_country": "CHN"
   },
   {
    "system": "WDSFSystem",
@@ -5343,7 +5408,9 @@
    },
    "id": "wdsf-8676-65745-finalbracket-16",
    "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
-   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745"
+   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/Asian-Games-Nagoya-Adult-Breaking-1-vs-1-B-Girls-65745",
+   "red_country": "CHN",
+   "blue_country": "JPN"
   }
  ]
 }

@@ -4,6 +4,9 @@
  "date": "2019-03-23",
  "year": 2019,
  "url": "https://and8.dance/en/stats/reports/2932",
+ "city": "Feldkirchen",
+ "country": "Austria",
+ "place_url": "https://and8.dance/en/e/2932",
  "battles": [
   {
    "id": "seed-Traditional-0535",
@@ -35,7 +38,9 @@
     "j1vote": "red",
     "j2vote": "blue",
     "j3vote": "blue"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0536",
@@ -67,7 +72,9 @@
     "j1vote": "blue",
     "j2vote": "tie",
     "j3vote": "tie"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0537",
@@ -99,7 +106,9 @@
     "j1vote": "blue",
     "j2vote": "blue",
     "j3vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0538",
@@ -137,7 +146,9 @@
     "tiej1vote": "red",
     "tiej2vote": "red",
     "tiej3vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0539",
@@ -169,7 +180,9 @@
     "j1vote": "blue",
     "j2vote": "red",
     "j3vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0540",
@@ -201,7 +214,9 @@
     "j1vote": "red",
     "j2vote": "red",
     "j3vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Traditional-0541",
@@ -233,7 +248,9 @@
     "j1vote": "red",
     "j2vote": "red",
     "j3vote": "red"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

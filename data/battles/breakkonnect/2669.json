@@ -4,6 +4,9 @@
  "date": "2024-02-10",
  "year": 2024,
  "url": "https://breakkonnect.com/event/2669",
+ "city": "Brooklyn, NY",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/2669",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -36,7 +39,9 @@
    },
    "id": "breakkonnect-2669-1067-14414",
    "stage": "1vs1 Beginner ( 7 yrs & under) Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14414"
+   "url": "https://breakkonnect.com/sparring/14414",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -69,7 +74,9 @@
    },
    "id": "breakkonnect-2669-1067-14413",
    "stage": "1vs1 Beginner ( 7 yrs & under) Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14413"
+   "url": "https://breakkonnect.com/sparring/14413",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -102,7 +109,9 @@
    },
    "id": "breakkonnect-2669-1067-14412",
    "stage": "1vs1 Beginner ( 7 yrs & under) Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14412"
+   "url": "https://breakkonnect.com/sparring/14412",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -135,7 +144,9 @@
    },
    "id": "breakkonnect-2669-1067-14410",
    "stage": "1vs1 Beginner ( 7 yrs & under) Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14410"
+   "url": "https://breakkonnect.com/sparring/14410",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -168,7 +179,9 @@
    },
    "id": "breakkonnect-2669-1067-14411",
    "stage": "1vs1 Beginner ( 7 yrs & under) Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14411"
+   "url": "https://breakkonnect.com/sparring/14411",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -201,7 +214,9 @@
    },
    "id": "breakkonnect-2669-1067-14408",
    "stage": "1vs1 Beginner ( 7 yrs & under) Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14408"
+   "url": "https://breakkonnect.com/sparring/14408",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -234,7 +249,9 @@
    },
    "id": "breakkonnect-2669-1067-14409",
    "stage": "1vs1 Beginner ( 7 yrs & under) Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14409"
+   "url": "https://breakkonnect.com/sparring/14409",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -267,7 +284,9 @@
    },
    "id": "breakkonnect-2669-1068-14452",
    "stage": "1vs1 Beginner (8-11 yrs old) Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14452"
+   "url": "https://breakkonnect.com/sparring/14452",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -300,7 +319,9 @@
    },
    "id": "breakkonnect-2669-1068-14451",
    "stage": "1vs1 Beginner (8-11 yrs old) Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14451"
+   "url": "https://breakkonnect.com/sparring/14451",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -333,7 +354,9 @@
    },
    "id": "breakkonnect-2669-1068-14450",
    "stage": "1vs1 Beginner (8-11 yrs old) Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14450"
+   "url": "https://breakkonnect.com/sparring/14450",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -366,7 +389,9 @@
    },
    "id": "breakkonnect-2669-1068-14448",
    "stage": "1vs1 Beginner (8-11 yrs old) Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14448"
+   "url": "https://breakkonnect.com/sparring/14448",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -399,7 +424,9 @@
    },
    "id": "breakkonnect-2669-1068-14449",
    "stage": "1vs1 Beginner (8-11 yrs old) Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14449"
+   "url": "https://breakkonnect.com/sparring/14449",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -432,7 +459,9 @@
    },
    "id": "breakkonnect-2669-1068-14446",
    "stage": "1vs1 Beginner (8-11 yrs old) Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14446"
+   "url": "https://breakkonnect.com/sparring/14446",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -465,7 +494,9 @@
    },
    "id": "breakkonnect-2669-1068-14447",
    "stage": "1vs1 Beginner (8-11 yrs old) Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/14447"
+   "url": "https://breakkonnect.com/sparring/14447",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

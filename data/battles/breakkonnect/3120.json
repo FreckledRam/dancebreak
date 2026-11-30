@@ -4,6 +4,9 @@
  "date": "2024-06-07",
  "year": 2024,
  "url": "https://breakkonnect.com/event/3120",
+ "city": "Queens, NY",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/3120",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -36,7 +39,9 @@
    },
    "id": "breakkonnect-3120-1379-26824",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26824"
+   "url": "https://breakkonnect.com/sparring/26824",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -72,7 +77,9 @@
    },
    "id": "breakkonnect-3120-1379-26823",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26823"
+   "url": "https://breakkonnect.com/sparring/26823",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -108,7 +115,9 @@
    },
    "id": "breakkonnect-3120-1379-26822",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26822"
+   "url": "https://breakkonnect.com/sparring/26822",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -141,7 +150,9 @@
    },
    "id": "breakkonnect-3120-1379-26820",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26820"
+   "url": "https://breakkonnect.com/sparring/26820",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -174,7 +185,9 @@
    },
    "id": "breakkonnect-3120-1379-26821",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26821"
+   "url": "https://breakkonnect.com/sparring/26821",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -207,7 +220,9 @@
    },
    "id": "breakkonnect-3120-1379-26818",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26818"
+   "url": "https://breakkonnect.com/sparring/26818",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -240,7 +255,9 @@
    },
    "id": "breakkonnect-3120-1379-26819",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26819"
+   "url": "https://breakkonnect.com/sparring/26819",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -273,7 +290,9 @@
    },
    "id": "breakkonnect-3120-1379-26814",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26814"
+   "url": "https://breakkonnect.com/sparring/26814",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -306,7 +325,9 @@
    },
    "id": "breakkonnect-3120-1379-26815",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26815"
+   "url": "https://breakkonnect.com/sparring/26815",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -339,7 +360,9 @@
    },
    "id": "breakkonnect-3120-1379-26816",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26816"
+   "url": "https://breakkonnect.com/sparring/26816",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -372,7 +395,9 @@
    },
    "id": "breakkonnect-3120-1379-26817",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26817"
+   "url": "https://breakkonnect.com/sparring/26817",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -405,7 +430,9 @@
    },
    "id": "breakkonnect-3120-1379-26810",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26810"
+   "url": "https://breakkonnect.com/sparring/26810",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -438,7 +465,9 @@
    },
    "id": "breakkonnect-3120-1379-26811",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26811"
+   "url": "https://breakkonnect.com/sparring/26811",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -471,7 +500,9 @@
    },
    "id": "breakkonnect-3120-1379-26812",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26812"
+   "url": "https://breakkonnect.com/sparring/26812",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -504,7 +535,9 @@
    },
    "id": "breakkonnect-3120-1379-26813",
    "stage": "1vs1 Footwork Battle Top 16 KnockOut",
-   "url": "https://breakkonnect.com/sparring/26813"
+   "url": "https://breakkonnect.com/sparring/26813",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

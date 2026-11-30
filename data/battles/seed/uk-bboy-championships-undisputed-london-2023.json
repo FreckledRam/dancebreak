@@ -4,6 +4,9 @@
  "date": "2023-06-18",
  "year": 2023,
  "url": "https://and8.dance/en/stats/reports/4405",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/4405",
  "battles": [
   {
    "id": "seed-Threefold-0275",
@@ -97,7 +100,9 @@
     "r3j5phys": "4",
     "r3j5arti": "3.67",
     "r3j5inte": "3.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0276",
@@ -191,7 +196,9 @@
     "r3j5phys": "-5",
     "r3j5arti": "3.67",
     "r3j5inte": "2"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0277",
@@ -265,7 +272,9 @@
     "r2j5phys": "-6",
     "r2j5arti": "-6",
     "r2j5inte": "2"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0278",
@@ -339,7 +348,9 @@
     "r2j5phys": "-5",
     "r2j5arti": "-3.67",
     "r2j5inte": "-4"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0279",
@@ -413,7 +424,9 @@
     "r2j5phys": "-5.67",
     "r2j5arti": "-3",
     "r2j5inte": "2"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0280",
@@ -487,7 +500,9 @@
     "r2j5phys": "-8",
     "r2j5arti": "-8.67",
     "r2j5inte": "-7"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0281",
@@ -561,7 +576,9 @@
     "r2j5phys": "-5.67",
     "r2j5arti": "-7.33",
     "r2j5inte": "-5.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0282",
@@ -635,7 +652,9 @@
     "r2j5phys": "3",
     "r2j5arti": "-2.67",
     "r2j5inte": "3"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0283",
@@ -709,7 +728,9 @@
     "r2j5phys": "3.67",
     "r2j5arti": "3",
     "r2j5inte": "4.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0284",
@@ -783,7 +804,9 @@
     "r2j5phys": "4.67",
     "r2j5arti": "4.67",
     "r2j5inte": "7"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0285",
@@ -857,7 +880,9 @@
     "r2j5phys": "-3.33",
     "r2j5arti": "-3.67",
     "r2j5inte": "-4"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0286",
@@ -931,7 +956,9 @@
     "r2j5phys": "3.67",
     "r2j5arti": "4",
     "r2j5inte": "5.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0287",
@@ -1005,7 +1032,9 @@
     "r2j5phys": "-5",
     "r2j5arti": "-3",
     "r2j5inte": "3.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0288",
@@ -1099,7 +1128,9 @@
     "r3j5phys": "-3.33",
     "r3j5arti": "-3.67",
     "r3j5inte": "-2.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0289",
@@ -1173,7 +1204,9 @@
     "r2j5phys": "-3",
     "r2j5arti": "3.67",
     "r2j5inte": "5"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0290",
@@ -1267,7 +1300,9 @@
     "r3j5phys": "-3.67",
     "r3j5arti": "-4.67",
     "r3j5inte": "-3.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0291",
@@ -1341,7 +1376,9 @@
     "r2j5phys": "-7.67",
     "r2j5arti": "-5",
     "r2j5inte": "-4.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0292",
@@ -1415,7 +1452,9 @@
     "r2j5phys": "-3.67",
     "r2j5arti": "-4.67",
     "r2j5inte": "-4"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0293",
@@ -1489,7 +1528,9 @@
     "r2j5phys": "6",
     "r2j5arti": "9",
     "r2j5inte": "5.67"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0294",
@@ -1563,7 +1604,9 @@
     "r2j5phys": "5.33",
     "r2j5arti": "4.33",
     "r2j5inte": "4"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0295",
@@ -1637,7 +1680,9 @@
     "r2j5phys": "7.33",
     "r2j5arti": "6.33",
     "r2j5inte": "6"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-Threefold-0296",
@@ -1711,7 +1756,9 @@
     "r2j5phys": "-3.67",
     "r2j5arti": "3.33",
     "r2j5inte": "4.33"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

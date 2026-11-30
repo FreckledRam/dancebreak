@@ -4,6 +4,9 @@
  "date": "2023-06-04",
  "year": 2023,
  "url": "https://breakkonnect.com/event/2270",
+ "city": "Orange, CA",
+ "country": "USA",
+ "place_url": "https://breakkonnect.com/event/2270",
  "battles": [
   {
    "system": "PointsPerRound",
@@ -36,7 +39,9 @@
    },
    "id": "breakkonnect-2270-821-4579",
    "stage": "1vs1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/4579"
+   "url": "https://breakkonnect.com/sparring/4579",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -69,7 +74,9 @@
    },
    "id": "breakkonnect-2270-821-4578",
    "stage": "1vs1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/4578"
+   "url": "https://breakkonnect.com/sparring/4578",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -107,7 +114,9 @@
    },
    "id": "breakkonnect-2270-821-4576",
    "stage": "1vs1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/4576"
+   "url": "https://breakkonnect.com/sparring/4576",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -145,7 +154,9 @@
    },
    "id": "breakkonnect-2270-821-4577",
    "stage": "1vs1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/4577"
+   "url": "https://breakkonnect.com/sparring/4577",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -183,7 +194,9 @@
    },
    "id": "breakkonnect-2270-821-4574",
    "stage": "1vs1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/4574"
+   "url": "https://breakkonnect.com/sparring/4574",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "PointsPerRound",
@@ -216,7 +229,9 @@
    },
    "id": "breakkonnect-2270-821-4575",
    "stage": "1vs1 Breaking Top 8 KnockOut",
-   "url": "https://breakkonnect.com/sparring/4575"
+   "url": "https://breakkonnect.com/sparring/4575",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

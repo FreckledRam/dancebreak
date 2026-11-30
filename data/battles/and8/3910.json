@@ -4,6 +4,9 @@
  "date": "2022-05-21",
  "year": 2022,
  "url": "https://and8.dance/en/stats/reports/3910",
+ "city": "Oslo",
+ "country": "Norway",
+ "place_url": "https://and8.dance/en/e/3910",
  "battles": [
   {
    "system": "Threefold",
@@ -69,7 +72,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3910/1031/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-3910-1031-top8knockout-01",
-   "stage": "1vs1 B-Boys Top 8 Knock-Out"
+   "stage": "1vs1 B-Boys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -135,7 +140,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3910/1031/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-3910-1031-top8knockout-02",
-   "stage": "1vs1 B-Boys Top 8 Knock-Out"
+   "stage": "1vs1 B-Boys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -189,7 +196,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3910/1031/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-3910-1031-top8knockout-03",
-   "stage": "1vs1 B-Boys Top 8 Knock-Out"
+   "stage": "1vs1 B-Boys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -243,7 +252,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3910/1031/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-3910-1031-top8knockout-04",
-   "stage": "1vs1 B-Boys Top 8 Knock-Out"
+   "stage": "1vs1 B-Boys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -297,7 +308,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3910/1031/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-3910-1031-top8knockout-05",
-   "stage": "1vs1 B-Boys Top 8 Knock-Out"
+   "stage": "1vs1 B-Boys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -351,7 +364,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3910/1031/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-3910-1031-top8knockout-06",
-   "stage": "1vs1 B-Boys Top 8 Knock-Out"
+   "stage": "1vs1 B-Boys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -405,7 +420,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3910/1031/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-3910-1031-top8knockout-07",
-   "stage": "1vs1 B-Boys Top 8 Knock-Out"
+   "stage": "1vs1 B-Boys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -459,7 +476,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3910/1031/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-3910-1031-top8knockout-08",
-   "stage": "1vs1 B-Boys Top 8 Knock-Out"
+   "stage": "1vs1 B-Boys Top 8 Knock-Out",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -525,7 +544,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/3910/1032/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-3910-1032-finalknockout-01",
-   "stage": "1vs1 B-Girls Final Knock-Out"
+   "stage": "1vs1 B-Girls Final Knock-Out",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }

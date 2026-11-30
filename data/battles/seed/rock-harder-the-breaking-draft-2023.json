@@ -4,6 +4,9 @@
  "date": "2023-04-30",
  "year": 2023,
  "url": "https://and8.dance/en/stats/reports/4305",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/4305",
  "battles": [
   {
    "id": "seed-SingleSlider-0113",
@@ -62,7 +65,9 @@
     "r5j3over": "45",
     "r5j4over": "50",
     "r5j5over": "28"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0114",
@@ -121,7 +126,9 @@
     "r5j3over": "-10",
     "r5j4over": "-30",
     "r5j5over": "6"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0115",
@@ -180,7 +187,9 @@
     "r5j3over": "-23",
     "r5j4over": "-17",
     "r5j5over": "8"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0116",
@@ -229,7 +238,9 @@
     "r3j3over": "52",
     "r3j4over": "27",
     "r3j5over": "35"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0117",
@@ -278,7 +289,9 @@
     "r3j3over": "22",
     "r3j4over": "49",
     "r3j5over": "46"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   },
   {
    "id": "seed-SingleSlider-0118",
@@ -327,7 +340,9 @@
     "r3j3over": "-45",
     "r3j4over": "-81",
     "r3j5over": "-16"
-   }
+   },
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }
