@@ -1130,27 +1130,32 @@
  "4003": {
   "name": "Krush Movez",
   "date": "2025-06-22",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4102": {
   "name": "KOD NEW YORK",
   "date": "2025-06-21",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4056": {
   "name": "Pa Bravo Yo",
   "date": "2025-06-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4054": {
   "name": "SUMMER MADNESS",
   "date": "2025-06-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3910": {
   "name": "Brews n' Breaks",
   "date": "2025-06-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3669": {
   "name": "FLOORGANGZ ANNIVERSARY",
