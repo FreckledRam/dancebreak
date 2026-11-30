@@ -2224,27 +2224,32 @@
  "3943": {
   "name": "ROCK HARDER: Battle for the North",
   "date": "2022-07-01",
-  "status": "pending"
+  "status": "collected",
+  "battles": 3
  },
  "4023": {
   "name": "Battle BBoy France 2022",
   "date": "2022-06-26",
-  "status": "pending"
+  "status": "collected",
+  "battles": 24
  },
  "4029": {
   "name": "Danish Championship",
   "date": "2022-06-26",
-  "status": "pending"
+  "status": "collected",
+  "battles": 12
  },
  "3883": {
   "name": "UK BBoy Championships x FUJIFILM instax Undisputed Masters",
   "date": "2022-06-25",
-  "status": "pending"
+  "status": "collected",
+  "battles": 22
  },
  "3913": {
   "name": "Norwegian Championships - Breaking and Hip Hop 2022",
   "date": "2022-06-22",
-  "status": "pending"
+  "status": "collected",
+  "battles": 12
  },
  "3769": {
   "name": "Austrian Breaking Championship 2022",
