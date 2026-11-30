@@ -1310,27 +1310,32 @@
  "4000": {
   "name": "Winners Circle AAU Lone Star Breaking League Event 3",
   "date": "2025-04-26",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3964": {
   "name": "Capital City: Breaking League - Event 2",
   "date": "2025-04-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3916": {
   "name": "Hold Yo Own",
   "date": "2025-04-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3980": {
   "name": "AAU Nor Cal Bay Area Break League Event 2 | VIBE",
   "date": "2025-04-20",
-  "status": "pending"
+  "status": "collected",
+  "battles": 1
  },
  "3968": {
   "name": "AAU SoCal Breaking League - FINAL EVENT",
   "date": "2025-04-19",
-  "status": "pending"
+  "status": "collected",
+  "battles": 7
  },
  "3948": {
   "name": "RMT Breaking League Event Two",
