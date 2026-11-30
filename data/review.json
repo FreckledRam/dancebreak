@@ -403,5 +403,14 @@
   "stage": "1vs1 Breaking Kids Top 16 KnockOut",
   "url": "https://and8.dance/en/stats/reports/4251/1377/r/",
   "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "4448",
+  "event": "JDSF Breaking Block Battle Series 2023 – Chugoku Shikoku",
+  "date": "2023-11-12",
+  "stage": "1vs1 Open B-Girl Top 8 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4448/1746/r/",
+  "reason": "page says 7 battles, found 2"
  }
 ]

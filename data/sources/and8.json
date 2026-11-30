@@ -1579,27 +1579,32 @@
  "4410": {
   "name": "Breakin Boundaries 2023",
   "date": "2023-11-18",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4417": {
   "name": "FUJIFILM INSTAX Undisputed Masters Sao Paulo",
   "date": "2023-11-18",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4561": {
   "name": "NBL Master Event 2023",
   "date": "2023-11-18",
-  "status": "pending"
+  "status": "collected",
+  "battles": 18
  },
  "4448": {
   "name": "JDSF Breaking Block Battle Series 2023 – Chugoku Shikoku",
   "date": "2023-11-12",
-  "status": "pending"
+  "status": "collected",
+  "battles": 23
  },
  "4317": {
   "name": "Castle Rock Jam & DTV Ranking Battle 2023",
   "date": "2023-11-11",
-  "status": "pending"
+  "status": "collected",
+  "battles": 56
  },
  "4568": {
   "name": "Belgian Breaking Champs 2023",
