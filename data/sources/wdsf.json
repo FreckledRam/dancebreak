@@ -120,29 +120,34 @@
   "battles": 64
  },
  "8248": {
-  "name": "WDSF event in Sydney Australia 2023",
+  "name": "WDSF Continental Championship Breaking - Sydney 2023",
   "date": "2023-10-28",
-  "status": "pending"
+  "status": "collected",
+  "battles": 40
  },
  "8222": {
-  "name": "WDSF event in Hangzhou Peoples Republic of China 2023",
+  "name": "WDSF Continental Games Breaking - Hangzhou 2023",
   "date": "2023-10-07",
-  "status": "pending"
+  "status": "collected",
+  "battles": 64
  },
  "7959": {
-  "name": "WDSF event in Leuven Belgium 2023",
+  "name": "WDSF World Championships Breaking - Leuven 2023",
   "date": "2023-09-24",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "8116": {
-  "name": "WDSF event in Porto Portugal 2023",
+  "name": "WDSF BfG World Series Breaking - Porto 2023",
   "date": "2023-08-31",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "8198": {
-  "name": "WDSF event in Hangzhou Peoples Republic of China 2023",
+  "name": "WDSF Continental Championship Breaking - Hangzhou 2023",
   "date": "2023-07-02",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "8170": {
   "name": "WDSF event in Madrid Spain 2023",
