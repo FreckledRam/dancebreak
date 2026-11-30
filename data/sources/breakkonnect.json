@@ -3500,27 +3500,32 @@
  "2400": {
   "name": "Snipes ProBreakingTour Open 2023",
   "date": "2023-10-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2330": {
   "name": "HotZone Sessions 3",
   "date": "2023-10-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2433": {
   "name": "Westside Gemz",
   "date": "2023-10-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2413": {
   "name": "Second Sundays on mill",
   "date": "2023-10-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2463": {
   "name": "Mi Chantli battle series",
   "date": "2023-10-07",
-  "status": "pending"
+  "status": "collected",
+  "battles": 6
  },
  "2445": {
   "name": "RUBreaks Competition Tryouts 2023 Fall Semester",
