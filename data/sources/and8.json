@@ -2940,7 +2940,7 @@
   "date": "2017-10-22",
   "status": "failed",
   "error": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/1620/134/?data=1&x=980&y=400&w=1225&type=",
-  "attempts": 1
+  "attempts": 2
  },
  "948": {
   "name": "BOTY International 2017",
