@@ -4130,27 +4130,32 @@
  "2030": {
   "name": "Squadron 15 Year Anniversary",
   "date": "2022-12-10",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2028": {
   "name": "Break Melee ed. 4",
   "date": "2022-12-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1940": {
   "name": "BGIRLCITY XI",
   "date": "2022-12-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1991": {
   "name": "ExperiMeant It! 1.2",
   "date": "2022-11-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2038": {
   "name": "BrickHouse Friendsgiving Jam",
   "date": "2022-11-24",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1921": {
   "name": "Freestyle Session 25 Year Anniversary",
