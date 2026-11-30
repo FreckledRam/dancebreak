@@ -3320,27 +3320,32 @@
  "2657": {
   "name": "Dance 3",
   "date": "2023-11-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2432": {
   "name": "Matira Matibay",
   "date": "2023-11-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2556": {
   "name": "3rd Annual Friendsgiving Jam",
   "date": "2023-11-23",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2485": {
   "name": "Libreng Sakay Camp 2023",
   "date": "2023-11-20",
-  "status": "pending"
+  "status": "collected",
+  "battles": 27
  },
  "2465": {
   "name": "Pass the Torch",
   "date": "2023-11-18",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "2349": {
   "name": "Furious Styles Crew 30yr anniversary",
