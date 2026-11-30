@@ -30,29 +30,34 @@
   "battles": 32
  },
  "8672": {
-  "name": "WDSF event in Brisbane Australia 2026",
+  "name": "WDSF BfG World Series Breaking - Brisbane 2026",
   "date": "2026-01-18",
-  "status": "pending"
+  "status": "collected",
+  "battles": 80
  },
  "8444": {
-  "name": "WDSF event in Fukuoka Kurume City Japan 2025",
+  "name": "WDSF World Championships Breaking - Fukuoka Kurume City 2025",
   "date": "2025-12-13",
-  "status": "pending"
+  "status": "collected",
+  "battles": 96
  },
  "8595": {
-  "name": "WDSF event in Porto Portugal 2025",
+  "name": "WDSF World Championships Breaking - Porto 2025",
   "date": "2025-08-28",
-  "status": "pending"
+  "status": "collected",
+  "battles": 128
  },
  "8363": {
-  "name": "WDSF event in Chengdu Peoples Republic of China 2025",
+  "name": "CDSF IWGA The World Games Breaking - Chengdu 2025",
   "date": "2025-08-17",
-  "status": "pending"
+  "status": "collected",
+  "battles": 64
  },
  "8574": {
-  "name": "WDSF event in Shanghai Peoples Republic of China 2025",
+  "name": "WDSF Continental Championship Breaking - Shanghai 2025",
   "date": "2025-06-29",
-  "status": "pending"
+  "status": "collected",
+  "battles": 128
  },
  "8452": {
   "name": "WDSF event in Chengdu Peoples Republic of China 2024",
