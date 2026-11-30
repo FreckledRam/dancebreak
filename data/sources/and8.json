@@ -943,27 +943,32 @@
  "5735": {
   "name": "Castle Rock Jam - Kids Edition 2026",
   "date": "2026-11-28",
-  "status": "pending"
+  "status": "collected",
+  "battles": 16
  },
  "4924": {
   "name": "Break-Link",
   "date": "2024-12-21",
-  "status": "pending"
+  "status": "collected",
+  "battles": 38
  },
  "4947": {
   "name": "SUPERCoupe de France Breaking à Cergy-Pontoise",
   "date": "2024-12-14",
-  "status": "pending"
+  "status": "collected",
+  "battles": 14
  },
  "4940": {
   "name": "Prvenstvo Grada Zagreba i HSPS BT u Breakingu",
   "date": "2024-12-08",
-  "status": "pending"
+  "status": "collected",
+  "battles": 68
  },
  "4942": {
   "name": "Solothurner Tanztage 2024",
   "date": "2024-12-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4868": {
   "name": "Streetdance Battle Series Upper Austria – Vol. 4 – Grand Final",
