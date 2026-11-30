@@ -844,5 +844,59 @@
   "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
   "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-Challenge-Series-Tokyo-Adult-Breaking-1-vs-1-B-Girls-58890",
   "reason": "page lists 16 battles, 0 have scores"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8067",
+  "event": "WDSF event in Montreal Canada 2022",
+  "date": "2022-09-04",
+  "stage": "BfG-Challenge-Series-Montreal-Adult-Breaking-1-vs-1-B-Boys-58544",
+  "url": "https://www.worlddancesport.org/Competitions/Ranking/BfG-Challenge-Series-Montreal-Adult-Breaking-1-vs-1-B-Boys-58544",
+  "reason": "no battles found: WDSF has no battle pages for this competition"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8067",
+  "event": "WDSF event in Montreal Canada 2022",
+  "date": "2022-09-04",
+  "stage": "BfG-Challenge-Series-Montreal-Adult-Breaking-1-vs-1-B-Girls-58545",
+  "url": "https://www.worlddancesport.org/Competitions/Ranking/BfG-Challenge-Series-Montreal-Adult-Breaking-1-vs-1-B-Girls-58545",
+  "reason": "no battles found: WDSF has no battle pages for this competition"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8025",
+  "event": "WDSF event in Birmingham United States 2022",
+  "date": "2022-07-09",
+  "stage": "IWGA-The-World-Games-Birmingham-Adult-Breaking-1-vs-1-B-Boys-58208",
+  "url": "https://www.worlddancesport.org/Competitions/Ranking/IWGA-The-World-Games-Birmingham-Adult-Breaking-1-vs-1-B-Boys-58208",
+  "reason": "no battles found: WDSF has no battle pages for this competition"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8025",
+  "event": "WDSF event in Birmingham United States 2022",
+  "date": "2022-07-09",
+  "stage": "IWGA-The-World-Games-Birmingham-Adult-Breaking-1-vs-1-B-Girls-58209",
+  "url": "https://www.worlddancesport.org/Competitions/Ranking/IWGA-The-World-Games-Birmingham-Adult-Breaking-1-vs-1-B-Girls-58209",
+  "reason": "no battles found: WDSF has no battle pages for this competition"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8043",
+  "event": "WDSF BfG Challenge Series Breaking - Madrid 2022",
+  "date": "2022-06-11",
+  "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
+  "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-Challenge-Series-Madrid-Adult-Breaking-1-vs-1-B-Boys-58344",
+  "reason": "page lists 16 battles, 0 have scores"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8043",
+  "event": "WDSF BfG Challenge Series Breaking - Madrid 2022",
+  "date": "2022-06-11",
+  "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
+  "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-Challenge-Series-Madrid-Adult-Breaking-1-vs-1-B-Girls-58345",
+  "reason": "page lists 16 battles, 0 have scores"
  }
 ]

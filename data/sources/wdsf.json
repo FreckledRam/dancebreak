@@ -210,29 +210,34 @@
   "battles": 0
  },
  "8088": {
-  "name": "WDSF event in Manchester England 2022",
+  "name": "WDSF Continental Championship Breaking - Manchester 2022",
   "date": "2022-11-06",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "8064": {
-  "name": "WDSF event in Seoul South Korea 2022",
+  "name": "WDSF World Championships Breaking - Seoul 2022",
   "date": "2022-10-22",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "8067": {
   "name": "WDSF event in Montreal Canada 2022",
   "date": "2022-09-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "8025": {
   "name": "WDSF event in Birmingham United States 2022",
   "date": "2022-07-09",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "8043": {
-  "name": "WDSF event in Madrid Spain 2022",
+  "name": "WDSF BfG Challenge Series Breaking - Madrid 2022",
   "date": "2022-06-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "8044": {
   "name": "WDSF event in Cali Colombia 2022",
