@@ -1033,27 +1033,32 @@
  "4923": {
   "name": "Breaking K Series - 2024 Final",
   "date": "2024-11-17",
-  "status": "pending"
+  "status": "collected",
+  "battles": 48
  },
  "4873": {
   "name": "JDSF Breaking Block Battle Series 2024 – Kansai",
   "date": "2024-11-16",
-  "status": "pending"
+  "status": "collected",
+  "battles": 20
  },
  "4925": {
   "name": "Championnat Drom-Com #2",
   "date": "2024-11-16",
-  "status": "pending"
+  "status": "collected",
+  "battles": 10
  },
  "4910": {
   "name": "2024 Youth Breaking Championships",
   "date": "2024-11-15",
-  "status": "pending"
+  "status": "collected",
+  "battles": 23
  },
  "4872": {
   "name": "JDSF Breaking Block Battle Series 2024 – Chubu-Hokuriku",
   "date": "2024-11-02",
-  "status": "pending"
+  "status": "collected",
+  "battles": 24
  },
  "4884": {
   "name": "Le Mondial du Breaking Vol 2",
