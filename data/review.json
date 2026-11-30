@@ -538,5 +538,14 @@
   "stage": "",
   "url": "https://and8.dance/en/stats/reports/3630",
   "reason": "set aside after 3 failed attempts. The site did not respond."
+ },
+ {
+  "source": "and8",
+  "event_id": "3664",
+  "event": "BC One Austra 2021",
+  "date": "2021-05-21",
+  "stage": "",
+  "url": "https://and8.dance/en/stats/reports/3664",
+  "reason": "set aside after 3 failed attempts. The site did not respond."
  }
 ]
