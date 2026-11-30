@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       max:
-        description: Events to collect per source
+        description: Events to collect per source (per batch in a backfill)
         default: "10"
       full:
         description: Look at every year (backfill)
@@ -27,7 +27,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 345     # room for a backfill; a normal run takes a minute or two
     steps:
       - uses: actions/checkout@v4
       - name: Has today's run already happened?
@@ -84,6 +84,10 @@ jobs:
           PUSH_PROGRESS: "1"      # save and push every 10 events
           PYTHONUNBUFFERED: "1"   # print each event as it happens
         run: uv run python -m pipeline.check --max "${{ inputs.max || '10' }}" ${{ inputs.full && '--full' || '' }}
+      - name: Event locations and breaker countries
+        if: steps.gate.outputs.skip != 'true'
+        continue-on-error: true   # whatever is not looked up now is looked up next run
+        run: uv run python -m pipeline.places
       - name: Save results
         if: steps.gate.outputs.skip != 'true'
         run: |

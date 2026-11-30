@@ -14,7 +14,7 @@ def phase():
 def test_final_bracket():
     info, battles, listed = phase()
     assert info == {"series": "WDSF World Championships Breaking", "solo": True,
-                    "category": "1vs1 B-Girls Adult", "city": "Leuven", "top": 8}
+                    "category": "1vs1 B-Girls Adult", "city": "Leuven", "country": "Belgium", "top": 8}
     assert listed == len(battles) == 8
     assert battles == json.loads((FIX / "finalbracket.json").read_text(encoding="utf-8"))
 

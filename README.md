@@ -46,6 +46,7 @@ data/
   news.json, news_cache.json      The News tab
 sources/                          One scraper per site
 pipeline/
+  places.py                       Event locations and breaker countries (null when the source does not say)
   check.py                        The scheduled run: find new events, collect them, all or nothing
   store.py                        Reading the dataset and writing the TSV exports
   analytics.py                    Rankings, judge and system stats, from the dataset
@@ -81,6 +82,9 @@ put it back in the queue (see [Re-collecting an event](#re-collecting-an-event))
  "date": "2025-11-22",                 // YYYY-MM-DD; original-collection events may only have "year"
  "year": 2025,
  "url": "https://and8.dance/en/stats/reports/4587",
+ "city": "Burghausen",                 // null when the source does not say
+ "country": "Germany",                 // where the event was held, never used as a breaker's country
+ "place_url": "https://and8.dance/en/e/4587",    // the page the location was read from
  "battles": [
   {
    "system": "Threefold",              // judging system; one of the sheets in data/schema/headers.json
@@ -91,6 +95,8 @@ put it back in the queue (see [Re-collecting an event](#re-collecting-an-event))
    "stage": "1vs1 Breaking Kids Top 16 KnockOut",
    "id": "and8-4587-3766-top16knockout-01",        // unique; leave it alone
    "url": "https://and8.dance/...",                // where this battle's scores were read
+   "red_country": null,                // the code WDSF prints after a name ("JPN"); null everywhere else
+   "blue_country": null,
    "cells": {                          // the battle as one row of its system's sheet, written to the TSVs
     "breaker 1 (red)": "Sebi",
     "breaker 2 (blue)": "Del Vito",
@@ -179,7 +185,17 @@ Pages fetched during a failed scrape are saved under `snapshots/` so the parser 
 **Manual runs.** The Manual run button on the Scrapers tab opens the workflow's "Run workflow" page on GitHub,
 which needs write access to this repository. Manual runs are limited to one every 24 hours (enforced in
 `check.yml`, step "Manual run cooldown") so the sites are not visited more than they need to be. A backfill of
-older events: run the workflow with "Look at every year" ticked and a larger "Events to collect".
+older events: run the workflow with "Look at every year" ticked and 5 for "Events to collect". It works through
+every year in batches of that size, each one all or nothing, for up to about five hours. The daily run does not
+list old years, so if any old events are still waiting afterwards, run it again with the box ticked.
+
+**The same event on two sites.** An event that mostly matches one already stored (same pairs of breakers, dates
+within 5 days) is not added again: its status becomes `in_original` or `duplicate`. A single battle with the same
+breakers, judges and scores as a stored one from the same dates is left out too.
+
+**Locations and countries.** After each run, [`pipeline/places.py`](pipeline/places.py) looks up events it has
+not looked up before. Anything the source does not publish stays null. It never replaces a value already there,
+so you can fill a null by hand.
 
 ## Fixing or adding a scraper
 

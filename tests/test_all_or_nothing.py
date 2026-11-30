@@ -116,3 +116,34 @@ def test_one_corrected_old_event_does_not_stop_the_scraper(world):
     world.results = {"1": [battle("A", "RENAMED")], "2": [battle("C", "D"), battle("E", "F")], "3": [battle("G", "H")]}
     src = world.run()                                           # event 1 reads differently now, event 2 still matches
     assert src["status"] == "ok" and world.saved() == ["1.json", "2.json", "3.json"]
+
+
+def test_an_event_another_scraper_has_is_not_added_twice(world, tmp_path):
+    four = [battle("A", "B"), battle("C", "D"), battle("E", "F"), battle("G", "H")]
+    store.write_json(tmp_path / "battles" / "wdsf" / "9.json",
+                     {"event": "Same Jam", "source": "wdsf", "date": "2026-01-02", "battles": four})
+    world.listed = [event(1)]
+    world.results = {"1": four}
+    world.run()
+    assert world.saved() == []
+    assert world.index()["1"]["status"] == "duplicate" and world.index()["1"]["same_as"] == "wdsf/9.json"
+
+
+def test_the_same_names_in_another_year_are_a_different_event(world, tmp_path):
+    four = [battle("A", "B"), battle("C", "D"), battle("E", "F"), battle("G", "H")]
+    store.write_json(tmp_path / "battles" / "wdsf" / "9.json",
+                     {"event": "Last Year", "source": "wdsf", "date": "2025-01-02", "battles": four})
+    world.listed = [event(1)]
+    world.results = {"1": four}
+    world.run()
+    assert world.saved() == ["1.json"]
+
+
+def test_single_battles_already_held_are_left_out(world, tmp_path):
+    store.write_json(tmp_path / "battles" / "wdsf" / "9.json",
+                     {"event": "Finals only", "source": "wdsf", "date": "2026-01-01", "battles": [battle("A", "B")]})
+    world.listed = [event(1)]
+    world.results = {"1": [battle("A", "B"), battle("C", "D")]}
+    world.run()
+    saved = json.loads((tmp_path / "battles" / "and8" / "1.json").read_text())
+    assert [b["red"] for b in saved["battles"]] == ["C"]

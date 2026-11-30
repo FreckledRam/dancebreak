@@ -12,10 +12,11 @@ import json
 import os
 import re
 import subprocess
+import time
 import traceback
 from datetime import date, timedelta
 
-from . import analytics, http, state, store
+from . import analytics, http, places, state, store
 
 SOURCES = ["and8", "wdsf", "breakkonnect"]
 SETTLE_DAYS = 2          # leave an event alone until its results have had time to be posted
@@ -25,6 +26,8 @@ CANARIES = 3             # known events tried by the pre-scrape check before it 
 PACE = {"and8": 45, "wdsf": 12, "breakkonnect": 8}
 RUN = {"running": False, "started": None, "current": None, "sources": {}}
 PROGRESS = store.DATA / "progress.json"
+SAME_EVENT_DAYS = 5      # two sites can date the same event a few days apart (first day, last day)
+BACKFILL_MINUTES = 290   # a --full run starts no new batch after this long (check.yml stops the job at 345)
 SAVE_EVERY = 10          # events between saves, so a long run shows progress and keeps its work if cut off
 REVIEW = store.DATA / "review.json"
 INDEX = store.DATA / "sources"
@@ -35,6 +38,7 @@ INDEX = store.DATA / "sources"
 #   collected           saved to data/battles/<source>/<id>.json and never scraped again
 #   nothing_to_collect  the event had no 1 vs 1 breaking battles
 #   in_original         already in the original collection; only its date and link were added
+#   duplicate           another scraper already has this event ("same_as" names the file); nothing was added
 
 
 def name_key(name: str, year) -> tuple[str, str]:
@@ -55,16 +59,41 @@ def pairs(battles: list[dict]) -> set:
     return {frozenset((b["red"].lower(), b["blue"].lower())) for b in battles}
 
 
-def seed_overlap(battles: list[dict], seeds: dict):
-    """The original-dataset event that already holds most of these battles, if any.
-    Catches events the org collected under a hand-written name."""
+def same_time(day: str, data: dict) -> bool:
+    """Could an event on this day be the stored one? Original events may have only a year, or nothing."""
+    if data.get("date"):
+        return abs((date.fromisoformat(day) - date.fromisoformat(data["date"])).days) <= SAME_EVENT_DAYS
+    return not data.get("year") or str(data["year"]) == day[:4]
+
+
+def overlap(battles: list[dict], day: str, stored):
+    """The stored event that already holds most of these battles, if any. Catches an event kept under another
+    name: one the org collected by hand, or one another scraper has. stored: (path, event) pairs."""
     mine = pairs(battles)
     if len(mine) < 4:
         return None
-    for path, data in seeds.values():
-        if len(mine & pairs(data["battles"])) >= 0.6 * len(mine):
+    for path, data in stored:
+        if same_time(day, data) and len(mine & pairs(data["battles"])) >= 0.6 * len(mine):
             return path, data
     return None
+
+
+def fingerprint(b: dict):
+    """The same two breakers, the same panel and the same scores is the same battle. None if too bare to say."""
+    scores = sorted(f"{k}={str(v).lstrip('-')}" for k, v in b["cells"].items() if re.fullmatch(r"(tie)?(r\d+)?j\d+(over|vote)", k))
+    if not b["red"].strip() or not b["blue"].strip() or not scores:
+        return None
+    values = sorted(s.split("=")[1] for s in scores)
+    # sides can be swapped between sites, so votes are compared without saying which side they were for
+    values = ["vote" if v in ("red", "blue") else v for v in values]
+    return (frozenset((analytics.key(b["red"]), analytics.key(b["blue"]))),
+            tuple(sorted(analytics.key(j) for j in b["judges"])), tuple(sorted(values)))
+
+
+def drop_known(battles: list[dict], day: str, stored) -> list[dict]:
+    """The battles that no other event file from the same dates already holds."""
+    known = {fingerprint(b) for _, data in stored if same_time(day, data) for b in data["battles"]} - {None}
+    return [b for b in battles if fingerprint(b) not in known]
 
 
 def load_json(path, default):
@@ -159,16 +188,19 @@ def preflight(module, key: str, fetch, events: list[dict], index: dict) -> None:
     raise first_problem
 
 
-def run_source(key: str, fetch, st: dict, review: list, full: bool, limit: int) -> None:
+def run_source(key: str, fetch, st: dict, review: list, full: bool, limit: int, listing: list | None = None) -> bool:
     """One scraper, all or nothing: every new event is collected and checked in memory first, and only
     if all of them succeed is anything written. A failed pre-scrape check or a single failed event
-    means this scraper adds nothing this run."""
+    means this scraper adds nothing this run.
+
+    listing: the site's events when already fetched (a backfill reads them once for all its batches).
+    Returns whether another batch is worth running straight away."""
     module = importlib.import_module(f"sources.{key}")
     name = state.SOURCES[key]["name"]
     src = st["sources"][key]
     index = load_json(INDEX / f"{key}.json", {})
     seeds = seed_events()
-    events = module.discover(fetch, full)
+    events = module.discover(fetch, full) if listing is None else [dict(e) for e in listing]
     src["last_checked"] = state.now()
     cutoff = (date.today() - timedelta(days=SETTLE_DAYS)).isoformat()
 
@@ -184,7 +216,9 @@ def run_source(key: str, fetch, st: dict, review: list, full: bool, limit: int) 
             seed_links.append((seeded, ev))
             entry["status"] = "in_original"
 
-    todo = [ev for ev in events if index[ev["id"]]["status"] in ("pending", "failed") and ev["date"] <= cutoff][:limit]
+    todo = [ev for ev in events if index[ev["id"]]["status"] in ("pending", "failed") and ev["date"] <= cutoff]
+    more = len(todo) > limit
+    todo = todo[:limit]
 
     def finish(problem: str | None, detail: str | None, added_events: int, added_battles: int, **log) -> None:
         """Record the outcome. The event list (the queue) is always saved; battles only on success."""
@@ -213,7 +247,7 @@ def run_source(key: str, fetch, st: dict, review: list, full: bool, limit: int) 
             data.update(date=ev["date"], url=ev["url"], year=int(ev["date"][:4]))
             store.write_json(path, data)
         finish(None, None, 0, 0)
-        return
+        return False
 
     # ---- is the site safe to scrape? If not, do nothing at all.
     try:
@@ -223,7 +257,7 @@ def run_source(key: str, fetch, st: dict, review: list, full: bool, limit: int) 
         for (_, _), ev in seed_links:
             index[ev["id"]]["status"] = "pending"
         finish(f"Did not run: {exc}. Nothing was scraped.", str(exc.__cause__ or exc), 0, 0, skipped=True)
-        return
+        return False
 
     RUN.update(running=True, current=key)       # tell the site a run has started before the slow part begins
     RUN["sources"][key] = {"todo": len(todo), "done": 0, "started": state.now(),
@@ -256,7 +290,7 @@ def run_source(key: str, fetch, st: dict, review: list, full: bool, limit: int) 
                    "Nothing from this run was saved."
                    + (" This event has now been set aside so the next run can carry on without it." if set_aside else ""),
                    entry["error"], 0, 0, failed=1, failed_event=ev["name"], cancelled=True)
-            return
+            return True             # worth another go: a repeat failure is set aside after MAX_ATTEMPTS
         staged.append((ev, battles, problems))
         RUN["sources"][key]["done"] = n
         print(f"{key}: {ev['date']} {ev['name']}: {len(battles)} battles, {len(problems)} flagged")
@@ -268,46 +302,78 @@ def run_source(key: str, fetch, st: dict, review: list, full: bool, limit: int) 
     for (path, data), ev in seed_links:
         data.update(date=ev["date"], url=ev["url"], year=int(ev["date"][:4]))
         store.write_json(path, data)
+    others = [(p, json.loads(p.read_text(encoding="utf-8"))) for p in store.event_files()
+              if p.parent.name not in ("seed", key)]
     for ev, battles, problems in staged:
         entry = index[ev["id"]]
         entry["name"] = ev["name"]
         entry.pop("error", None)
         entry.pop("attempts", None)
-        already = seed_overlap(battles, seeds)
+        already = overlap(battles, ev["date"], seeds.values())
         if already:
             path, data = already
             data.update(date=ev["date"], url=ev["url"], year=int(ev["date"][:4]))
+            places.copy_countries(battles, data["battles"])
             store.write_json(path, data)
             entry.update(status="in_original", battles=0)
             flag(review, key, ev, [])
             continue
+        elsewhere = overlap(battles, ev["date"], others)
+        if elsewhere:
+            path, data = elsewhere
+            if places.copy_countries(battles, data["battles"]):
+                store.write_json(path, data)
+            entry.update(status="duplicate", battles=0, same_as=f"{path.parent.name}/{path.name}")
+            flag(review, key, ev, [])
+            continue
+        fresh = drop_known(battles, ev["date"], [*seeds.values(), *others])
+        if len(fresh) < len(battles):
+            print(f"{key}: {ev['name']}: {len(battles) - len(fresh)} battles already in another event, left out")
+            battles = fresh
         flag(review, key, ev, problems)
         entry["battles"] = len(battles)
         entry["status"] = "collected" if battles else "nothing_to_collect"
         if battles:
             store.write_json(store.BATTLES / key / f"{ev['id']}.json", {
                 "event": ev["name"], "source": key, "date": ev["date"], "year": int(ev["date"][:4]),
-                "url": ev["url"], "battles": battles})
+                "url": ev["url"], **{f: ev[f] for f in places.FIELDS if f in ev}, "battles": battles})
             added_events += 1
             added_battles += len(battles)
             src["last_changed"] = state.now()
     finish(None, None, added_events, added_battles)
+    return more
+
+
+def backfill(key: str, st: dict, review: list, limit: int, deadline: float):
+    """Every year of one source, in batches. Each batch is all or nothing on its own, so one bad old page
+    costs a batch instead of the whole run. The daily run does not list old years, so what is left
+    waiting when time runs out needs another --full run."""
+    fetch = http.Fetcher()
+    listing = importlib.import_module(f"sources.{key}").discover(fetch, True)
+    while run_source(key, fetch, st, review, True, limit, listing) and time.monotonic() < deadline:
+        store.write_json(REVIEW, review)
+        state.save(st)
+    return fetch
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--full", action="store_true", help="list every year, not just this one and last")
-    ap.add_argument("--max", type=int, default=10, help="events to collect per source per run")
+    ap.add_argument("--max", type=int, default=10, help="events to collect per source per run (per batch with --full)")
     ap.add_argument("--only", choices=SOURCES)
     args = ap.parse_args()
 
     st = state.load()
     review = load_json(REVIEW, [])
     RUN["started"] = state.now()
+    deadline = time.monotonic() + BACKFILL_MINUTES * 60
     for key in [args.only] if args.only else SOURCES:
         fetch = http.Fetcher()
         try:
-            run_source(key, fetch, st, review, args.full, args.max)
+            if args.full:
+                fetch = backfill(key, st, review, args.max, deadline)
+            else:
+                run_source(key, fetch, st, review, False, args.max)
         except Exception as exc:                 # the listing itself could not be read
             traceback.print_exc()
             name = state.SOURCES[key]["name"]

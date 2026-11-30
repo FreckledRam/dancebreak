@@ -9,13 +9,15 @@ On these pages the blue athlete is printed first; red is breaker 1 in the datase
 from __future__ import annotations
 
 import re
-from datetime import date
+from datetime import date, timedelta
 
+import httpx
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
 from .and8 import FADER_KEYS, ParseError, _number, _signed
 
 BASE = "https://www.worlddancesport.org"
+MISSING_OK_DAYS = 30                # a results page still missing after this long is not coming
 BREAKING = 104                      # the site's discipline id
 FIRST = (2018, 1)
 ALWAYS_LISTS_EVENTS = False      # a quiet three months can have no breaking events
@@ -59,17 +61,25 @@ def parse_title(title: str) -> dict | None:
         return None
     series, form, rest, place = (s.strip() for s in m.groups())
     return {"series": series, "solo": form == "1 vs 1", "category": f"1vs1 {rest}".strip(),
-            "city": place.split(" - ")[0].strip()}
+            "city": place.split(" - ")[0].strip(),
+            "country": place.split(" - ")[-1].strip() if " - " in place else None}
+
+
+def split_country(text: str) -> tuple[str, str | None]:
+    """'Ayumi (JPN)' -> ('Ayumi', 'JPN'); the country is None when none is printed."""
+    m = re.search(r"\s*\(([A-Z]{2,3})\)\s*$", text)
+    return (text[:m.start()], m.group(1)) if m else (text, None)
 
 
 def parse_battle(node) -> dict | None:
     red, blue = node.css_first(".athlete-red .athlete-name"), node.css_first(".athlete-blue .athlete-name")
     if not red or not blue:
         raise ParseError("battle without two athlete names")
-    red, blue = (re.sub(r"\s*\([A-Z]{2,3}\)\s*$", "", n.text(strip=True)) for n in (red, blue))
+    # names are printed with the country they compete for: 'Ayumi (JPN)'
+    (red, red_country), (blue, blue_country) = (split_country(n.text(strip=True)) for n in (red, blue))
     rounds = node.css(".battleresult__round")
-    if not rounds:
-        return None                 # a bye
+    if not rounds or not node.css(".battleresult__round__score"):
+        return None                 # a bye, or a battle whose scores were never published
     cells, judges, key_sets = {}, [], set()
     wins, votes = {"1": 0, "2": 0, "": 0}, {"1": 0, "2": 0, "": 0}
     for r, rnd in enumerate(rounds, 1):
@@ -133,7 +143,8 @@ def parse_battle(node) -> dict | None:
         cells.update({"tie rounds": str(wins[""]), "tie vote count": str(votes[""])})
     for i, name in enumerate(judges, 1):
         cells[f"judge {i} name"] = name
-    return {"system": system, "red": red, "blue": blue, "winner": winner, "judges": judges, "cells": cells}
+    return {"system": system, "red": red, "blue": blue, "winner": winner, "judges": judges,
+            "red_country": red_country, "blue_country": blue_country, "cells": cells}
 
 
 def parse_phase(html: str) -> tuple[dict | None, list[dict], int]:
@@ -179,9 +190,20 @@ def collect(fetch, event: dict, save=None) -> tuple[list[dict], list[dict]]:
         comp_id = comp_url.rsplit("-", 1)[-1]
         if not re.search(r"1-vs-1", comp_url):
             continue                # team and crew competitions
+        missing = 0
         for phase, label in PHASES:
             url = comp_url.replace("/Ranking/", f"/{phase}/")
-            html = fetch.get(url)
+            try:
+                html = fetch.get(url)
+            except httpx.HTTPStatusError as exc:
+                old = event["date"] < (date.today() - timedelta(days=MISSING_OK_DAYS)).isoformat()
+                if exc.response.status_code != 404 or not old:
+                    raise           # recent results may still be on their way: fail, and retry next run
+                missing += 1
+                if missing == len(PHASES):
+                    problems.append({"stage": comp_url.rsplit("/", 1)[-1], "url": comp_url,
+                                     "reason": "no battles found: WDSF has no battle pages for this competition"})
+                continue
             try:
                 info, found, listed = parse_phase(html)
             except ParseError:
@@ -192,6 +214,7 @@ def collect(fetch, event: dict, save=None) -> tuple[list[dict], list[dict]]:
             if "series" in info and not event.get("named"):
                 event["name"] = f"{info['series']} - {info['city']} {event['date'][:4]}"
                 event["named"] = True
+                event["city"], event["country"], event["place_url"] = info["city"], info["country"], url
             size = f"Top {info['top']} " if phase == "FinalBracket" and info["top"] else ""
             stage = f"{info['category']} {size}{label}"
             if listed != len(found):
