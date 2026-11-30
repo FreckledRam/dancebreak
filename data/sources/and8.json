@@ -1183,27 +1183,32 @@
  "4811": {
   "name": "Breaking GB National Breaking Championships 2024",
   "date": "2024-09-08",
-  "status": "pending"
+  "status": "collected",
+  "battles": 36
  },
  "4552": {
   "name": "The World Battle 2024",
   "date": "2024-09-01",
-  "status": "pending"
+  "status": "collected",
+  "battles": 84
  },
  "4477": {
   "name": "The Legits Blast 2024 presents Outbreak Europe 2024",
   "date": "2024-08-22",
-  "status": "pending"
+  "status": "collected",
+  "battles": 77
  },
  "4810": {
   "name": "Infinite Smoke @ The Notorious IBE 2024",
   "date": "2024-08-18",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4787": {
   "name": "FUJIFILM INSTAX Undisputed IBE",
   "date": "2024-08-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4785": {
   "name": "Munich Mash Streetdance Battles 2024",
