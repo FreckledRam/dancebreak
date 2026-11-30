@@ -2364,7 +2364,9 @@
  "3780": {
   "name": "Austrian Breaking Cup 2022",
   "date": "2022-03-26",
-  "status": "pending"
+  "status": "failed",
+  "error": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/3780/925/?data=1&x=135&y=135&w=1225&type=r",
+  "attempts": 1
  },
  "3828": {
   "name": "National Championship on Breaking & Street Dance",
