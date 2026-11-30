@@ -4580,27 +4580,32 @@
  "1441": {
   "name": "ROCK CITY",
   "date": "2021-10-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1504": {
   "name": "BATTLE FOR BUTT QUEEN",
   "date": "2021-10-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1482": {
   "name": "THE GET DOWN",
   "date": "2021-09-26",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1467": {
   "name": "Ultimate Breaks",
   "date": "2021-09-26",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1402": {
   "name": "I Need A Break",
   "date": "2021-09-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1366": {
   "name": "BBOYCITY XXVII (27)",
