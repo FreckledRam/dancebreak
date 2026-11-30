@@ -4250,27 +4250,32 @@
  "1943": {
   "name": "Youth Breaking League",
   "date": "2022-10-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1966": {
   "name": "Shock The Floor vol.2",
   "date": "2022-10-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1779": {
   "name": "I Need A Break Vol 2 (POSTPONED)",
   "date": "2022-10-01",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1938": {
   "name": "Liga fuego MX",
   "date": "2022-09-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1937": {
   "name": "BRKN STEEL 2",
   "date": "2022-09-24",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1949": {
   "name": "BBOYCITY XVIII (28)",
