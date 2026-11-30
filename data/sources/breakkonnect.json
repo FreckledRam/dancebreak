@@ -2840,27 +2840,32 @@
  "2934": {
   "name": "BreakFluid Jam vol. 5",
   "date": "2024-04-13",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2904": {
   "name": "Planet of the Breaks Vol. 2",
   "date": "2024-04-13",
-  "status": "pending"
+  "status": "collected",
+  "battles": 14
  },
  "2886": {
   "name": "Queens Konquest",
   "date": "2024-04-13",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2797": {
   "name": "Fresh Break Down 2024",
   "date": "2024-04-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2811": {
   "name": "Day-B4 Battle",
   "date": "2024-04-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2910": {
   "name": "RUthless XII",
