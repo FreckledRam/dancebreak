@@ -3710,27 +3710,32 @@
  "2337": {
   "name": "Rep N' Respect 4",
   "date": "2023-07-22",
-  "status": "pending"
+  "status": "collected",
+  "battles": 7
  },
  "2338": {
   "name": "Up jumps da boogie",
   "date": "2023-07-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2298": {
   "name": "SURVIVOR - YBC: Utah Qualifier",
   "date": "2023-07-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2241": {
   "name": "United Styles 3vs3 crew battle",
   "date": "2023-07-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2289": {
   "name": "United in Hip Hop Adult Edition",
   "date": "2023-07-09",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2286": {
   "name": "United in Hip Hop - Youth Breaking Championships ( Las Vegas Qualifier)",
