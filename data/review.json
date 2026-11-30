@@ -385,5 +385,14 @@
   "stage": "1 v 1 Baby Breaker – (BBaby: under 6 years old) Top 8 KnockOut",
   "url": "https://and8.dance/en/stats/reports/4671/2270/r/",
   "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "4734",
+  "event": "HSPS Bodovni Turnir U Breakingu, Rijeka, 2024",
+  "date": "2024-04-14",
+  "stage": "1vs1 B-Girls starija mladež B (youth) Top 0 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4734/2391/r/",
+  "reason": "bracket layout not mapped for 'Top 0 KnockOut'"
  }
 ]
