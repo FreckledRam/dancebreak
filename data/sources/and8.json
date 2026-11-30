@@ -2970,9 +2970,9 @@
  "1800": {
   "name": "YOG Continental Qualifier USA",
   "date": "2017-10-06",
-  "status": "failed",
+  "status": "skipped",
   "error": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/1800/126/?data=1&x=980&y=400&w=1225&type=",
-  "attempts": 2
+  "attempts": 3
  },
  "894": {
   "name": "BOTY Central Europe 2017",

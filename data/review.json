@@ -637,5 +637,14 @@
   "stage": "",
   "url": "https://and8.dance/en/stats/reports/1620",
   "reason": "set aside after 3 failed attempts. The site did not respond."
+ },
+ {
+  "source": "and8",
+  "event_id": "1800",
+  "event": "YOG Continental Qualifier USA",
+  "date": "2017-10-06",
+  "stage": "",
+  "url": "https://and8.dance/en/stats/reports/1800",
+  "reason": "set aside after 3 failed attempts. The site did not respond."
  }
 ]
