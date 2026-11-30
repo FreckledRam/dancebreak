@@ -800,27 +800,32 @@
  "4777": {
   "name": "Furious Styles Crew 33yr Anniversary",
   "date": "2026-11-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4205": {
   "name": "Clash Of The Funkiest",
   "date": "2026-10-17",
-  "status": "pending"
+  "status": "collected",
+  "battles": 7
  },
  "4224": {
   "name": "Rhythm and Bounce",
   "date": "2026-04-18",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4232": {
   "name": "Deuces Wild 2025",
   "date": "2025-12-06",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4246": {
   "name": "FSC32 Anniversary",
   "date": "2025-11-29",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4242": {
   "name": "Puro Hip Hop Fest",

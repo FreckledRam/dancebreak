@@ -1,0 +1,243 @@
+{
+ "event": "Clash Of The Funkiest",
+ "source": "breakkonnect",
+ "date": "2026-10-17",
+ "year": 2026,
+ "url": "https://breakkonnect.com/event/4205",
+ "battles": [
+  {
+   "system": "PointsPerRound",
+   "red": "Jon",
+   "blue": "Reddrock",
+   "winner": "Reddrock",
+   "judges": [
+    "Bboy bodyRAWk"
+   ],
+   "cells": {
+    "event": "Clash Of The Funkiest",
+    "stage": "1vs1 Breaking Top 8 KnockOut",
+    "r1j1over": "10",
+    "r1j1redp": "0",
+    "r1j1blup": "10",
+    "breaker 1 (red)": "Jon",
+    "breaker 2 (blue)": "Reddrock",
+    "winner": "Reddrock",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "0",
+    "breaker 2 points": "10",
+    "judge 1 name": "Bboy bodyRAWk"
+   },
+   "id": "breakkonnect-4205-2122-73676",
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/73676"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Reddrock",
+   "blue": "5ynthesize",
+   "winner": "Reddrock",
+   "judges": [
+    "Bboy bodyRAWk"
+   ],
+   "cells": {
+    "event": "Clash Of The Funkiest",
+    "stage": "1vs1 Breaking Top 8 KnockOut",
+    "r1j1over": "-10",
+    "r1j1redp": "10",
+    "r1j1blup": "0",
+    "breaker 1 (red)": "Reddrock",
+    "breaker 2 (blue)": "5ynthesize",
+    "winner": "Reddrock",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "0",
+    "judge 1 name": "Bboy bodyRAWk"
+   },
+   "id": "breakkonnect-4205-2122-73675",
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/73675"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Jon",
+   "blue": "Mike-Aholik",
+   "winner": "Jon",
+   "judges": [
+    "Bboy bodyRAWk"
+   ],
+   "cells": {
+    "event": "Clash Of The Funkiest",
+    "stage": "1vs1 Breaking Top 8 KnockOut",
+    "r1j1over": "-10",
+    "r1j1redp": "10",
+    "r1j1blup": "0",
+    "breaker 1 (red)": "Jon",
+    "breaker 2 (blue)": "Mike-Aholik",
+    "winner": "Jon",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "0",
+    "judge 1 name": "Bboy bodyRAWk"
+   },
+   "id": "breakkonnect-4205-2122-73674",
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/73674"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Reddrock",
+   "blue": "Do-Dat",
+   "winner": "Reddrock",
+   "judges": [
+    "Bboy bodyRAWk"
+   ],
+   "cells": {
+    "event": "Clash Of The Funkiest",
+    "stage": "1vs1 Breaking Top 8 KnockOut",
+    "r1j1over": "-10",
+    "r1j1redp": "10",
+    "r1j1blup": "0",
+    "breaker 1 (red)": "Reddrock",
+    "breaker 2 (blue)": "Do-Dat",
+    "winner": "Reddrock",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "0",
+    "judge 1 name": "Bboy bodyRAWk"
+   },
+   "id": "breakkonnect-4205-2122-73672",
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/73672"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "5ynthesize",
+   "blue": "Ty",
+   "winner": "5ynthesize",
+   "judges": [
+    "Bboy bodyRAWk"
+   ],
+   "cells": {
+    "event": "Clash Of The Funkiest",
+    "stage": "1vs1 Breaking Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "7",
+    "r1j1blup": "6",
+    "r2j1over": "-1",
+    "r2j1redp": "7",
+    "r2j1blup": "6",
+    "breaker 1 (red)": "5ynthesize",
+    "breaker 2 (blue)": "Ty",
+    "winner": "5ynthesize",
+    "battle rounds": "2",
+    "number of judges": "1",
+    "breaker 1 round wins": "2",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "2",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "14",
+    "breaker 2 points": "12",
+    "judge 1 name": "Bboy bodyRAWk"
+   },
+   "id": "breakkonnect-4205-2122-73673",
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/73673"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Jon",
+   "blue": "Po Po",
+   "winner": "Jon",
+   "judges": [
+    "Bboy bodyRAWk"
+   ],
+   "cells": {
+    "event": "Clash Of The Funkiest",
+    "stage": "1vs1 Breaking Top 8 KnockOut",
+    "r1j1over": "-10",
+    "r1j1redp": "10",
+    "r1j1blup": "0",
+    "breaker 1 (red)": "Jon",
+    "breaker 2 (blue)": "Po Po",
+    "winner": "Jon",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "0",
+    "judge 1 name": "Bboy bodyRAWk"
+   },
+   "id": "breakkonnect-4205-2122-73670",
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/73670"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Mike-Aholik",
+   "blue": "The Hahn",
+   "winner": "Mike-Aholik",
+   "judges": [
+    "Bboy bodyRAWk"
+   ],
+   "cells": {
+    "event": "Clash Of The Funkiest",
+    "stage": "1vs1 Breaking Top 8 KnockOut",
+    "r1j1over": "-10",
+    "r1j1redp": "10",
+    "r1j1blup": "0",
+    "breaker 1 (red)": "Mike-Aholik",
+    "breaker 2 (blue)": "The Hahn",
+    "winner": "Mike-Aholik",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "0",
+    "judge 1 name": "Bboy bodyRAWk"
+   },
+   "id": "breakkonnect-4205-2122-73671",
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/73671"
+  }
+ ]
+}
