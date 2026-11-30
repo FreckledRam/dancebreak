@@ -610,5 +610,14 @@
   "stage": "",
   "url": "https://and8.dance/en/stats/reports/2884",
   "reason": "set aside after 3 failed attempts. The site did not respond."
+ },
+ {
+  "source": "and8",
+  "event_id": "2536",
+  "event": "Silverback Open 2018",
+  "date": "2018-10-27",
+  "stage": "",
+  "url": "https://and8.dance/en/stats/reports/2536",
+  "reason": "set aside after 3 failed attempts. The site did not respond."
  }
 ]

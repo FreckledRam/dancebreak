@@ -2769,9 +2769,9 @@
  "2536": {
   "name": "Silverback Open 2018",
   "date": "2018-10-27",
-  "status": "failed",
+  "status": "skipped",
   "error": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/2536/230/?data=1&x=615&y=615&w=1225&type=",
-  "attempts": 2
+  "attempts": 3
  },
  "2919": {
   "name": "ROBC 2018",
