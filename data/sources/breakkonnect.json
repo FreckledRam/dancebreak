@@ -1580,27 +1580,32 @@
  "3881": {
   "name": "Lone Star Breaking",
   "date": "2025-03-20",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3828": {
   "name": "ATX Breaking League Event #1",
   "date": "2025-03-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3809": {
   "name": "Battlezone XV",
   "date": "2025-03-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3795": {
   "name": "NorCal Breaking League - Event 1",
   "date": "2025-03-16",
-  "status": "pending"
+  "status": "collected",
+  "battles": 1
  },
  "3850": {
   "name": "Michigan Collegiate Conference",
   "date": "2025-03-15",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3836": {
   "name": "Salt Lake Breaking League - The Pathway to the 2025 AAU Junior Olympic Games - Event One",
