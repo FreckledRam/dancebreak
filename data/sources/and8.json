@@ -2441,27 +2441,32 @@
  "3693": {
   "name": "Breaking Austrian Youth Open (BAYO)",
   "date": "2021-09-18",
-  "status": "pending"
+  "status": "collected",
+  "battles": 45
  },
  "3699": {
   "name": "NK Breaking 2021",
   "date": "2021-09-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3669": {
   "name": "Flavourama Vol. XIII",
   "date": "2021-08-28",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3672": {
   "name": "Outbreak Europe 2021",
   "date": "2021-07-22",
-  "status": "pending"
+  "status": "collected",
+  "battles": 46
  },
  "3679": {
   "name": "Breaking K Series - Seoul 2021 - Stage 1",
   "date": "2021-07-10",
-  "status": "pending"
+  "status": "collected",
+  "battles": 34
  },
  "3677": {
   "name": "WDSF European Breaking Championships 2021 - Sochi",
