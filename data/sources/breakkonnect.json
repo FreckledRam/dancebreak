@@ -830,27 +830,32 @@
  "4242": {
   "name": "Puro Hip Hop Fest",
   "date": "2025-11-20",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4107": {
   "name": "Freestyle Session World Finals 2025",
   "date": "2025-11-15",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4247": {
   "name": "Sol Power 25'",
   "date": "2025-10-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4180": {
   "name": "Shake the Castle",
   "date": "2025-10-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4222": {
   "name": "The Warpath",
   "date": "2025-10-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4227": {
   "name": "CULTURE OF 4 - Windy City Edition",
