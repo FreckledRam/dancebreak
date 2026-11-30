@@ -1465,27 +1465,32 @@
  "4639": {
   "name": "Streetdance Battle Series Upper Austria – Vol. 1",
   "date": "2024-03-02",
-  "status": "pending"
+  "status": "collected",
+  "battles": 32
  },
  "4667": {
   "name": "HSPS Croatian National Breaking Championship 2024",
   "date": "2024-02-18",
-  "status": "pending"
+  "status": "collected",
+  "battles": 90
  },
  "4635": {
   "name": "All Japan National Championships 2024",
   "date": "2024-02-17",
-  "status": "pending"
+  "status": "collected",
+  "battles": 80
  },
  "4625": {
   "name": "Breaking FIDS Absolute Championship 2024",
   "date": "2024-02-10",
-  "status": "pending"
+  "status": "collected",
+  "battles": 85
  },
  "4644": {
   "name": "Irish National Ranking Battle",
   "date": "2024-02-04",
-  "status": "pending"
+  "status": "collected",
+  "battles": 9
  },
  "4620": {
   "name": "Hip Hop Slam & DTV Ranking Battle 2024",
