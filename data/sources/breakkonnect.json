@@ -1160,27 +1160,32 @@
  "3669": {
   "name": "FLOORGANGZ ANNIVERSARY",
   "date": "2025-06-14",
-  "status": "pending"
+  "status": "collected",
+  "battles": 14
  },
  "3997": {
   "name": "Silverback Breaking Summer Jam",
   "date": "2025-06-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4058": {
   "name": "NO LIMITS 2025",
   "date": "2025-06-07",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4034": {
   "name": "Skill 4 Sole ATL",
   "date": "2025-06-07",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3803": {
   "name": "Game Changer 1.0",
   "date": "2025-06-07",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4073": {
   "name": "Roxrite Workshop",
