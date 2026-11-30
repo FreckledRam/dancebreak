@@ -1070,27 +1070,32 @@
  "3887": {
   "name": "The Elements Vol 4 | D.O.A 15yr Anniversary",
   "date": "2025-07-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4163": {
   "name": "Break For Justice Vol 9",
   "date": "2025-07-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3811": {
   "name": "Rockin' The Bay Vol 2",
   "date": "2025-07-06",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "4094": {
   "name": "Force of July Vol. 3",
   "date": "2025-07-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3237": {
   "name": "high schoolers Asia hiphop championship b2024",
   "date": "2025-07-01",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3938": {
   "name": "South Side Breakers Anniversary",
