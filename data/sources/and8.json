@@ -1321,27 +1321,32 @@
  "4737": {
   "name": "COMMON GROUND",
   "date": "2024-04-28",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4617": {
   "name": "Red Bull BC One Cypher Austria 2024",
   "date": "2024-04-27",
-  "status": "pending"
+  "status": "collected",
+  "battles": 22
  },
  "4631": {
   "name": "Swiss Breaking Championship 2024",
   "date": "2024-04-27",
-  "status": "pending"
+  "status": "collected",
+  "battles": 53
  },
  "4638": {
   "name": "Cypher Town Hip-Hop Festival 2024",
   "date": "2024-04-27",
-  "status": "pending"
+  "status": "collected",
+  "battles": 33
  },
  "4678": {
   "name": "Hip Hop Slam & DTV Ranking Battle 2024",
   "date": "2024-04-27",
-  "status": "pending"
+  "status": "collected",
+  "battles": 64
  },
  "4719": {
   "name": "Le Championnat Breaking Québec",
