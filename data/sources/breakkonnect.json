@@ -2690,27 +2690,32 @@
  "2915": {
   "name": "Survivor Bboy Battle",
   "date": "2024-05-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2973": {
   "name": "King of What NYC Ft. DJ Premier",
   "date": "2024-05-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2933": {
   "name": "Full Force Fridays Vol. 2",
   "date": "2024-05-11",
-  "status": "pending"
+  "status": "collected",
+  "battles": 7
  },
  "3012": {
   "name": "Blessing of the Lowriders CREW vs CREW",
   "date": "2024-05-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3023": {
   "name": "Renovate House Jam",
   "date": "2024-05-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3015": {
   "name": "Furious Friday Freestyle",
