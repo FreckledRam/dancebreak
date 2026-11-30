@@ -1280,27 +1280,32 @@
  "3261": {
   "name": "I Need A Break Vol IV",
   "date": "2025-05-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4009": {
   "name": "Friday Night Frodown: Graduation",
   "date": "2025-05-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3845": {
   "name": "Cypher Disciple",
   "date": "2025-04-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3830": {
   "name": "ATX Breaking League Event #3",
   "date": "2025-04-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4010": {
   "name": "Rocky Mountain Breakin League Event 3",
   "date": "2025-04-26",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4000": {
   "name": "Winners Circle AAU Lone Star Breaking League Event 3",
