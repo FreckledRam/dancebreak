@@ -3380,27 +3380,32 @@
  "2423": {
   "name": "Matador",
   "date": "2023-11-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2307": {
   "name": "Break Clothing x We are little giants",
   "date": "2023-11-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2242": {
   "name": "Snipes Pro Breaking Tour presents Freestyle Session World Finals 2023",
   "date": "2023-11-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2503": {
   "name": "LIMITLESS Card Concept Breaking Battle",
   "date": "2023-11-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2434": {
   "name": "Power Surge Sessions",
   "date": "2023-11-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2654": {
   "name": "Dance",
