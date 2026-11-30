@@ -2600,27 +2600,32 @@
  "3064": {
   "name": "Kids Workshop Series Vol. 2",
   "date": "2024-06-07",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3068": {
   "name": "Pro Breaking Tour NYC / YBC NYC + FSS Qualifier",
   "date": "2024-06-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3067": {
   "name": "Street Dance Style Battle & Competition",
   "date": "2024-06-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3062": {
   "name": "Street Style Battle",
   "date": "2024-06-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3104": {
   "name": "Sleepless X Bodyrock Battle and Freestyle Jam",
   "date": "2024-06-01",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3083": {
   "name": "Dollar Menu Vol. 9",
