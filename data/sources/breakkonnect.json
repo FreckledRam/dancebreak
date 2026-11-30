@@ -1880,27 +1880,32 @@
  "3623": {
   "name": "NY COLLECTIVE VOL 2",
   "date": "2024-12-07",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3569": {
   "name": "Ring Master Community HipHop",
   "date": "2024-11-30",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3392": {
   "name": "Style Elements Crew 30th Anniversary",
   "date": "2024-11-23",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3562": {
   "name": "KCS x Desert Storm prelims",
   "date": "2024-11-20",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3496": {
   "name": "Jamborazo: Season Finale",
   "date": "2024-11-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3520": {
   "name": "Furious Styles Crew 31st Anniversary",
