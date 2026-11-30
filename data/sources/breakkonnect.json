@@ -2570,27 +2570,32 @@
  "3082": {
   "name": "Kids  Workshop Series 2",
   "date": "2024-06-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3066": {
   "name": "Hold Yo Own X Culture of 4 Official PRE-PARTY",
   "date": "2024-06-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2932": {
   "name": "Full Force Fridays Vol. 3",
   "date": "2024-06-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2898": {
   "name": "CULTURE OF 4 (20TH ANNIVERSARY) - San Diego, CA",
   "date": "2024-06-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3120": {
   "name": "Supreme Beingz 25th Anniversary Day 1",
   "date": "2024-06-07",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "3064": {
   "name": "Kids Workshop Series Vol. 2",
