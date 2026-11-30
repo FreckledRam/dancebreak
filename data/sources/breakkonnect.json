@@ -980,27 +980,32 @@
  "4185": {
   "name": "End of Summer Jam",
   "date": "2025-08-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4229": {
   "name": "Daly City Hiphop Day 2025",
   "date": "2025-08-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4184": {
   "name": "413 Breakdown",
   "date": "2025-08-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4124": {
   "name": "Cypher Rotunda - Battle at the Mall of America",
   "date": "2025-08-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4014": {
   "name": "Under A Groove",
   "date": "2025-08-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3741": {
   "name": "Jersey Fresh Jam Hip Hop Festival",
