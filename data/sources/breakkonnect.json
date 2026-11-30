@@ -3230,27 +3230,32 @@
  "2658": {
   "name": "Dance4",
   "date": "2023-12-15",
-  "status": "pending"
+  "status": "collected",
+  "battles": 19
  },
  "2595": {
   "name": "Vicious Masters Kids Breaking Championship",
   "date": "2023-12-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2582": {
   "name": "Boujee Block Winter Session",
   "date": "2023-12-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2628": {
   "name": "Freestyle  dance battle -Second Sundays on mill _ December edition",
   "date": "2023-12-10",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2621": {
   "name": "Smokers Club Vol. 1",
   "date": "2023-12-10",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2610": {
   "name": "Rollin Retro 2v2 Open Styles + 1v1 Breaking",
