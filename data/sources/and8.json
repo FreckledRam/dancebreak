@@ -1093,27 +1093,32 @@
  "4871": {
   "name": "JDSF Breaking Block Battle Series 2024 – Kyushu-Okinawa",
   "date": "2024-10-19",
-  "status": "pending"
+  "status": "collected",
+  "battles": 24
  },
  "4890": {
   "name": "RI SPECT 2025 - HSPS BT u Breakingu",
   "date": "2024-10-13",
-  "status": "pending"
+  "status": "collected",
+  "battles": 47
  },
  "4608": {
   "name": "Soul Cypher Swiss 2024",
   "date": "2024-10-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4830": {
   "name": "The Freshest Prince:ess of Austria",
   "date": "2024-10-12",
-  "status": "pending"
+  "status": "collected",
+  "battles": 62
  },
  "4841": {
   "name": "Amsterdam Breaking Championships",
   "date": "2024-10-12",
-  "status": "pending"
+  "status": "collected",
+  "battles": 18
  },
  "4888": {
   "name": "P.O.W Princes.ses of War 2024",
