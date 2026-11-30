@@ -1639,17 +1639,20 @@
  "4523": {
   "name": "Red Bull BC One Camp Paris 2023",
   "date": "2023-10-18",
-  "status": "pending"
+  "status": "collected",
+  "battles": 30
  },
  "4415": {
   "name": "Battle of Minga 2023",
   "date": "2023-10-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4449": {
   "name": "JDSF Breaking Block Battle Series 2023 – Kyushu Okinawa",
   "date": "2023-10-14",
-  "status": "pending"
+  "status": "collected",
+  "battles": 27
  },
  "4499": {
   "name": "Hip Hop Grand Slam & DTV Ranking Battle 2023",
@@ -1659,12 +1662,14 @@
  "4503": {
   "name": "DPC Jam 2023",
   "date": "2023-10-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4446": {
   "name": "JDSF Breaking Block Battle Series 2023 – Kanto Koshinetsu",
   "date": "2023-10-08",
-  "status": "pending"
+  "status": "collected",
+  "battles": 28
  },
  "4445": {
   "name": "JDSF Breaking Block Battle Series 2023 – Hokkaido Tohoku",
