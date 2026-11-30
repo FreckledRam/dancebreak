@@ -1,0 +1,117 @@
+{
+ "event": "KBL Eval and Battle- Season Opener",
+ "source": "breakkonnect",
+ "date": "2024-01-07",
+ "year": 2024,
+ "url": "https://breakkonnect.com/event/2703",
+ "battles": [
+  {
+   "system": "PointsPerRound",
+   "red": "DISRUPTER",
+   "blue": "B-Boy Fire",
+   "winner": "DISRUPTER",
+   "judges": [
+    "Kid Glyde"
+   ],
+   "cells": {
+    "event": "KBL Eval and Battle- Season Opener",
+    "stage": "1vs1 Intermediate Top 4 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "r2j1over": "-1",
+    "r2j1redp": "10",
+    "r2j1blup": "9",
+    "breaker 1 (red)": "DISRUPTER",
+    "breaker 2 (blue)": "B-Boy Fire",
+    "winner": "DISRUPTER",
+    "battle rounds": "2",
+    "number of judges": "1",
+    "breaker 1 round wins": "2",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "2",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "20",
+    "breaker 2 points": "18",
+    "judge 1 name": "Kid Glyde"
+   },
+   "id": "breakkonnect-2703-1103-16156",
+   "stage": "1vs1 Intermediate Top 4 KnockOut",
+   "url": "https://breakkonnect.com/sparring/16156"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Baby J",
+   "blue": "B-Boy Fire",
+   "winner": "B-Boy Fire",
+   "judges": [
+    "Kid Glyde"
+   ],
+   "cells": {
+    "event": "KBL Eval and Battle- Season Opener",
+    "stage": "1vs1 Intermediate Top 4 KnockOut",
+    "r1j1over": "3",
+    "r1j1redp": "7",
+    "r1j1blup": "10",
+    "r2j1over": "3",
+    "r2j1redp": "7",
+    "r2j1blup": "10",
+    "breaker 1 (red)": "Baby J",
+    "breaker 2 (blue)": "B-Boy Fire",
+    "winner": "B-Boy Fire",
+    "battle rounds": "2",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "2",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "2",
+    "tie vote count": "0",
+    "breaker 1 points": "14",
+    "breaker 2 points": "20",
+    "judge 1 name": "Kid Glyde"
+   },
+   "id": "breakkonnect-2703-1103-16155",
+   "stage": "1vs1 Intermediate Top 4 KnockOut",
+   "url": "https://breakkonnect.com/sparring/16155"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "DISRUPTER",
+   "blue": "Airninja",
+   "winner": "DISRUPTER",
+   "judges": [
+    "Kid Glyde"
+   ],
+   "cells": {
+    "event": "KBL Eval and Battle- Season Opener",
+    "stage": "1vs1 Intermediate Top 4 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "r2j1over": "-1",
+    "r2j1redp": "10",
+    "r2j1blup": "9",
+    "breaker 1 (red)": "DISRUPTER",
+    "breaker 2 (blue)": "Airninja",
+    "winner": "DISRUPTER",
+    "battle rounds": "2",
+    "number of judges": "1",
+    "breaker 1 round wins": "2",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "2",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "20",
+    "breaker 2 points": "18",
+    "judge 1 name": "Kid Glyde"
+   },
+   "id": "breakkonnect-2703-1103-16154",
+   "stage": "1vs1 Intermediate Top 4 KnockOut",
+   "url": "https://breakkonnect.com/sparring/16154"
+  }
+ ]
+}

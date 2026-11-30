@@ -3170,27 +3170,32 @@
  "2679": {
   "name": "Styles on Sunday battle",
   "date": "2024-01-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2660": {
   "name": "Mi Chantli battle series",
   "date": "2024-01-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2533": {
   "name": "Thesis 2k24 Battles (1v1 Freestyle & Breaking)",
   "date": "2024-01-13",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2703": {
   "name": "KBL Eval and Battle- Season Opener",
   "date": "2024-01-07",
-  "status": "pending"
+  "status": "collected",
+  "battles": 3
  },
  "2690": {
   "name": "Outbaked 3",
   "date": "2024-01-06",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2631": {
   "name": "The New Years Roast",
