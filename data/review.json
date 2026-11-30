@@ -250,5 +250,23 @@
   "stage": "1vs1 U11 B-Girls Top 4 KnockOut",
   "url": "https://and8.dance/en/stats/reports/4924/2927/r/",
   "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "4899",
+  "event": "Red Bull BC One Latin American Cypher Finals 2024",
+  "date": "2024-12-04",
+  "stage": "1vs1 B-Girl Top 16 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4899/2856/r/",
+  "reason": "page says 15 battles, found 8"
+ },
+ {
+  "source": "and8",
+  "event_id": "4899",
+  "event": "Red Bull BC One Latin American Cypher Finals 2024",
+  "date": "2024-12-04",
+  "stage": "1vs1 B-Boy Top 16 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4899/2857/r/",
+  "reason": "page says 15 battles, found 8"
  }
 ]
