@@ -2184,22 +2184,26 @@
  "3752": {
   "name": "Outbreak Europe 2022",
   "date": "2022-08-04",
-  "status": "pending"
+  "status": "collected",
+  "battles": 46
  },
  "4050": {
   "name": "I Love HipHop Festival 2022",
   "date": "2022-07-31",
-  "status": "pending"
+  "status": "collected",
+  "battles": 30
  },
  "4082": {
   "name": "Shin Kong Dance Session Vol.19 Prelims",
   "date": "2022-07-24",
-  "status": "pending"
+  "status": "collected",
+  "battles": 24
  },
  "4036": {
   "name": "Breaking K Series - Uijeongbu 2022 - Stage 2",
   "date": "2022-07-23",
-  "status": "pending"
+  "status": "collected",
+  "battles": 37
  },
  "3728": {
   "name": "The IWGA World Games 2022",
@@ -2214,7 +2218,8 @@
  "3882": {
   "name": "Find Your Flow Festival 2022 Day 2",
   "date": "2022-07-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3943": {
   "name": "ROCK HARDER: Battle for the North",
