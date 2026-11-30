@@ -1760,27 +1760,32 @@
  "3628": {
   "name": "ONLY THE ILLEST VOL 1",
   "date": "2025-02-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3556": {
   "name": "Full Force Crew 30th Anniversary",
   "date": "2025-02-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3641": {
   "name": "Whackdonuts Anniversary Jam",
   "date": "2025-02-01",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3674": {
   "name": "Break Fluid Jam",
   "date": "2025-01-26",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3660": {
   "name": "I Aint No Joke",
   "date": "2025-01-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3634": {
   "name": "THE ROYAL COLLECTIVE VOL III",
