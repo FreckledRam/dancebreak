@@ -2254,27 +2254,32 @@
  "3769": {
   "name": "Austrian Breaking Championship 2022",
   "date": "2022-06-18",
-  "status": "pending"
+  "status": "collected",
+  "battles": 78
  },
  "3388": {
   "name": "Late Night Battle 2019",
   "date": "2022-06-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3998": {
   "name": "French Breaking Championship 2022",
   "date": "2022-06-11",
-  "status": "pending"
+  "status": "collected",
+  "battles": 20
  },
  "3912": {
   "name": "Festival \"Au-délà des Préjugés\" 2022",
   "date": "2022-06-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3938": {
   "name": "WDSF Breaking Challenger Series Cats Cali 2022",
   "date": "2022-06-04",
-  "status": "pending"
+  "status": "collected",
+  "battles": 32
  },
  "3894": {
   "name": "World Kidz Breaking Championship - Get Together - Dance festival",

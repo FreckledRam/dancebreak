@@ -484,5 +484,32 @@
   "stage": "1v1 Title Top 4 KnockOut",
   "url": "https://and8.dance/en/stats/reports/3943/1138/?data=1&x=590&y=300&w=1225&type=r",
   "reason": "JC Fresh vs Archi: no export column for r5j1arti, r5j1inte, r5j1over, r5j1phys"
+ },
+ {
+  "source": "and8",
+  "event_id": "3769",
+  "event": "Austrian Breaking Championship 2022",
+  "date": "2022-06-18",
+  "stage": "1vs1 B-Girl Top 8 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/3769/1120/?data=1&x=615&y=280&w=1225&type=r",
+  "reason": "Sina vs Esthalavista: no export column for r5j1arti, r5j1inte, r5j1over, r5j1phys"
+ },
+ {
+  "source": "and8",
+  "event_id": "3912",
+  "event": "Festival \"Au-délà des Préjugés\" 2022",
+  "date": "2022-06-04",
+  "stage": "1vs1 Breaking Adults <13 - 17y Top 4 Knock-Out",
+  "url": "https://and8.dance/en/stats/reports/3912/1053/r/",
+  "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "3912",
+  "event": "Festival \"Au-délà des Préjugés\" 2022",
+  "date": "2022-06-04",
+  "stage": "1vs1 Breaking Junior > 12y Top 4 Knock-Out",
+  "url": "https://and8.dance/en/stats/reports/3912/1052/r/",
+  "reason": "no battles found"
  }
 ]
