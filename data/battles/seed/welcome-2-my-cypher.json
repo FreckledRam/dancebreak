@@ -1,9 +1,9 @@
 {
  "event": "Welcome 2 My Cypher",
  "source": "seed",
- "date": null,
- "year": null,
- "url": null,
+ "date": "2020-05-08",
+ "year": 2020,
+ "url": "https://and8.dance/en/stats/reports/3556",
  "battles": [
   {
    "id": "seed-Traditional-0363",

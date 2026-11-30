@@ -2476,7 +2476,8 @@
  "3675": {
   "name": "NM Battle 2021 - Norwegian Championship",
   "date": "2021-06-24",
-  "status": "pending"
+  "status": "collected",
+  "battles": 12
  },
  "3630": {
   "name": "Austrian Breaking Championships 2021",
@@ -2500,7 +2501,8 @@
  "3671": {
   "name": "CAMPIONATUL NAȚIONAL DE BREAKING",
   "date": "2021-05-08",
-  "status": "pending"
+  "status": "collected",
+  "battles": 44
  },
  "3602": {
   "name": "Red Bull BC One World Final 2020",
@@ -2510,7 +2512,8 @@
  "3404": {
   "name": "The Legits Blast Online 2020",
   "date": "2020-10-01",
-  "status": "pending"
+  "status": "collected",
+  "battles": 61
  },
  "3545": {
   "name": "SVJ 2020",
@@ -2532,7 +2535,8 @@
  "3556": {
   "name": "Welcome 2 My Cypher",
   "date": "2020-05-08",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "3553": {
   "name": "Break Free Worldwide 2020 Championship",
@@ -2552,7 +2556,8 @@
  "3255": {
   "name": "TLB Prague 2020",
   "date": "2020-03-07",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3248": {
   "name": "Castle Rock Jam & Battle - Vol. 3",
