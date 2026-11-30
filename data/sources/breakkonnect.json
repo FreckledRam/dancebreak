@@ -3650,27 +3650,32 @@
  "2308": {
   "name": "MZK ANNIVERSARY",
   "date": "2023-08-13",
-  "status": "pending"
+  "status": "collected",
+  "battles": 7
  },
  "2390": {
   "name": "Break-NG Sessions / August 2023",
   "date": "2023-08-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2280": {
   "name": "The People's Champ Vol. 2",
   "date": "2023-08-12",
-  "status": "pending"
+  "status": "collected",
+  "battles": 7
  },
  "2183": {
   "name": "Break Loose",
   "date": "2023-08-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2370": {
   "name": "SATURDAY LOVE",
   "date": "2023-08-06",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2360": {
   "name": "Retro Flow 10 Year Anniversary",
