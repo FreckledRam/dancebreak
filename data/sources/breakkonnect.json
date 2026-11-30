@@ -1520,27 +1520,32 @@
  "3906": {
   "name": "*YBC x Twin Cities Breaking League Event 2*",
   "date": "2025-03-23",
-  "status": "pending"
+  "status": "collected",
+  "battles": 14
  },
  "3868": {
   "name": "BATTE CLUB × LAS VEGAS  Youth Breaking League - The Pathway to the 2025 AAU Junior Olympic Games - Event Three",
   "date": "2025-03-23",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3857": {
   "name": "Twin Cities Breaking League Event 2",
   "date": "2025-03-23",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3843": {
   "name": "AAU - Desert Breaking League - Event 1",
   "date": "2025-03-23",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "3867": {
   "name": "LAS VEGAS  Youth Breaking League - The Pathway to the 2025 AAU Junior Olympic Games - Event Two",
   "date": "2025-03-22",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3851": {
   "name": "Tri-State Breaking League Event 1",

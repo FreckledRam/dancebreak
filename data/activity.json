@@ -1,5 +1,14 @@
 [
  {
+  "time": "2026-11-30T18:30:42Z",
+  "kind": "check",
+  "source": "breakkonnect",
+  "text": "1335 events listed, collected 29 battles from 2 events, 1077 waiting.",
+  "battles": 29,
+  "events": 2,
+  "run": "2026-11-30T14:45:43Z"
+ },
+ {
   "time": "2026-11-30T18:29:50Z",
   "kind": "check",
   "source": "breakkonnect",
