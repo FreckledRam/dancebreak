@@ -1700,27 +1700,32 @@
  "3701": {
   "name": "The ReUnion (Winter Jam)",
   "date": "2025-02-22",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3675": {
   "name": "Breaks U",
   "date": "2025-02-22",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3638": {
   "name": "Endless Summer Jam",
   "date": "2025-02-22",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3502": {
   "name": "Just for The Record",
   "date": "2025-02-22",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3750": {
   "name": "Return of the Imperials: Pop-up no. 2",
   "date": "2025-02-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3740": {
   "name": "Heartbreaker",
