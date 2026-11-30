@@ -2480,27 +2480,32 @@
  "3130": {
   "name": "Mi Chantli battle series",
   "date": "2024-06-23",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3035": {
   "name": "Spin Control USA Jam",
   "date": "2024-06-23",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3072": {
   "name": "Brews and Breaks",
   "date": "2024-06-22",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2988": {
   "name": "Best of the Best vol. 4",
   "date": "2024-06-22",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2777": {
   "name": "PAK'N Styles",
   "date": "2024-06-22",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3124": {
   "name": "Retro Funktion  vol.II",
