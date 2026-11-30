@@ -3620,27 +3620,32 @@
  "2392": {
   "name": "Dollar Menu Vol 7",
   "date": "2023-08-26",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "2332": {
   "name": "Ritual Warfare",
   "date": "2023-08-26",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2368": {
   "name": "Jersey Fresh Jam",
   "date": "2023-08-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2231": {
   "name": "Youth Breaking Championships - NATIONAL FINALS",
   "date": "2023-08-19",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "2225": {
   "name": "Snipes Pro Breaking Tour presents Deuces Wild",
   "date": "2023-08-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2308": {
   "name": "MZK ANNIVERSARY",
