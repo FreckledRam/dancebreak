@@ -3410,27 +3410,32 @@
  "2654": {
   "name": "Dance",
   "date": "2023-11-02",
-  "status": "pending"
+  "status": "collected",
+  "battles": 3
  },
  "2505": {
   "name": "Doomsday",
   "date": "2023-11-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2437": {
   "name": "BREAKER TREAT",
   "date": "2023-10-30",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2406": {
   "name": "Survivor - Nightmare on Foothill",
   "date": "2023-10-29",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2181": {
   "name": "ExperiMeant It Sol!",
   "date": "2023-10-29",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2472": {
   "name": "Friday Night Frodown: Trick or Treat Edition",
