@@ -1704,27 +1704,32 @@
  "4474": {
   "name": "German Breaking Championships 2023 - Kids Edition",
   "date": "2023-09-10",
-  "status": "pending"
+  "status": "collected",
+  "battles": 40
  },
  "4489": {
   "name": "Irish Breaking Battle & Cypher Jam",
   "date": "2023-09-10",
-  "status": "pending"
+  "status": "collected",
+  "battles": 8
  },
  "4573": {
   "name": "Red Bull BC One Cypher Japan 2023",
   "date": "2023-09-10",
-  "status": "pending"
+  "status": "collected",
+  "battles": 22
  },
  "4473": {
   "name": "DTV Ranking Battle 2023",
   "date": "2023-09-09",
-  "status": "pending"
+  "status": "collected",
+  "battles": 24
  },
  "4176": {
   "name": "The World Battle 2023",
   "date": "2023-09-03",
-  "status": "pending"
+  "status": "collected",
+  "battles": 61
  },
  "4470": {
   "name": "Shin Kong Dance Session Vol.20 Final",
