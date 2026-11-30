@@ -860,27 +860,32 @@
  "4227": {
   "name": "CULTURE OF 4 - Windy City Edition",
   "date": "2025-10-18",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4067": {
   "name": "INFAMOUS FIGUREZ II",
   "date": "2025-10-18",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4192": {
   "name": "Cypherst8 Throwdown: Year of the Snake",
   "date": "2025-10-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4251": {
   "name": "Rep 2 Protect",
   "date": "2025-10-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4168": {
   "name": "FreshBreakDown 2025",
   "date": "2025-10-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4129": {
   "name": "MZK Worldwide Anniversary",
