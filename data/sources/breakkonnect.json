@@ -3980,27 +3980,32 @@
  "2146": {
   "name": "2nd Sundays on Mill Battles",
   "date": "2023-03-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2137": {
   "name": "Buck Shots 20",
   "date": "2023-03-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2151": {
   "name": "Libreng Sakay Secret Jam",
   "date": "2023-02-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1992": {
   "name": "ExperiMeant It! 1.3",
   "date": "2023-02-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2123": {
   "name": "Road To Gold 2",
   "date": "2023-02-25",
-  "status": "pending"
+  "status": "collected",
+  "battles": 10
  },
  "2083": {
   "name": "Endless Summer Jam",
