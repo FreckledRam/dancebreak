@@ -2732,7 +2732,8 @@
  "3004": {
   "name": "Circle Industry 2019 Open Qualifier",
   "date": "2019-01-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3005": {
   "name": "International Streetdance Fest 2018",
@@ -2759,7 +2760,8 @@
  "2924": {
   "name": "Freestyle Session 2018",
   "date": "2018-11-10",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2906": {
   "name": "Solverde World Battle - The B-Boy Gala 2018",
@@ -2801,7 +2803,8 @@
  "2851": {
   "name": "BOTY Israel 2018",
   "date": "2018-08-30",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2327": {
   "name": "The Notorious IBE 2018",
@@ -2816,12 +2819,14 @@
  "2547": {
   "name": "The Legits Blast Streetdance Battle 2018",
   "date": "2018-07-28",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2818": {
   "name": "All Style Dance Battle 2018",
   "date": "2018-07-21",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2249": {
   "name": "the dance",
