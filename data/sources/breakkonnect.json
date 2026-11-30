@@ -3950,27 +3950,32 @@
  "2155": {
   "name": "Sneakers -N- Speakers LA",
   "date": "2023-03-26",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2162": {
   "name": "Redemption Arc vol. 1",
   "date": "2023-03-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2147": {
   "name": "2 Saucy Bboy/Bgirl 1v1 Footwork battle",
   "date": "2023-03-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2159": {
   "name": "The Line Up Vol.1",
   "date": "2023-03-18",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "2133": {
   "name": "Shamrock Breaks",
   "date": "2023-03-18",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2146": {
   "name": "2nd Sundays on Mill Battles",
