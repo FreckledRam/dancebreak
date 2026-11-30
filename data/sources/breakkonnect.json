@@ -4910,27 +4910,32 @@
  "802": {
   "name": "United Styles Floor Lords 38th Anniversary (2019)",
   "date": "2019-05-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "811": {
   "name": "Mass Appeal (2019)",
   "date": "2019-05-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "944": {
   "name": "Rock Harder (2019)",
   "date": "2019-04-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "943": {
   "name": "Breaks U VII: Represent (Collegiate 4v4) (2019)",
   "date": "2019-04-06",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "801": {
   "name": "City of Excellence (2019)",
   "date": "2019-03-31",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "812": {
   "name": "Legits Blast Winter Festival (2019)",
