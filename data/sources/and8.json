@@ -2606,9 +2606,9 @@
  "3088": {
   "name": "BOTY International 2019",
   "date": "2019-10-26",
-  "status": "failed",
+  "status": "skipped",
   "error": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/3088/324/?data=1&x=615&y=615&w=1225&type=",
-  "attempts": 2
+  "attempts": 3
  },
  "3246": {
   "name": "Castle Rock Jam & Battle - Vol. 1",
