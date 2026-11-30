@@ -3590,27 +3590,32 @@
  "2247": {
   "name": "Philly Open 2023",
   "date": "2023-09-10",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2410": {
   "name": "a.fatti Breaking Universe",
   "date": "2023-09-09",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2399": {
   "name": "⚡️INTO THE DEEP: USA Qualifier⚡️",
   "date": "2023-09-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2306": {
   "name": "BreakFluid Jam vol.4",
   "date": "2023-09-03",
-  "status": "pending"
+  "status": "collected",
+  "battles": 3
  },
  "2250": {
   "name": "Snipes Pro Breaking Tour presents Who Got The Props?! 2023",
   "date": "2023-09-02",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "2392": {
   "name": "Dollar Menu Vol 7",

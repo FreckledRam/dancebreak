@@ -1,0 +1,108 @@
+{
+ "event": "BreakFluid Jam vol.4",
+ "source": "breakkonnect",
+ "date": "2023-09-03",
+ "year": 2023,
+ "url": "https://breakkonnect.com/event/2306",
+ "battles": [
+  {
+   "system": "PointsPerRound",
+   "red": "Pugsy Bogues",
+   "blue": "Weaponx",
+   "winner": "Weaponx",
+   "judges": [
+    "MavOneMCSDA"
+   ],
+   "cells": {
+    "event": "BreakFluid Jam vol.4",
+    "stage": "1vs1 Rocking Top 4 KnockOut",
+    "r1j1over": "10",
+    "r1j1redp": "0",
+    "r1j1blup": "10",
+    "breaker 1 (red)": "Pugsy Bogues",
+    "breaker 2 (blue)": "Weaponx",
+    "winner": "Weaponx",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "0",
+    "breaker 2 points": "10",
+    "judge 1 name": "MavOneMCSDA"
+   },
+   "id": "breakkonnect-2306-855-8672",
+   "stage": "1vs1 Rocking Top 4 KnockOut",
+   "url": "https://breakkonnect.com/sparring/8672"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "TitoRoki",
+   "blue": "Weaponx",
+   "winner": "Weaponx",
+   "judges": [
+    "MavOneMCSDA"
+   ],
+   "cells": {
+    "event": "BreakFluid Jam vol.4",
+    "stage": "1vs1 Rocking Top 4 KnockOut",
+    "r1j1over": "10",
+    "r1j1redp": "0",
+    "r1j1blup": "10",
+    "breaker 1 (red)": "TitoRoki",
+    "breaker 2 (blue)": "Weaponx",
+    "winner": "Weaponx",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "0",
+    "breaker 2 points": "10",
+    "judge 1 name": "MavOneMCSDA"
+   },
+   "id": "breakkonnect-2306-855-8671",
+   "stage": "1vs1 Rocking Top 4 KnockOut",
+   "url": "https://breakkonnect.com/sparring/8671"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Pugsy Bogues",
+   "blue": "PineappleKing",
+   "winner": "Pugsy Bogues",
+   "judges": [
+    "MavOneMCSDA"
+   ],
+   "cells": {
+    "event": "BreakFluid Jam vol.4",
+    "stage": "1vs1 Rocking Top 4 KnockOut",
+    "r1j1over": "-10",
+    "r1j1redp": "10",
+    "r1j1blup": "0",
+    "breaker 1 (red)": "Pugsy Bogues",
+    "breaker 2 (blue)": "PineappleKing",
+    "winner": "Pugsy Bogues",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "0",
+    "judge 1 name": "MavOneMCSDA"
+   },
+   "id": "breakkonnect-2306-855-8670",
+   "stage": "1vs1 Rocking Top 4 KnockOut",
+   "url": "https://breakkonnect.com/sparring/8670"
+  }
+ ]
+}
