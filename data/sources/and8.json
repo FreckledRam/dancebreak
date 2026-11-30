@@ -3093,7 +3093,9 @@
  "191": {
   "name": "BOTY Central Europe",
   "date": "2015-09-26",
-  "status": "pending"
+  "status": "failed",
+  "error": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/191/21/?data=1&x=615&y=615&w=1225&type=",
+  "attempts": 1
  },
  "176": {
   "name": "BOTY Germany",

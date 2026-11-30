@@ -4,14 +4,14 @@
    "name": "And8",
    "url": "https://and8.dance/en/stats",
    "status": "broken",
-   "last_checked": "2026-11-30T18:08:10Z",
+   "last_checked": "2026-11-30T18:09:00Z",
    "last_changed": "2026-11-30T17:44:36Z",
    "newest_event": "Breaking K Series - 2026 Final",
    "newest_date": "2026-11-29",
-   "note": "Run cancelled: error scraping event: Back to the Roots Battle 2015. The site did not respond. Nothing from this run was saved. This event has now been set aside so the next run can carry on without it.",
+   "note": "Run cancelled: error scraping event: BOTY Central Europe. The site did not respond. Nothing from this run was saved.",
    "events_seen": 538,
    "events_pending": 8,
-   "detail": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/204/23/?data=1&x=615&y=175&w=1225&type="
+   "detail": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/191/21/?data=1&x=615&y=615&w=1225&type="
   },
   "wdsf": {
    "name": "WDSF",
