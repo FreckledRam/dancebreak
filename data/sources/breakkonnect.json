@@ -2420,27 +2420,32 @@
  "3214": {
   "name": "RedBull BC ONE Detroit Cypher",
   "date": "2024-07-13",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3227": {
   "name": "Breaking Event",
   "date": "2024-07-06",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3115": {
   "name": "Showdown Chinatown NYC",
   "date": "2024-07-06",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3090": {
   "name": "Force of July Vol. 2",
   "date": "2024-07-06",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3218": {
   "name": "Mi Chantli Battle Series",
   "date": "2024-06-30",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3074": {
   "name": "Bboy Revival V",
