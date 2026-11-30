@@ -772,5 +772,59 @@
   "stage": "Olympic-Qualifier-Series-Shanghai-Adult-Breaking-1-vs-1-B-Boys-61032",
   "url": "https://www.worlddancesport.org/Competitions/Ranking/Olympic-Qualifier-Series-Shanghai-Adult-Breaking-1-vs-1-B-Boys-61032",
   "reason": "no battles found: WDSF has no battle pages for this competition"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8139",
+  "event": "WDSF BfG International Series Breaking - Montreal 2023",
+  "date": "2023-06-04",
+  "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
+  "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Montreal-Adult-Breaking-1-vs-1-B-Boys-59229",
+  "reason": "page lists 16 battles, 0 have scores"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8139",
+  "event": "WDSF BfG International Series Breaking - Montreal 2023",
+  "date": "2023-06-04",
+  "stage": "1vs1 B-Boys Adult PreQualifier",
+  "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Montreal-Adult-Breaking-1-vs-1-B-Boys-59229",
+  "reason": "page lists 16 battles, 0 have scores"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8139",
+  "event": "WDSF BfG International Series Breaking - Montreal 2023",
+  "date": "2023-06-04",
+  "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
+  "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-International-Series-Montreal-Adult-Breaking-1-vs-1-B-Girls-59230",
+  "reason": "page lists 16 battles, 0 have scores"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8139",
+  "event": "WDSF BfG International Series Breaking - Montreal 2023",
+  "date": "2023-06-04",
+  "stage": "1vs1 B-Girls Adult PreQualifier",
+  "url": "https://www.worlddancesport.org/Competitions/PreQualifier/BfG-International-Series-Montreal-Adult-Breaking-1-vs-1-B-Girls-59230",
+  "reason": "page lists 16 battles, 0 have scores"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8171",
+  "event": "WDSF South East Asian Games Breaking - Phnom Penh 2023",
+  "date": "2023-05-16",
+  "stage": "1vs1 B-Boys Adult Top 8 KnockOut",
+  "url": "https://www.worlddancesport.org/Competitions/FinalBracket/South-East-Asian-Games-Phnom-Penh-Adult-Breaking-1-vs-1-B-Boys-59595",
+  "reason": "page lists 8 battles, 0 have scores"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8171",
+  "event": "WDSF South East Asian Games Breaking - Phnom Penh 2023",
+  "date": "2023-05-16",
+  "stage": "1vs1 B-Girls Adult Top 8 KnockOut",
+  "url": "https://www.worlddancesport.org/Competitions/FinalBracket/South-East-Asian-Games-Phnom-Penh-Adult-Breaking-1-vs-1-B-Girls-59596",
+  "reason": "page lists 8 battles, 0 have scores"
  }
 ]

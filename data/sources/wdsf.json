@@ -150,29 +150,34 @@
   "battles": 0
  },
  "8170": {
-  "name": "WDSF event in Madrid Spain 2023",
+  "name": "WDSF BfG International Series Breaking - Madrid 2023",
   "date": "2023-06-18",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "8139": {
-  "name": "WDSF event in Montreal Canada 2023",
+  "name": "WDSF BfG International Series Breaking - Montreal 2023",
   "date": "2023-06-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "8121": {
-  "name": "WDSF event in Santiago de Chile Chile 2023",
+  "name": "WDSF Continental Championship Breaking - Santiago de Chile 2023",
   "date": "2023-05-28",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "8182": {
-  "name": "WDSF event in Montpellier France 2023",
+  "name": "WDSF BfG World Series Breaking - Montpellier 2023",
   "date": "2023-05-18",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "8171": {
-  "name": "WDSF event in Phnom Penh Cambodia 2023",
+  "name": "WDSF South East Asian Games Breaking - Phnom Penh 2023",
   "date": "2023-05-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "8168": {
   "name": "WDSF event in Rabat Morocco 2023",

@@ -1,9 +1,9 @@
 {
  "event": "WDSF BfG World Series - Montpellier 2023",
  "source": "seed",
- "date": null,
+ "date": "2023-05-18",
  "year": 2023,
- "url": null,
+ "url": "https://www.worlddancesport.org/Events/Montpellier-France-17052023-18052023-8182",
  "battles": [
   {
    "id": "seed-WDSFSystem-0849",
@@ -207,7 +207,9 @@
     "r3j9orig": "-0.6",
     "r3j9exec": "0.9",
     "r3j9musi": "0"
-   }
+   },
+   "red_country": "CHN",
+   "blue_country": "LTU"
   },
   {
    "id": "seed-WDSFSystem-0850",
@@ -411,7 +413,9 @@
     "r3j9orig": "1.2",
     "r3j9exec": "-0.8",
     "r3j9musi": "0.6"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "FRA"
   },
   {
    "id": "seed-WDSFSystem-0851",
@@ -615,7 +619,9 @@
     "r3j9orig": "1.3",
     "r3j9exec": "0",
     "r3j9musi": "0"
-   }
+   },
+   "red_country": "FRA",
+   "blue_country": "CHN"
   },
   {
    "id": "seed-WDSFSystem-0852",
@@ -819,7 +825,9 @@
     "r3j9orig": "-0.5",
     "r3j9exec": "-1.6",
     "r3j9musi": "0.6"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "LTU"
   },
   {
    "id": "seed-WDSFSystem-0853",
@@ -969,7 +977,9 @@
     "r2j9orig": "1.5",
     "r2j9exec": "-1.1",
     "r2j9musi": "-0.8"
-   }
+   },
+   "red_country": "FRA",
+   "blue_country": "USA"
   },
   {
    "id": "seed-WDSFSystem-0854",
@@ -1119,7 +1129,9 @@
     "r2j9orig": "0",
     "r2j9exec": "-0.4",
     "r2j9musi": "0.4"
-   }
+   },
+   "red_country": "UKR",
+   "blue_country": "LTU"
   },
   {
    "id": "seed-WDSFSystem-0855",
@@ -1269,7 +1281,9 @@
     "r2j9orig": "-1.4",
     "r2j9exec": "0.9",
     "r2j9musi": "-0.4"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "CHN"
   },
   {
    "id": "seed-WDSFSystem-0856",
@@ -1419,7 +1433,9 @@
     "r2j9orig": "-0.4",
     "r2j9exec": "0",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "USA",
+   "blue_country": "JPN"
   },
   {
    "id": "seed-WDSFSystem-0857",
@@ -1569,7 +1585,9 @@
     "r2j9orig": "0.6",
     "r2j9exec": "1",
     "r2j9musi": "1"
-   }
+   },
+   "red_country": "USA",
+   "blue_country": "USA"
   },
   {
    "id": "seed-WDSFSystem-0858",
@@ -1719,7 +1737,9 @@
     "r2j9orig": "-0.9",
     "r2j9exec": "-0.7",
     "r2j9musi": "-0.3"
-   }
+   },
+   "red_country": "USA",
+   "blue_country": "POR"
   },
   {
    "id": "seed-WDSFSystem-0859",
@@ -1869,7 +1889,9 @@
     "r2j9orig": "2",
     "r2j9exec": "-0.7",
     "r2j9musi": "0.8"
-   }
+   },
+   "red_country": "POR",
+   "blue_country": "USA"
   },
   {
    "id": "seed-WDSFSystem-0860",
@@ -2019,7 +2041,9 @@
     "r2j9orig": "0",
     "r2j9exec": "0",
     "r2j9musi": "-0.4"
-   }
+   },
+   "red_country": "POR",
+   "blue_country": "CAN"
   },
   {
    "id": "seed-WDSFSystem-0861",
@@ -2169,7 +2193,9 @@
     "r2j9orig": "-0.6",
     "r2j9exec": "-0.5",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "USA",
+   "blue_country": "CAN"
   },
   {
    "id": "seed-WDSFSystem-0862",
@@ -2319,7 +2345,9 @@
     "r2j9orig": "-0.7",
     "r2j9exec": "-0.6",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "USA",
+   "blue_country": "CAN"
   },
   {
    "id": "seed-WDSFSystem-0863",
@@ -2469,7 +2497,9 @@
     "r2j9orig": "-0.7",
     "r2j9exec": "-0.8",
     "r2j9musi": "0.4"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "UKR"
   },
   {
    "id": "seed-WDSFSystem-0864",
@@ -2919,7 +2949,9 @@
     "r2j9orig": "-1.3",
     "r2j9exec": "0",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "LTU"
   },
   {
    "id": "seed-WDSFSystem-0867",
@@ -3069,7 +3101,9 @@
     "r2j9orig": "0",
     "r2j9exec": "0",
     "r2j9musi": "0.9"
-   }
+   },
+   "red_country": "LTU",
+   "blue_country": "UKR"
   },
   {
    "id": "seed-WDSFSystem-0868",
@@ -3369,7 +3403,9 @@
     "r2j9orig": "0",
     "r2j9exec": "0.6",
     "r2j9musi": "1"
-   }
+   },
+   "red_country": "UKR",
+   "blue_country": "UKR"
   },
   {
    "id": "seed-WDSFSystem-0870",
@@ -3519,7 +3555,9 @@
     "r2j9orig": "0",
     "r2j9exec": "0",
     "r2j9musi": "-0.7"
-   }
+   },
+   "red_country": "UKR",
+   "blue_country": "CHN"
   },
   {
    "id": "seed-WDSFSystem-0871",
@@ -3669,7 +3707,9 @@
     "r2j9orig": "0.6",
     "r2j9exec": "0",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "CHN",
+   "blue_country": "UKR"
   },
   {
    "id": "seed-WDSFSystem-0872",
@@ -4269,7 +4309,9 @@
     "r2j9orig": "-0.6",
     "r2j9exec": "-0.7",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "FRA",
+   "blue_country": "JPN"
   },
   {
    "id": "seed-WDSFSystem-0876",
@@ -4419,7 +4461,9 @@
     "r2j9orig": "0.8",
     "r2j9exec": "0.7",
     "r2j9musi": "0.8"
-   }
+   },
+   "red_country": "COL",
+   "blue_country": "FRA"
   },
   {
    "id": "seed-WDSFSystem-0877",
@@ -4569,7 +4613,9 @@
     "r2j9orig": "0",
     "r2j9exec": "-0.9",
     "r2j9musi": "-0.9"
-   }
+   },
+   "red_country": "COL",
+   "blue_country": "JPN"
   },
   {
    "id": "seed-WDSFSystem-0878",
@@ -4719,7 +4765,9 @@
     "r2j9orig": "-1.1",
     "r2j9exec": "-1.2",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "FRA"
   },
   {
    "id": "seed-WDSFSystem-0879",
@@ -4869,7 +4917,9 @@
     "r2j9orig": "-1.6",
     "r2j9exec": "-1.1",
     "r2j9musi": "-0.5"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "COL"
   },
   {
    "id": "seed-WDSFSystem-0880",
@@ -5019,7 +5069,9 @@
     "r2j9orig": "0.6",
     "r2j9exec": "0.7",
     "r2j9musi": "1.1"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "JPN"
   },
   {
    "id": "seed-WDSFSystem-0881",
@@ -5113,7 +5165,9 @@
     "r2j5orig": "1",
     "r2j5exec": "0",
     "r2j5musi": "-0.5"
-   }
+   },
+   "red_country": "MAR",
+   "blue_country": "USA"
   },
   {
    "id": "seed-WDSFSystem-0882",
@@ -5207,7 +5261,9 @@
     "r2j5orig": "0.5",
     "r2j5exec": "1.4",
     "r2j5musi": "0.7"
-   }
+   },
+   "red_country": "MEX",
+   "blue_country": "UKR"
   },
   {
    "id": "seed-WDSFSystem-0883",
@@ -5301,7 +5357,9 @@
     "r2j5orig": "0",
     "r2j5exec": "0",
     "r2j5musi": "-0.5"
-   }
+   },
+   "red_country": "ISR",
+   "blue_country": "JPN"
   },
   {
    "id": "seed-WDSFSystem-0884",
@@ -5395,7 +5453,9 @@
     "r2j5orig": "0.2",
     "r2j5exec": "-2.8",
     "r2j5musi": "0.3"
-   }
+   },
+   "red_country": "COL",
+   "blue_country": "ESP"
   },
   {
    "id": "seed-WDSFSystem-0885",
@@ -5489,7 +5549,9 @@
     "r2j5orig": "0",
     "r2j5exec": "-1.6",
     "r2j5musi": "0.6"
-   }
+   },
+   "red_country": "BEL",
+   "blue_country": "UKR"
   },
   {
    "id": "seed-WDSFSystem-0886",
@@ -5583,7 +5645,9 @@
     "r2j5orig": "-0.3",
     "r2j5exec": "0.7",
     "r2j5musi": "-0.4"
-   }
+   },
+   "red_country": "UKR",
+   "blue_country": "GER"
   },
   {
    "id": "seed-WDSFSystem-0887",
@@ -5677,7 +5741,9 @@
     "r2j5orig": "0.7",
     "r2j5exec": "0.6",
     "r2j5musi": "0.9"
-   }
+   },
+   "red_country": "POL",
+   "blue_country": "USA"
   },
   {
    "id": "seed-WDSFSystem-0888",
@@ -5865,7 +5931,9 @@
     "r2j5orig": "0.6",
     "r2j5exec": "0.2",
     "r2j5musi": "0"
-   }
+   },
+   "red_country": "ESP",
+   "blue_country": "LTU"
   },
   {
    "id": "seed-WDSFSystem-0890",
@@ -5959,7 +6027,9 @@
     "r2j5orig": "0",
     "r2j5exec": "-0.6",
     "r2j5musi": "0"
-   }
+   },
+   "red_country": "CHN",
+   "blue_country": "KOR"
   },
   {
    "id": "seed-WDSFSystem-0891",
@@ -6053,7 +6123,9 @@
     "r2j5orig": "-1.2",
     "r2j5exec": "-1",
     "r2j5musi": "0"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "ITA"
   },
   {
    "id": "seed-WDSFSystem-0892",
@@ -6147,7 +6219,9 @@
     "r2j5orig": "0",
     "r2j5exec": "-0.8",
     "r2j5musi": "0"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "GER"
   },
   {
    "id": "seed-WDSFSystem-0893",
@@ -6271,7 +6345,9 @@
     "r3j5orig": "0.5",
     "r3j5exec": "0",
     "r3j5musi": "0.8"
-   }
+   },
+   "red_country": "CHN",
+   "blue_country": "FRA"
   },
   {
    "id": "seed-WDSFSystem-0894",
@@ -6365,7 +6441,9 @@
     "r2j5orig": "0",
     "r2j5exec": "1.1",
     "r2j5musi": "0.8"
-   }
+   },
+   "red_country": "BEL",
+   "blue_country": "CAN"
   },
   {
    "id": "seed-WDSFSystem-0895",
@@ -6553,7 +6631,9 @@
     "r2j5orig": "-0.8",
     "r2j5exec": "-0.6",
     "r2j5musi": "0"
-   }
+   },
+   "red_country": "POR",
+   "blue_country": "KOR"
   },
   {
    "id": "seed-WDSFSystem-0897",
@@ -6757,7 +6837,9 @@
     "r3j9orig": "-1",
     "r3j9exec": "0.6",
     "r3j9musi": "0.8"
-   }
+   },
+   "red_country": "CAN",
+   "blue_country": "JPN"
   },
   {
    "id": "seed-WDSFSystem-0898",
@@ -6961,7 +7043,9 @@
     "r3j9orig": "-0.7",
     "r3j9exec": "0",
     "r3j9musi": "0.8"
-   }
+   },
+   "red_country": "USA",
+   "blue_country": "GBR"
   },
   {
    "id": "seed-WDSFSystem-0899",
@@ -7165,7 +7249,9 @@
     "r3j9orig": "-0.7",
     "r3j9exec": "0",
     "r3j9musi": "0"
-   }
+   },
+   "red_country": "CAN",
+   "blue_country": "GBR"
   },
   {
    "id": "seed-WDSFSystem-0900",
@@ -7369,7 +7455,9 @@
     "r3j9orig": "2",
     "r3j9exec": "1.5",
     "r3j9musi": "1.5"
-   }
+   },
+   "red_country": "USA",
+   "blue_country": "JPN"
   },
   {
    "id": "seed-WDSFSystem-0901",
@@ -7519,7 +7607,9 @@
     "r2j9orig": "-1",
     "r2j9exec": "-1",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "CAN",
+   "blue_country": "CHN"
   },
   {
    "id": "seed-WDSFSystem-0902",
@@ -7669,7 +7759,9 @@
     "r2j9orig": "0",
     "r2j9exec": "-0.5",
     "r2j9musi": "0.7"
-   }
+   },
+   "red_country": "GBR",
+   "blue_country": "UKR"
   },
   {
    "id": "seed-WDSFSystem-0903",
@@ -7873,7 +7965,9 @@
     "r3j9orig": "0.9",
     "r3j9exec": "1.4",
     "r3j9musi": "1.1"
-   }
+   },
+   "red_country": "AUT",
+   "blue_country": "JPN"
   },
   {
    "id": "seed-WDSFSystem-0904",
@@ -8077,7 +8171,9 @@
     "r3j9orig": "-2",
     "r3j9exec": "-0.7",
     "r3j9musi": "0"
-   }
+   },
+   "red_country": "KOR",
+   "blue_country": "USA"
   },
   {
    "id": "seed-WDSFSystem-0905",
@@ -8227,7 +8323,9 @@
     "r2j9orig": "0.2",
     "r2j9exec": "1",
     "r2j9musi": "0.5"
-   }
+   },
+   "red_country": "AUT",
+   "blue_country": "FRA"
   },
   {
    "id": "seed-WDSFSystem-0906",
@@ -8377,7 +8475,9 @@
     "r2j9orig": "0.3",
     "r2j9exec": "0",
     "r2j9musi": "0.9"
-   }
+   },
+   "red_country": "FRA",
+   "blue_country": "UKR"
   },
   {
    "id": "seed-WDSFSystem-0907",
@@ -8527,7 +8627,9 @@
     "r2j9orig": "0.2",
     "r2j9exec": "0.7",
     "r2j9musi": "1.7"
-   }
+   },
+   "red_country": "AUT",
+   "blue_country": "UKR"
   },
   {
    "id": "seed-WDSFSystem-0908",
@@ -8677,7 +8779,9 @@
     "r2j9orig": "-0.6",
     "r2j9exec": "0",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "UKR",
+   "blue_country": "AUT"
   },
   {
    "id": "seed-WDSFSystem-0909",
@@ -8827,7 +8931,9 @@
     "r2j9orig": "-0.4",
     "r2j9exec": "0",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "FRA",
+   "blue_country": "UKR"
   },
   {
    "id": "seed-WDSFSystem-0910",
@@ -8977,7 +9083,9 @@
     "r2j9orig": "0.8",
     "r2j9exec": "-0.7",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "UKR",
+   "blue_country": "UKR"
   },
   {
    "id": "seed-WDSFSystem-0911",
@@ -9127,7 +9235,9 @@
     "r2j9orig": "-0.5",
     "r2j9exec": "0",
     "r2j9musi": "-0.3"
-   }
+   },
+   "red_country": "BRA",
+   "blue_country": "USA"
   },
   {
    "id": "seed-WDSFSystem-0912",
@@ -9277,7 +9387,9 @@
     "r2j9orig": "1.4",
     "r2j9exec": "0",
     "r2j9musi": "1.1"
-   }
+   },
+   "red_country": "USA",
+   "blue_country": "CHN"
   },
   {
    "id": "seed-WDSFSystem-0913",
@@ -9427,7 +9539,9 @@
     "r2j9orig": "1",
     "r2j9exec": "0.6",
     "r2j9musi": "1"
-   }
+   },
+   "red_country": "CHN",
+   "blue_country": "BRA"
   },
   {
    "id": "seed-WDSFSystem-0914",
@@ -9577,7 +9691,9 @@
     "r2j9orig": "0",
     "r2j9exec": "0",
     "r2j9musi": "-0.7"
-   }
+   },
+   "red_country": "ESP",
+   "blue_country": "USA"
   },
   {
    "id": "seed-WDSFSystem-0915",
@@ -9727,7 +9843,9 @@
     "r2j9orig": "0",
     "r2j9exec": "0",
     "r2j9musi": "0.7"
-   }
+   },
+   "red_country": "ESP",
+   "blue_country": "BRA"
   },
   {
    "id": "seed-WDSFSystem-0916",
@@ -9877,7 +9995,9 @@
     "r2j9orig": "0.5",
     "r2j9exec": "0.6",
     "r2j9musi": "0.8"
-   }
+   },
+   "red_country": "ESP",
+   "blue_country": "CHN"
   },
   {
    "id": "seed-WDSFSystem-0917",
@@ -10027,7 +10147,9 @@
     "r2j9orig": "1.4",
     "r2j9exec": "0",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "BEL",
+   "blue_country": "POL"
   },
   {
    "id": "seed-WDSFSystem-0918",
@@ -10177,7 +10299,9 @@
     "r2j9orig": "-0.9",
     "r2j9exec": "0",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "CAN",
+   "blue_country": "POL"
   },
   {
    "id": "seed-WDSFSystem-0919",
@@ -10327,7 +10451,9 @@
     "r2j9orig": "1.5",
     "r2j9exec": "0.4",
     "r2j9musi": "0.6"
-   }
+   },
+   "red_country": "BEL",
+   "blue_country": "CAN"
   },
   {
    "id": "seed-WDSFSystem-0920",
@@ -10477,7 +10603,9 @@
     "r2j9orig": "-0.7",
     "r2j9exec": "-0.8",
     "r2j9musi": "-0.8"
-   }
+   },
+   "red_country": "KOR",
+   "blue_country": "BEL"
   },
   {
    "id": "seed-WDSFSystem-0921",
@@ -10627,7 +10755,9 @@
     "r2j9orig": "0.9",
     "r2j9exec": "0",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "POL",
+   "blue_country": "KOR"
   },
   {
    "id": "seed-WDSFSystem-0922",
@@ -10777,7 +10907,9 @@
     "r2j9orig": "0",
     "r2j9exec": "1.2",
     "r2j9musi": "0.8"
-   }
+   },
+   "red_country": "KOR",
+   "blue_country": "CAN"
   },
   {
    "id": "seed-WDSFSystem-0923",
@@ -10927,7 +11059,9 @@
     "r2j9orig": "0",
     "r2j9exec": "0",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "NED",
+   "blue_country": "JPN"
   },
   {
    "id": "seed-WDSFSystem-0924",
@@ -11077,7 +11211,9 @@
     "r2j9orig": "0.6",
     "r2j9exec": "0.5",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "GBR"
   },
   {
    "id": "seed-WDSFSystem-0925",
@@ -11227,7 +11363,9 @@
     "r2j9orig": "0.4",
     "r2j9exec": "1",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "NED",
+   "blue_country": "GBR"
   },
   {
    "id": "seed-WDSFSystem-0926",
@@ -11377,7 +11515,9 @@
     "r2j9orig": "-0.4",
     "r2j9exec": "-0.6",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "GBR",
+   "blue_country": "JPN"
   },
   {
    "id": "seed-WDSFSystem-0927",
@@ -11527,7 +11667,9 @@
     "r2j9orig": "0.6",
     "r2j9exec": "0",
     "r2j9musi": "-0.6"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "NED"
   },
   {
    "id": "seed-WDSFSystem-0928",
@@ -11677,7 +11819,9 @@
     "r2j9orig": "0",
     "r2j9exec": "0.7",
     "r2j9musi": "0"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "JPN"
   },
   {
    "id": "seed-WDSFSystem-0929",
@@ -11771,7 +11915,9 @@
     "r2j5orig": "0.8",
     "r2j5exec": "0",
     "r2j5musi": "0"
-   }
+   },
+   "red_country": "BEL",
+   "blue_country": "KOR"
   },
   {
    "id": "seed-WDSFSystem-0930",
@@ -11865,7 +12011,9 @@
     "r2j5orig": "0",
     "r2j5exec": "0",
     "r2j5musi": "0.4"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "COL"
   },
   {
    "id": "seed-WDSFSystem-0931",
@@ -11959,7 +12107,9 @@
     "r2j5orig": "0.8",
     "r2j5exec": "0.6",
     "r2j5musi": "0.6"
-   }
+   },
+   "red_country": "VEN",
+   "blue_country": "NED"
   },
   {
    "id": "seed-WDSFSystem-0932",
@@ -12053,7 +12203,9 @@
     "r2j5orig": "0.5",
     "r2j5exec": "1",
     "r2j5musi": "0.7"
-   }
+   },
+   "red_country": "TPE",
+   "blue_country": "USA"
   },
   {
    "id": "seed-WDSFSystem-0933",
@@ -12147,7 +12299,9 @@
     "r2j5orig": "1.3",
     "r2j5exec": "0.9",
     "r2j5musi": "0.9"
-   }
+   },
+   "red_country": "HKG",
+   "blue_country": "ESP"
   },
   {
    "id": "seed-WDSFSystem-0934",
@@ -12241,7 +12395,9 @@
     "r2j5orig": "0",
     "r2j5exec": "0",
     "r2j5musi": "0"
-   }
+   },
+   "red_country": "BRA",
+   "blue_country": "NOR"
   },
   {
    "id": "seed-WDSFSystem-0935",
@@ -12335,7 +12491,9 @@
     "r2j5orig": "0.5",
     "r2j5exec": "0",
     "r2j5musi": "0.3"
-   }
+   },
+   "red_country": "POL",
+   "blue_country": "CHN"
   },
   {
    "id": "seed-WDSFSystem-0936",
@@ -12429,7 +12587,9 @@
     "r2j5orig": "-0.8",
     "r2j5exec": "-0.8",
     "r2j5musi": "-0.6"
-   }
+   },
+   "red_country": "FRA",
+   "blue_country": "GBR"
   },
   {
    "id": "seed-WDSFSystem-0937",
@@ -12553,7 +12713,9 @@
     "r3j5orig": "0",
     "r3j5exec": "0",
     "r3j5musi": "0"
-   }
+   },
+   "red_country": "USA",
+   "blue_country": "GBR"
   },
   {
    "id": "seed-WDSFSystem-0938",
@@ -12647,7 +12809,9 @@
     "r2j5orig": "1.4",
     "r2j5exec": "0.7",
     "r2j5musi": "0.4"
-   }
+   },
+   "red_country": "ESP",
+   "blue_country": "CAN"
   },
   {
    "id": "seed-WDSFSystem-0939",
@@ -12741,7 +12905,9 @@
     "r2j5orig": "1",
     "r2j5exec": "1",
     "r2j5musi": "0.6"
-   }
+   },
+   "red_country": "BRA",
+   "blue_country": "UKR"
   },
   {
    "id": "seed-WDSFSystem-0940",
@@ -12835,7 +13001,9 @@
     "r2j5orig": "1.2",
     "r2j5exec": "0.9",
     "r2j5musi": "1"
-   }
+   },
+   "red_country": "JPN",
+   "blue_country": "JPN"
   },
   {
    "id": "seed-WDSFSystem-0941",
@@ -12929,7 +13097,9 @@
     "r2j5orig": "0.7",
     "r2j5exec": "0.6",
     "r2j5musi": "-0.6"
-   }
+   },
+   "red_country": "USA",
+   "blue_country": "POL"
   },
   {
    "id": "seed-WDSFSystem-0942",
@@ -13023,7 +13193,9 @@
     "r2j5orig": "0.8",
     "r2j5exec": "0",
     "r2j5musi": "0.9"
-   }
+   },
+   "red_country": "CHN",
+   "blue_country": "UKR"
   },
   {
    "id": "seed-WDSFSystem-0943",
@@ -13117,7 +13289,9 @@
     "r2j5orig": "0.7",
     "r2j5exec": "-0.6",
     "r2j5musi": "0"
-   }
+   },
+   "red_country": "CHN",
+   "blue_country": "AUT"
   },
   {
    "id": "seed-WDSFSystem-0944",
@@ -13211,7 +13385,9 @@
     "r2j5orig": "0.8",
     "r2j5exec": "1.1",
     "r2j5musi": "0.8"
-   }
+   },
+   "red_country": "KOR",
+   "blue_country": "KOR"
   }
  ]
 }
