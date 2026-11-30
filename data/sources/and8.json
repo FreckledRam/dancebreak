@@ -1441,22 +1441,26 @@
  "4554": {
   "name": "FUJIFILM INSTAX Undisputed Masters Tokyo World Final",
   "date": "2024-03-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4660": {
   "name": "No Limits Battle Vol. 3 & DTV Ranking Battle 2024",
   "date": "2024-03-16",
-  "status": "pending"
+  "status": "collected",
+  "battles": 72
  },
  "4589": {
   "name": "20th Anniversary FRK",
   "date": "2024-03-09",
-  "status": "pending"
+  "status": "collected",
+  "battles": 22
  },
  "4596": {
   "name": "B-Girl City XII",
   "date": "2024-03-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4639": {
   "name": "Streetdance Battle Series Upper Austria – Vol. 1",
