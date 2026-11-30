@@ -1291,27 +1291,32 @@
  "4558": {
   "name": "World Kidz Breaking Champion 2024",
   "date": "2024-05-24",
-  "status": "pending"
+  "status": "collected",
+  "battles": 77
  },
  "4728": {
   "name": "FUJIFILM INSTAX Undisputed Paris",
   "date": "2024-05-24",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4762": {
   "name": "HSPS BT U Breakingu, Delnice 2024",
   "date": "2024-05-18",
-  "status": "pending"
+  "status": "collected",
+  "battles": 65
  },
  "4649": {
   "name": "Blaze The Maze",
   "date": "2024-05-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4749": {
   "name": "Championnat de France 2024",
   "date": "2024-05-04",
-  "status": "pending"
+  "status": "collected",
+  "battles": 60
  },
  "4737": {
   "name": "COMMON GROUND",

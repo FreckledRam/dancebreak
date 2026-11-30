@@ -322,5 +322,14 @@
   "stage": "IDO Breaking pojedinke djeca Top 3 KnockOut",
   "url": "https://and8.dance/en/stats/reports/4773/2512/r/",
   "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "4558",
+  "event": "World Kidz Breaking Champion 2024",
+  "date": "2024-05-24",
+  "stage": "1vs1 BBoys U18 (WKBC) Top 64 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4558/1962/r/",
+  "reason": "bracket layout not mapped for 'Top 64 KnockOut'"
  }
 ]
