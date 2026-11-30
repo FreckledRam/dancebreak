@@ -1177,5 +1177,14 @@
   "stage": "1vs1 Division 3 Novice Top 16 KnockOut",
   "url": "https://breakkonnect.com/battle/1862/brackets",
   "reason": "15 battles decided, 4 have judge scores"
+ },
+ {
+  "source": "breakkonnect",
+  "event_id": "3948",
+  "event": "RMT Breaking League Event Two",
+  "date": "2025-04-19",
+  "stage": "1vs1 Division 1: Elite Top 8 KnockOut",
+  "url": "https://breakkonnect.com/battle/1919/brackets",
+  "reason": "7 battles decided, 6 have judge scores"
  }
 ]

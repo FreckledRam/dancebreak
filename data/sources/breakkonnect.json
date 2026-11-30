@@ -1340,27 +1340,32 @@
  "3948": {
   "name": "RMT Breaking League Event Two",
   "date": "2025-04-19",
-  "status": "pending"
+  "status": "collected",
+  "battles": 6
  },
  "3852": {
   "name": "Footprints Dance Retreat",
   "date": "2025-04-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3847": {
   "name": "ALITA JAM 2025",
   "date": "2025-04-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3844": {
   "name": "AAU - Desert Breaking League - Event 2",
   "date": "2025-04-19",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "3808": {
   "name": "Down South Breaking League (Event 3)",
   "date": "2025-04-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3715": {
   "name": "Zero Ground Given",
