@@ -28,5 +28,250 @@
   "date": "2026-11-22",
   "status": "collected",
   "battles": 32
+ },
+ "8672": {
+  "name": "WDSF event in Brisbane Australia 2026",
+  "date": "2026-01-18",
+  "status": "pending"
+ },
+ "8444": {
+  "name": "WDSF event in Fukuoka Kurume City Japan 2025",
+  "date": "2025-12-13",
+  "status": "pending"
+ },
+ "8595": {
+  "name": "WDSF event in Porto Portugal 2025",
+  "date": "2025-08-28",
+  "status": "pending"
+ },
+ "8363": {
+  "name": "WDSF event in Chengdu Peoples Republic of China 2025",
+  "date": "2025-08-17",
+  "status": "pending"
+ },
+ "8574": {
+  "name": "WDSF event in Shanghai Peoples Republic of China 2025",
+  "date": "2025-06-29",
+  "status": "pending"
+ },
+ "8452": {
+  "name": "WDSF event in Chengdu Peoples Republic of China 2024",
+  "date": "2024-12-21",
+  "status": "pending"
+ },
+ "8441": {
+  "name": "WDSF event in Villa de Leyva Colombia 2024",
+  "date": "2024-11-03",
+  "status": "pending"
+ },
+ "8410": {
+  "name": "WDSF event in Shanghai Peoples Republic of China 2024",
+  "date": "2024-10-20",
+  "status": "pending"
+ },
+ "8298": {
+  "name": "WDSF event in Wuxi Peoples Republic of China 2024",
+  "date": "2024-09-29",
+  "status": "pending"
+ },
+ "8402": {
+  "name": "WDSF event in Porto Portugal 2024",
+  "date": "2024-08-29",
+  "status": "pending"
+ },
+ "8094": {
+  "name": "WDSF event in Paris France 2024",
+  "date": "2024-08-10",
+  "status": "pending"
+ },
+ "8319": {
+  "name": "WDSF event in Budapest Hungary 2024",
+  "date": "2024-06-23",
+  "status": "pending"
+ },
+ "8318": {
+  "name": "WDSF event in Shanghai Peoples Republic of China 2024",
+  "date": "2024-05-19",
+  "status": "pending"
+ },
+ "8199": {
+  "name": "WDSF event in Hong Kong Hong Kong China 2023",
+  "date": "2023-12-16",
+  "status": "pending"
+ },
+ "8107": {
+  "name": "WDSF event in Santiago de Chile Chile 2023",
+  "date": "2023-11-04",
+  "status": "pending"
+ },
+ "8248": {
+  "name": "WDSF event in Sydney Australia 2023",
+  "date": "2023-10-28",
+  "status": "pending"
+ },
+ "8222": {
+  "name": "WDSF event in Hangzhou Peoples Republic of China 2023",
+  "date": "2023-10-07",
+  "status": "pending"
+ },
+ "7959": {
+  "name": "WDSF event in Leuven Belgium 2023",
+  "date": "2023-09-24",
+  "status": "pending"
+ },
+ "8116": {
+  "name": "WDSF event in Porto Portugal 2023",
+  "date": "2023-08-31",
+  "status": "pending"
+ },
+ "8198": {
+  "name": "WDSF event in Hangzhou Peoples Republic of China 2023",
+  "date": "2023-07-02",
+  "status": "pending"
+ },
+ "8170": {
+  "name": "WDSF event in Madrid Spain 2023",
+  "date": "2023-06-18",
+  "status": "pending"
+ },
+ "8139": {
+  "name": "WDSF event in Montreal Canada 2023",
+  "date": "2023-06-04",
+  "status": "pending"
+ },
+ "8121": {
+  "name": "WDSF event in Santiago de Chile Chile 2023",
+  "date": "2023-05-28",
+  "status": "pending"
+ },
+ "8182": {
+  "name": "WDSF event in Montpellier France 2023",
+  "date": "2023-05-18",
+  "status": "pending"
+ },
+ "8171": {
+  "name": "WDSF event in Phnom Penh Cambodia 2023",
+  "date": "2023-05-16",
+  "status": "pending"
+ },
+ "8168": {
+  "name": "WDSF event in Rabat Morocco 2023",
+  "date": "2023-05-13",
+  "status": "pending"
+ },
+ "8169": {
+  "name": "WDSF event in Almeria Spain 2023",
+  "date": "2023-05-07",
+  "status": "pending"
+ },
+ "8141": {
+  "name": "WDSF event in Rio de Janerio Brazil 2023",
+  "date": "2023-04-15",
+  "status": "pending"
+ },
+ "8022": {
+  "name": "WDSF event in Kitakyushu Japan 2023",
+  "date": "2023-02-25",
+  "status": "pending"
+ },
+ "8105": {
+  "name": "WDSF event in Tokyo Japan 2022",
+  "date": "2022-11-19",
+  "status": "pending"
+ },
+ "8088": {
+  "name": "WDSF event in Manchester England 2022",
+  "date": "2022-11-06",
+  "status": "pending"
+ },
+ "8064": {
+  "name": "WDSF event in Seoul South Korea 2022",
+  "date": "2022-10-22",
+  "status": "pending"
+ },
+ "8067": {
+  "name": "WDSF event in Montreal Canada 2022",
+  "date": "2022-09-04",
+  "status": "pending"
+ },
+ "8025": {
+  "name": "WDSF event in Birmingham United States 2022",
+  "date": "2022-07-09",
+  "status": "pending"
+ },
+ "8043": {
+  "name": "WDSF event in Madrid Spain 2022",
+  "date": "2022-06-11",
+  "status": "pending"
+ },
+ "8044": {
+  "name": "WDSF event in Cali Colombia 2022",
+  "date": "2022-06-04",
+  "status": "pending"
+ },
+ "8026": {
+  "name": "WDSF event in Montpellier France 2022",
+  "date": "2022-05-26",
+  "status": "pending"
+ },
+ "8010": {
+  "name": "WDSF event in Cambrils Spain 2022",
+  "date": "2022-04-16",
+  "status": "pending"
+ },
+ "7961": {
+  "name": "WDSF event in Moscow Region Russian Federation 2021",
+  "date": "2021-12-12",
+  "status": "pending"
+ },
+ "7925": {
+  "name": "WDSF event in Paris France 2021",
+  "date": "2021-12-04",
+  "status": "pending"
+ },
+ "7870": {
+  "name": "WDSF event in Sochi Russian Federation 2021",
+  "date": "2021-06-27",
+  "status": "pending"
+ },
+ "7627": {
+  "name": "WDSF event in Pampanga Philippines 2019",
+  "date": "2019-12-01",
+  "status": "pending"
+ },
+ "7245": {
+  "name": "WDSF event in Moscow Russian Federation 2019",
+  "date": "2019-10-19",
+  "status": "pending"
+ },
+ "7635": {
+  "name": "WDSF event in Budapest Hungary 2019",
+  "date": "2019-09-14",
+  "status": "pending"
+ },
+ "7433": {
+  "name": "WDSF event in Sochi Russian Federation 2019",
+  "date": "2019-06-29",
+  "status": "pending"
+ },
+ "7507": {
+  "name": "WDSF event in Nanjing Peoples Republic of China 2019",
+  "date": "2019-06-23",
+  "status": "pending"
+ },
+ "7405": {
+  "name": "WDSF event in Moscow Russian Federation 2018",
+  "date": "2018-10-21",
+  "status": "pending"
+ },
+ "8221": {
+  "name": "WDSF event in Buenos Aires Argentina 2018",
+  "date": "2018-10-11",
+  "status": "pending"
+ },
+ "7308": {
+  "name": "WDSF event in Kawasaki Japan 2018",
+  "date": "2018-05-20",
+  "status": "pending"
  }
 }

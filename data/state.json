@@ -10,14 +10,14 @@
    "newest_date": "2026-11-29",
    "note": null,
    "events_seen": 538,
-   "events_pending": 2,
+   "events_pending": 1,
    "detail": null
   },
   "wdsf": {
    "name": "WDSF",
    "url": "https://www.worlddancesport.org/Calendar/Results?DisciplineIds=104",
    "status": "ok",
-   "last_checked": "2026-11-29T18:43:24Z",
+   "last_checked": "2026-11-30T18:12:56Z",
    "last_changed": "2026-11-24T20:42:10Z",
    "newest_event": "WDSF Continental Championship Breaking - Hong Kong, China 2026",
    "newest_date": "2026-11-22",

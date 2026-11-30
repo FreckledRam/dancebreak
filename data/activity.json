@@ -1,5 +1,14 @@
 [
  {
+  "time": "2026-11-30T18:11:05Z",
+  "kind": "check",
+  "source": "and8",
+  "text": "571 events listed, 1 waiting.",
+  "battles": 0,
+  "events": 0,
+  "run": "2026-11-30T14:45:43Z"
+ },
+ {
   "time": "2026-11-30T18:10:51Z",
   "kind": "check",
   "source": "and8",
