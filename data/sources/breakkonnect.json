@@ -1250,27 +1250,32 @@
  "3994": {
   "name": "AAU BREAKING BAY AREA NOR CAL BREAK LEAGUE FINAL EVENT 3 | VIBE DANCE STUDIO",
   "date": "2025-05-10",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3878": {
   "name": "AAU - Desert Breaking League - Event 3",
   "date": "2025-05-10",
-  "status": "pending"
+  "status": "collected",
+  "battles": 4
  },
  "4027": {
   "name": "Breaking News",
   "date": "2025-05-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3933": {
   "name": "Just a Jam",
   "date": "2025-05-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3756": {
   "name": "Queens Konquest",
   "date": "2025-05-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3261": {
   "name": "I Need A Break Vol IV",
