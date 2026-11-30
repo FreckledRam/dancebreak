@@ -277,5 +277,23 @@
   "stage": "1vs1 Rocking Final KnockOut",
   "url": "https://and8.dance/en/stats/reports/4771/2948/r/",
   "reason": "could not tell if this category is breaking; not collected"
+ },
+ {
+  "source": "and8",
+  "event_id": "4598",
+  "event": "Unbreakable 2024",
+  "date": "2024-09-29",
+  "stage": "1vs1 Kids Top 16 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4598/2227/r/",
+  "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "4598",
+  "event": "Unbreakable 2024",
+  "date": "2024-09-29",
+  "stage": "Footwork Battle Top 8 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4598/2228/r/",
+  "reason": "no battles found"
  }
 ]

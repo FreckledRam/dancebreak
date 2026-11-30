@@ -1123,27 +1123,32 @@
  "4888": {
   "name": "P.O.W Princes.ses of War 2024",
   "date": "2024-10-12",
-  "status": "pending"
+  "status": "collected",
+  "battles": 96
  },
  "4870": {
   "name": "JDSF Breaking Block Battle Series 2024 – Kanto Koshinetsu",
   "date": "2024-10-06",
-  "status": "pending"
+  "status": "collected",
+  "battles": 25
  },
  "4601": {
   "name": "DPC Jam World Final 2024",
   "date": "2024-10-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4598": {
   "name": "Unbreakable 2024",
   "date": "2024-09-29",
-  "status": "pending"
+  "status": "collected",
+  "battles": 46
  },
  "4784": {
   "name": "Snipes Beyond Doubt",
   "date": "2024-09-28",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4791": {
   "name": "FUJIFILM INSTAX Undisputed Los Angeles",
