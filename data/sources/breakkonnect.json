@@ -4010,27 +4010,32 @@
  "2083": {
   "name": "Endless Summer Jam",
   "date": "2023-02-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2084": {
   "name": "Pack the House | NCBA Championships",
   "date": "2023-02-18",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2092": {
   "name": "@2nd Sunday - Popping' Edition",
   "date": "2023-02-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2099": {
   "name": "Breakeasy 9",
   "date": "2023-02-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2110": {
   "name": "Eat Or Be Eaten",
   "date": "2023-02-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2077": {
   "name": "Rock Balboa 2 v 2 for $300 1 v 1 Rock Battle",
