@@ -2034,27 +2034,32 @@
  "4247": {
   "name": "Breaking K Series 2022 Final",
   "date": "2022-11-26",
-  "status": "pending"
+  "status": "collected",
+  "battles": 33
  },
  "3934": {
   "name": "Freestyle Session World Finals 2022",
   "date": "2022-11-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4213": {
   "name": "Mynavi JDSF Breaking Japan Open 2022",
   "date": "2022-11-19",
-  "status": "pending"
+  "status": "in_original",
+  "battles": 0
  },
  "4168": {
   "name": "Brazilian Breaking Championship - CNDD Breaking Sport",
   "date": "2022-11-18",
-  "status": "pending"
+  "status": "collected",
+  "battles": 80
  },
  "4227": {
   "name": "Battle of the South 2022 / NBL / NHHL 3",
   "date": "2022-11-18",
-  "status": "pending"
+  "status": "collected",
+  "battles": 9
  },
  "3866": {
   "name": "Red Bull BC One World Final 2022",
