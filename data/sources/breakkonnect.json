@@ -2090,27 +2090,32 @@
  "3428": {
   "name": "COME CORRECT",
   "date": "2024-10-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3410": {
   "name": "Floor Fury",
   "date": "2024-10-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3388": {
   "name": "Snipes Pro Breaking Tour Las Vegas + YBC",
   "date": "2024-10-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3178": {
   "name": "Battle of the week",
   "date": "2024-10-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3382": {
   "name": "All The Way Live San Francisco",
   "date": "2024-09-28",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3349": {
   "name": "If It Isn't Love II",
