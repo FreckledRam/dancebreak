@@ -4610,27 +4610,32 @@
  "1366": {
   "name": "BBOYCITY XXVII (27)",
   "date": "2021-09-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1365": {
   "name": "Natural Selection",
   "date": "2021-09-18",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "800": {
   "name": "Massive Monkees Day",
   "date": "2021-09-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1421": {
   "name": "Boba Battles: The Season Finale",
   "date": "2021-08-28",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "794": {
   "name": "a.fatti Philly Open",
   "date": "2021-08-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1354": {
   "name": "Floor Lords 40th Anniversary",
