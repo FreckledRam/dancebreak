@@ -1550,27 +1550,32 @@
  "3851": {
   "name": "Tri-State Breaking League Event 1",
   "date": "2025-03-22",
-  "status": "pending"
+  "status": "collected",
+  "battles": 6
  },
  "3840": {
   "name": "Salt Lake Breaking League - The Pathway to the 2025 AAU Junior Olympic Games - Event Two",
   "date": "2025-03-22",
-  "status": "pending"
+  "status": "collected",
+  "battles": 8
  },
  "3806": {
   "name": "AAU Down South Breaking League (EVENT 1)",
   "date": "2025-03-22",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3726": {
   "name": "Outcrowd Anniversary: 21",
   "date": "2025-03-22",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3866": {
   "name": "LAS VEGAS  Youth Breaking League - The Pathway to the 2025 AAU Junior Olympic Games - Event One",
   "date": "2025-03-21",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3881": {
   "name": "Lone Star Breaking",
