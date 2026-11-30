@@ -24,8 +24,8 @@ p.note.leftout { margin: 0 0 18px; }
 .ev > .key { margin: 0 0 4px; }
 .ev .filters { margin: 18px 0 8px; align-items: center; }
 .ev h4, .stats h4 { margin: 0; font-size: 14px; font-weight: 600; }
-table.battles .for.red, .grid small b.red { color: #ff8589; }
-table.battles .for.blue, .grid small b.blue { color: #7fb0ff; }
+table.battles .for.red { color: #ff8589; }
+table.battles .for.blue { color: #7fb0ff; }
 
 /* statistics */
 .stats-tools { margin-top: 44px; align-items: end; }
@@ -42,25 +42,36 @@ table.stat th:first-child { text-align: left; font-weight: 500; color: var(--fg)
 table.stat th:last-child, table.stat td:last-child { padding-right: 0; }
 .stats p.note { margin: 10px 0 0; }
 
-/* one battle: rounds down the side, judges across the top */
-.versus { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 14px; align-items: center; max-width: 560px; margin: 4px 0 16px; }
-.versus > span { padding: 9px 14px; border-radius: 8px; color: #fff; font-weight: 600; text-align: center; overflow-wrap: anywhere; white-space: normal; opacity: .72; }
-.versus > span.won { opacity: 1; }
+/* one battle, across the whole opened row: red on the left, blue on the right, the judges evenly between.
+   The first and last columns are the same width, so the judges sit in the middle. */
+.result { --edge: 104px; --seat: 67px; }       /* --seat: the least a judge's column can be; nine fit half a screen */
+.versus { display: grid; grid-template-columns: minmax(0, 1fr) var(--edge) minmax(0, 1fr); align-items: center; margin: 0 0 22px; }
+.versus > span { padding: 13px 16px; border-radius: 10px; color: #fff; font-size: 17px; font-weight: 600; text-align: center; overflow-wrap: anywhere; white-space: normal; }
+.versus > span:not(.won) { opacity: .72; }
 .versus > span.red, .grid .vote.red { background: #c93a40; }
 .versus > span.blue, .grid .vote.blue { background: #2f69c4; }
-.versus i { font-style: normal; font-weight: 400; font-size: 12px; margin-left: 6px; }
+.versus i { font-style: normal; font-weight: 400; font-size: 13px; margin-left: 6px; }
 .versus .plink:hover { color: #fff; }
-.versus b { font-size: 20px; font-variant-numeric: tabular-nums; }
-table.grid, table.rank table.grid { width: auto; margin: 0; }
-table.grid th, table.grid td, #battles table.grid th, #battles table.grid td { padding: 5px 10px 5px 0; border: 0; background: none; text-align: center; vertical-align: top;
-  white-space: nowrap; font-size: 13px; font-variant-numeric: tabular-nums; cursor: auto; }
+.versus b { font-size: 26px; text-align: center; font-variant-numeric: tabular-nums; }
+table.grid, table.rank table.grid { table-layout: fixed; width: 100%; min-width: calc(2 * var(--edge) + var(--judges) * var(--seat)); margin: 0; border-collapse: collapse; }
+table.grid th, table.grid td, #battles table.grid th, #battles table.grid td { padding: 6px; border: 0; background: none; text-align: center;
+  vertical-align: middle; white-space: normal; overflow-wrap: anywhere; font-size: 14px; font-variant-numeric: tabular-nums; cursor: auto; }
+table.grid thead th, #battles table.grid thead th { vertical-align: bottom; padding: 6px 1px 10px; font-size: 12px; letter-spacing: -.01em; color: var(--fg); }
+table.grid tr > :first-child, table.grid tr > :last-child { width: var(--edge); }
+table.grid tr > th:first-child, #battles table.grid tr > th:first-child { position: sticky; left: 0; z-index: 1; padding-left: 0; text-align: left; background: var(--soft); overflow-wrap: normal; }
+table.grid thead th:last-child, table.grid .part th, table.grid .part > td:last-child { color: var(--muted); font-weight: 400; }
 table.grid th::after, table.rank table.stat th::after { content: none; }
-table.grid th[scope=row] { text-align: left; padding-top: 12px; }
-table.grid tbody td:last-child, table.grid tfoot td { padding-top: 12px; }
-.grid .vote { display: block; min-width: 92px; padding: 6px 10px; border-radius: 6px; background: #4a505b; color: #fff; font-weight: 600; }
-.grid small { display: flex; justify-content: space-between; gap: 12px; padding: 3px 2px 0; font-size: 12px; color: var(--muted); }
-.grid small b { font-weight: 500; color: var(--fg); }
-.result .key { margin-top: 14px; }
+table.grid .round th, table.grid .round > td:last-child, table.grid tfoot th, table.grid tfoot td { color: var(--fg); font-weight: 600; }
+table.grid tbody + tbody .round > *, table.grid tfoot tr > *, #battles table.grid tbody + tbody .round > *, #battles table.grid tfoot tr > * { border-top: 1px solid var(--line); padding-top: 14px; }
+table.grid tbody > tr:last-child > *, #battles table.grid tbody > tr:last-child > * { padding-bottom: 14px; }
+.grid .vote { display: block; padding: 9px 4px; border-radius: 8px; background: #4a505b; color: #fff; font-size: 16px; font-weight: 600; }
+.grid .part b { display: block; margin-bottom: 4px; font-weight: 500; line-height: 1.2; }
+.grid .part b.red { color: #ff8589; }
+.grid .part b.blue { color: #7fb0ff; }
+.grid .div { height: 6px; }
+.result .key { margin-top: 18px; text-align: center; }
+.result .raw { margin-top: 18px; }
+.result .raw table { width: 100%; }
 
 @media (max-width: 900px) { .stats { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 680px) {
@@ -69,8 +80,11 @@ table.grid tbody td:last-child, table.grid tfoot td { padding-top: 12px; }
   #compare-dates label { flex: 1; }
   #compare-dates input { width: 100%; min-width: 0; }
   .ev { max-width: calc(100vw - 84px); }
-  .versus { gap: 8px; }
-  .versus > span { padding: 8px; font-size: 14px; }
+  .result { --edge: 84px; --seat: 80px; }
+  .versus { grid-template-columns: minmax(0, 1fr) 56px minmax(0, 1fr); }
+  .versus > span { padding: 10px 8px; font-size: 14px; }
+  .versus i { display: block; margin: 0; }
+  .versus b { font-size: 20px; }
 }
 /* an opened event's own table keeps each battle on one line; it scrolls sideways instead */
 #events-table tr.detail table.battles > thead th, #events-table tr.detail table.battles > tbody > tr.row > td { white-space: nowrap; max-width: none; }
@@ -79,3 +93,4 @@ table.stat th[scope=row] { font-size: 14px; border-bottom: 1px solid var(--line)
 /* a battle opened inside an opened event sits one level further in */
 .ev .ev { left: 22px; max-width: min(944px, calc(100vw - 136px)); }
 @media (max-width: 680px) { .ev .ev { max-width: calc(100vw - 128px); } }
+@media (min-width: 681px) and (max-width: 1000px) { table.grid thead th, #battles table.grid thead th { font-size: 11px; } }

@@ -288,9 +288,19 @@ function battleGrid(b, keys = {}) {
     if (!s) return `<td>${dash}</td>`;
     const v = c.over ?? c.vote, word = { red: 'Red', blue: 'Blue', tie: 'Tie' }[s];
     const text = points ? `${c.redp ?? '-'}:${c.blup ?? '-'}` : isNaN(v) || s === 'tie' ? word : String(Math.abs(+v));
-    const parts = points ? [] : Object.entries(c).filter(([k]) => cats[k] && k !== 'over');
-    return `<td><span class="vote ${s}" title="${word}">${esc(text)}</span>${parts.map(([k, p]) => `<small title="${esc(cats[k])}, for ${side(p) === 'tie' ? 'neither' : side(p)}">
-      <span>${esc(cats[k])}</span><b class="${side(p) || ''}">${esc(p === '' ? '-' : Math.abs(+p))}</b></small>`).join('')}</td>`;
+    return `<td><span class="vote ${s}" title="${word}">${esc(text)}</span></td>`;
+  };
+  // the categories are named once, down the side. Each score is a bar from the middle toward the breaker it favored,
+  // on the same side as their name above, and every bar in the battle is drawn to one scale.
+  const partsOf = (r) => (points ? [] : [...new Set(seats.flatMap((j) => Object.keys(rounds[r][j] || {})))].filter((k) => cats[k] && k !== 'over'));
+  const most = Math.max(0.0001, ...order.flatMap((r) => partsOf(r).flatMap((k) => seats.map((j) => Math.abs(+rounds[r][j]?.[k] || 0)))));
+  const part = (r, k) => {
+    const sides = seats.map((j) => side(rounds[r][j]?.[k]));
+    return `<tr class="part"><th scope="row">${esc(cats[k])}</th>${seats.map((j, i) => {
+      const s = sides[i], size = Math.abs(+rounds[r][j]?.[k]);
+      if (!s) return `<td>${dash}</td>`;
+      return `<td title="${esc(cats[k])}, for ${s === 'tie' ? 'neither' : s}"><b class="${s}">${size}</b><span class="div ${s}">${s === 'tie' ? '' : `<i style="width:${(50 * size) / most}%"></i>`}</span></td>`;
+    }).join('')}<td title="Judges whose ${esc(cats[k].toLowerCase())} score favored red, then blue">${colon(sides)}</td></tr>`;
   };
   const score = b.cells['breaker 1 round wins'] && +b.cells['battle rounds'] > 1
     ? `${b.cells['breaker 1 round wins']}:${b.cells['breaker 2 round wins']}` : colon(seats.map((j) => call(order.at(-1), j)));
@@ -300,8 +310,9 @@ function battleGrid(b, keys = {}) {
   const raw = Object.values(rounds).some((r) => Object.values(r).some((c) => Object.keys(c).some((k) => !cats[k] && k !== 'vote')));
   return `<div class="result">
     <div class="versus">${name(b.red, keys.rk, 'red')}<b title="Rounds won, or votes when there is a single decision">${esc(score)}</b>${name(b.blue, keys.bk, 'blue')}</div>
-    <div class="scroll"><table class="grid"><thead><tr><th></th>${seats.map((j) => `<th>${judge(j)}</th>`).join('')}<th title="Judges for red, then for blue">Votes</th></tr></thead>
-      <tbody>${order.map((r) => `<tr><th scope="row">${roundName(r)}</th>${seats.map((j) => cell(r, j)).join('')}<td>${colon(seats.map((j) => call(r, j)))}</td></tr>`).join('')}</tbody>
+    <div class="scroll"><table class="grid" style="--judges:${seats.length}"><thead><tr><th></th>${seats.map((j) => `<th>${judge(j)}</th>`).join('')}<th title="Judges for red, then for blue">Votes</th></tr></thead>
+      ${order.map((r) => `<tbody><tr class="round"><th scope="row">${roundName(r)}</th>${seats.map((j) => cell(r, j)).join('')}<td>${colon(seats.map((j) => call(r, j)))}</td></tr>
+        ${partsOf(r).map((k) => part(r, k)).join('')}</tbody>`).join('')}
       ${order.length > 1 ? `<tfoot><tr><th scope="row" title="Rounds each judge gave to red, then to blue">Rounds</th>${seats.map((j) => `<td>${colon(order.map((r) => call(r, j)))}</td>`).join('')}<td></td></tr></tfoot>` : ''}
     </table></div>
     <p class="key">${[link(b.video, 'Watch the battle'), link(b.url, 'Source page'), raw ? '<a data-act="raw">All scores as numbers</a>' : ''].filter(Boolean).join(' · ')}</p>

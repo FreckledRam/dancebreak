@@ -629,7 +629,7 @@ $('#battles tbody').addEventListener('click', async (e) => {
   document.querySelectorAll('#battles tr.open').forEach((r) => r.classList.remove('open'));
   const detail = document.createElement('tr');
   detail.className = 'detail';
-  detail.innerHTML = `<td colspan="9">${battleGrid(eventCache[file].battles[tr.dataset.i], tr.dataset)}</td>`;
+  detail.innerHTML = `<td colspan="9"><div class="ev">${battleGrid(eventCache[file].battles[tr.dataset.i], tr.dataset)}</div></td>`;
   tr.classList.add('open');
   tr.after(detail);
 });
