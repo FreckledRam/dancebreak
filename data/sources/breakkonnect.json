@@ -3440,27 +3440,32 @@
  "2472": {
   "name": "Friday Night Frodown: Trick or Treat Edition",
   "date": "2023-10-28",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2420": {
   "name": "Battle for Boston 2023",
   "date": "2023-10-28",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2358": {
   "name": "Sol Power 23",
   "date": "2023-10-28",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2254": {
   "name": "Temple Rock Vol. 9",
   "date": "2023-10-28",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "2500": {
   "name": "FELIX TRIVIA NIGHT",
   "date": "2023-10-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2488": {
   "name": "Break-NG Sessions \\ October 2023",
