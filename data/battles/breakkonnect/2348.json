@@ -1,0 +1,243 @@
+{
+ "event": "Break For Justice",
+ "source": "breakkonnect",
+ "date": "2023-08-05",
+ "year": 2023,
+ "url": "https://breakkonnect.com/event/2348",
+ "battles": [
+  {
+   "system": "PointsPerRound",
+   "red": "spydey",
+   "blue": "Nova",
+   "winner": "spydey",
+   "judges": [
+    "Bboynasty"
+   ],
+   "cells": {
+    "event": "Break For Justice",
+    "stage": "1vs1 Breaking Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "r2j1over": "-1",
+    "r2j1redp": "10",
+    "r2j1blup": "9",
+    "breaker 1 (red)": "spydey",
+    "breaker 2 (blue)": "Nova",
+    "winner": "spydey",
+    "battle rounds": "2",
+    "number of judges": "1",
+    "breaker 1 round wins": "2",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "2",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "20",
+    "breaker 2 points": "18",
+    "judge 1 name": "Bboynasty"
+   },
+   "id": "breakkonnect-2348-879-7627",
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/7627"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Nova",
+   "blue": "Drowzee",
+   "winner": "Nova",
+   "judges": [
+    "Bboynasty"
+   ],
+   "cells": {
+    "event": "Break For Justice",
+    "stage": "1vs1 Breaking Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "breaker 1 (red)": "Nova",
+    "breaker 2 (blue)": "Drowzee",
+    "winner": "Nova",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "9",
+    "judge 1 name": "Bboynasty"
+   },
+   "id": "breakkonnect-2348-879-7626",
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/7626"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "spydey",
+   "blue": "Prevail",
+   "winner": "spydey",
+   "judges": [
+    "Bboynasty"
+   ],
+   "cells": {
+    "event": "Break For Justice",
+    "stage": "1vs1 Breaking Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "breaker 1 (red)": "spydey",
+    "breaker 2 (blue)": "Prevail",
+    "winner": "spydey",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "9",
+    "judge 1 name": "Bboynasty"
+   },
+   "id": "breakkonnect-2348-879-7625",
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/7625"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Nova",
+   "blue": "Chris Grizzly",
+   "winner": "Nova",
+   "judges": [
+    "Bboynasty"
+   ],
+   "cells": {
+    "event": "Break For Justice",
+    "stage": "1vs1 Breaking Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "breaker 1 (red)": "Nova",
+    "breaker 2 (blue)": "Chris Grizzly",
+    "winner": "Nova",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "9",
+    "judge 1 name": "Bboynasty"
+   },
+   "id": "breakkonnect-2348-879-7623",
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/7623"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Just Kev",
+   "blue": "Drowzee",
+   "winner": "Drowzee",
+   "judges": [
+    "Bboynasty"
+   ],
+   "cells": {
+    "event": "Break For Justice",
+    "stage": "1vs1 Breaking Top 8 KnockOut",
+    "r1j1over": "1",
+    "r1j1redp": "9",
+    "r1j1blup": "10",
+    "breaker 1 (red)": "Just Kev",
+    "breaker 2 (blue)": "Drowzee",
+    "winner": "Drowzee",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "9",
+    "breaker 2 points": "10",
+    "judge 1 name": "Bboynasty"
+   },
+   "id": "breakkonnect-2348-879-7624",
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/7624"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "spydey",
+   "blue": "Niar",
+   "winner": "spydey",
+   "judges": [
+    "Bboynasty"
+   ],
+   "cells": {
+    "event": "Break For Justice",
+    "stage": "1vs1 Breaking Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "breaker 1 (red)": "spydey",
+    "breaker 2 (blue)": "Niar",
+    "winner": "spydey",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "9",
+    "judge 1 name": "Bboynasty"
+   },
+   "id": "breakkonnect-2348-879-7621",
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/7621"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Prevail",
+   "blue": "Jammin’ Cameron",
+   "winner": "Prevail",
+   "judges": [
+    "Bboynasty"
+   ],
+   "cells": {
+    "event": "Break For Justice",
+    "stage": "1vs1 Breaking Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "breaker 1 (red)": "Prevail",
+    "breaker 2 (blue)": "Jammin’ Cameron",
+    "winner": "Prevail",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "9",
+    "judge 1 name": "Bboynasty"
+   },
+   "id": "breakkonnect-2348-879-7622",
+   "stage": "1vs1 Breaking Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/7622"
+  }
+ ]
+}
