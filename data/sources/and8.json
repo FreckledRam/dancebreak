@@ -1003,27 +1003,32 @@
  "4767": {
   "name": "NBL Master Event 2024",
   "date": "2024-11-23",
-  "status": "pending"
+  "status": "collected",
+  "battles": 22
  },
  "4801": {
   "name": "Battle of the South / NBL 2024",
   "date": "2024-11-22",
-  "status": "pending"
+  "status": "collected",
+  "battles": 8
  },
  "4771": {
   "name": "Freestyle Session World Finals 2024",
   "date": "2024-11-17",
-  "status": "pending"
+  "status": "collected",
+  "battles": 30
  },
  "4913": {
   "name": "Urban Essentials",
   "date": "2024-11-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4918": {
   "name": "Romanian Breaking & Street Dance Cup 2024",
   "date": "2024-11-17",
-  "status": "pending"
+  "status": "collected",
+  "battles": 37
  },
  "4923": {
   "name": "Breaking K Series - 2024 Final",
