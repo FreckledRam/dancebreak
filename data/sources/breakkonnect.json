@@ -1850,27 +1850,32 @@
  "3427": {
   "name": "NXG Dance Crew 16th Year Anniversary JAM",
   "date": "2024-12-21",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3625": {
   "name": "Cypher Language",
   "date": "2024-12-20",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3637": {
   "name": "Winterfest 2024 - 1v1 Freestyle Battle",
   "date": "2024-12-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3631": {
   "name": "Break The Ice",
   "date": "2024-12-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3626": {
   "name": "Break Melee 6",
   "date": "2024-12-07",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3623": {
   "name": "NY COLLECTIVE VOL 2",
