@@ -2831,7 +2831,8 @@
  "2249": {
   "name": "the dance",
   "date": "2018-05-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1984": {
   "name": "World Youth Breaking Championships 2018",
@@ -2886,7 +2887,8 @@
  "2166": {
   "name": "Circle Industry 2018 - Finals",
   "date": "2018-03-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1015": {
   "name": "Show Your Skillz 2018",
@@ -2923,12 +2925,14 @@
  "1447": {
   "name": "Groove Session",
   "date": "2017-11-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "950": {
   "name": "Freestyle Session",
   "date": "2017-11-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1399": {
   "name": "Red Bull BC One World Final 2017",
@@ -2945,7 +2949,8 @@
  "948": {
   "name": "BOTY International 2017",
   "date": "2017-10-21",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1916": {
   "name": "BreakSM",
