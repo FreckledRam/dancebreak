@@ -3020,27 +3020,32 @@
  "2726": {
   "name": "FLOORGANGZ 2V2 FOOTWORK SACRAMENTO QUALIFIER",
   "date": "2024-02-24",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2693": {
   "name": "Rules of Engagement",
   "date": "2024-02-24",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2634": {
   "name": "Break Thru",
   "date": "2024-02-23",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2801": {
   "name": "Grand Royal - $10,000 Breaking 2 vs 2",
   "date": "2024-02-18",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2798": {
   "name": "Dollar Menu Volume 8",
   "date": "2024-02-17",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "2697": {
   "name": "Make History Vol III",
