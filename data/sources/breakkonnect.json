@@ -2060,27 +2060,32 @@
  "3394": {
   "name": "Pro Breaking Tour - Ft. Lauderdale, So. Florida",
   "date": "2024-10-13",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3401": {
   "name": "Salt Break City",
   "date": "2024-10-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3212": {
   "name": "INFAMOUS FIGURE",
   "date": "2024-10-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2852": {
   "name": "HotZone Sessions 4",
   "date": "2024-10-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3426": {
   "name": "Immortal Buck Championship",
   "date": "2024-10-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3428": {
   "name": "COME CORRECT",
