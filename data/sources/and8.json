@@ -1153,27 +1153,32 @@
  "4791": {
   "name": "FUJIFILM INSTAX Undisputed Los Angeles",
   "date": "2024-09-22",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4819": {
   "name": "Streetdance Battle Series Upper Austria – Vol. 3",
   "date": "2024-09-21",
-  "status": "pending"
+  "status": "collected",
+  "battles": 23
  },
  "4764": {
   "name": "FreeStyle Session Europe",
   "date": "2024-09-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4850": {
   "name": "JDSF Breaking Block Battle Series 2024 – Hokkaido Tohoku",
   "date": "2024-09-14",
-  "status": "pending"
+  "status": "collected",
+  "battles": 23
  },
  "4805": {
   "name": "Breaking K Series - 2024 Stage 2",
   "date": "2024-09-08",
-  "status": "pending"
+  "status": "collected",
+  "battles": 41
  },
  "4811": {
   "name": "Breaking GB National Breaking Championships 2024",
