@@ -682,5 +682,41 @@
   "stage": "",
   "url": "https://and8.dance/en/stats/reports/191",
   "reason": "set aside after 3 failed attempts. The site did not respond."
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8441",
+  "event": "WDSF BfG Challenge Series Breaking - Villa de Leyva 2024",
+  "date": "2024-11-03",
+  "stage": "1vs1 B-Boys Adult Top 16 KnockOut",
+  "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-Challenge-Series-Villa-de-Leyva-Adult-Breaking-1-vs-1-B-Boys-62654",
+  "reason": "page lists 16 battles, 0 have scores"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8441",
+  "event": "WDSF BfG Challenge Series Breaking - Villa de Leyva 2024",
+  "date": "2024-11-03",
+  "stage": "1vs1 B-Girls Adult Top 16 KnockOut",
+  "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-Challenge-Series-Villa-de-Leyva-Adult-Breaking-1-vs-1-B-Girls-62655",
+  "reason": "page lists 16 battles, 0 have scores"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8441",
+  "event": "WDSF BfG Challenge Series Breaking - Villa de Leyva 2024",
+  "date": "2024-11-03",
+  "stage": "1vs1 B-Girls Youth Top 8 KnockOut",
+  "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-Challenge-Series-Villa-de-Leyva-Youth-Breaking-1-vs-1-B-Girls-62656",
+  "reason": "page lists 8 battles, 0 have scores"
+ },
+ {
+  "source": "wdsf",
+  "event_id": "8441",
+  "event": "WDSF BfG Challenge Series Breaking - Villa de Leyva 2024",
+  "date": "2024-11-03",
+  "stage": "1vs1 B-Boys Youth Top 8 KnockOut",
+  "url": "https://www.worlddancesport.org/Competitions/FinalBracket/BfG-Challenge-Series-Villa-de-Leyva-Youth-Breaking-1-vs-1-B-Boys-62657",
+  "reason": "page lists 8 battles, 0 have scores"
  }
 ]

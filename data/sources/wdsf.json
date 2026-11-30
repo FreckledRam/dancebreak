@@ -60,29 +60,34 @@
   "battles": 128
  },
  "8452": {
-  "name": "WDSF event in Chengdu Peoples Republic of China 2024",
+  "name": "WDSF World Championships Breaking - Chengdu 2024",
   "date": "2024-12-21",
-  "status": "pending"
+  "status": "collected",
+  "battles": 96
  },
  "8441": {
-  "name": "WDSF event in Villa de Leyva Colombia 2024",
+  "name": "WDSF BfG Challenge Series Breaking - Villa de Leyva 2024",
   "date": "2024-11-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "8410": {
-  "name": "WDSF event in Shanghai Peoples Republic of China 2024",
+  "name": "WDSF BfG World Series Breaking - Shanghai 2024",
   "date": "2024-10-20",
-  "status": "pending"
+  "status": "collected",
+  "battles": 64
  },
  "8298": {
-  "name": "WDSF event in Wuxi Peoples Republic of China 2024",
+  "name": "WDSF World Championships Breaking - Wuxi 2024",
   "date": "2024-09-29",
-  "status": "pending"
+  "status": "collected",
+  "battles": 96
  },
  "8402": {
   "name": "WDSF event in Porto Portugal 2024",
   "date": "2024-08-29",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "8094": {
   "name": "WDSF event in Paris France 2024",
