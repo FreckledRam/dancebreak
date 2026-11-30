@@ -2069,7 +2069,8 @@
  "4214": {
   "name": "National Ranking Breaking Battle (Ireland)",
   "date": "2022-11-12",
-  "status": "pending"
+  "status": "collected",
+  "battles": 8
  },
  "4178": {
   "name": "WDSF European Breaking Championships 2022 - Manchester",
@@ -2079,12 +2080,14 @@
  "3932": {
   "name": "NBL Challenger + Regional - Eindhoven 2022",
   "date": "2022-10-30",
-  "status": "pending"
+  "status": "collected",
+  "battles": 22
  },
  "4187": {
   "name": "Breaking K Series 2022 Stage 3",
   "date": "2022-10-23",
-  "status": "pending"
+  "status": "collected",
+  "battles": 24
  },
  "4093": {
   "name": "Intern. Allgäu Schwaben Battle 2022",
@@ -2094,7 +2097,8 @@
  "4188": {
   "name": "DPC JAM 2022",
   "date": "2022-10-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4189": {
   "name": "P.O.W. - Princes-ses of War",
@@ -2104,7 +2108,8 @@
  "4206": {
   "name": "Youth Breaking League",
   "date": "2022-10-08",
-  "status": "pending"
+  "status": "collected",
+  "battles": 24
  },
  "3874": {
   "name": "Unbreakable 2022",
