@@ -4100,27 +4100,32 @@
  "2078": {
   "name": "2ndSundays OPEN",
   "date": "2023-01-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2071": {
   "name": "Wrapped",
   "date": "2023-01-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1954": {
   "name": "CYPHERST8 15 YEAR ANNIVERSARY",
   "date": "2022-12-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2058": {
   "name": "Cypherst8  Anniversary Workshop",
   "date": "2022-12-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2031": {
   "name": "United in Hip Hop Kids Vs Adults",
   "date": "2022-12-10",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2030": {
   "name": "Squadron 15 Year Anniversary",
