@@ -3740,27 +3740,32 @@
  "2286": {
   "name": "United in Hip Hop - Youth Breaking Championships ( Las Vegas Qualifier)",
   "date": "2023-07-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2236": {
   "name": "NSA Summer Jam Vol. II",
   "date": "2023-07-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2299": {
   "name": "BREAK WARS - Youth Breaking Championships (Seattle Qualifier)",
   "date": "2023-07-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2295": {
   "name": "Force of July",
   "date": "2023-07-02",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "2317": {
   "name": "Break-NG Sessions / June 2023",
   "date": "2023-07-01",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2244": {
   "name": "Snipes Pro Breaking Tour presents ROCK CITY / FSS LA Qualifier",
