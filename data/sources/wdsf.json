@@ -302,21 +302,25 @@
  "7507": {
   "name": "WDSF event in Nanjing Peoples Republic of China 2019",
   "date": "2019-06-23",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "7405": {
   "name": "WDSF event in Moscow Russian Federation 2018",
   "date": "2018-10-21",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "8221": {
   "name": "WDSF event in Buenos Aires Argentina 2018",
   "date": "2018-10-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "7308": {
   "name": "WDSF event in Kawasaki Japan 2018",
   "date": "2018-05-20",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  }
 }
