@@ -3200,27 +3200,32 @@
  "2631": {
   "name": "The New Years Roast",
   "date": "2023-12-30",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2647": {
   "name": "Masters of Funk",
   "date": "2023-12-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2611": {
   "name": "The Cutz Vol.2",
   "date": "2023-12-17",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "2650": {
   "name": "Cold Chillin' 2023",
   "date": "2023-12-16",
-  "status": "pending"
+  "status": "collected",
+  "battles": 30
  },
  "2586": {
   "name": "Battle of the Boroughs",
   "date": "2023-12-16",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "2658": {
   "name": "Dance4",
