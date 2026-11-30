@@ -2990,27 +2990,32 @@
  "2817": {
   "name": "The Exchange X9",
   "date": "2024-03-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2827": {
   "name": "Buck Shots 21",
   "date": "2024-03-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2825": {
   "name": "Battle of the Boroughs    Adult $1,000/$200 2nd,    2v2 15U $1,000/$200 2nd, 2v2 Jack & Jill 12U $500/$100 2nd",
   "date": "2024-03-02",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "2683": {
   "name": "Bonnie & Clyde",
   "date": "2024-03-01",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2770": {
   "name": "Breaking Grounds",
   "date": "2024-02-24",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2726": {
   "name": "FLOORGANGZ 2V2 FOOTWORK SACRAMENTO QUALIFIER",
