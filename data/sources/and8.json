@@ -2319,27 +2319,32 @@
  "3951": {
   "name": "Le Championnat Breaking Québec",
   "date": "2022-05-21",
-  "status": "pending"
+  "status": "collected",
+  "battles": 44
  },
  "3930": {
   "name": "CDS Qualifier Vancouver presented by Breaking BC",
   "date": "2022-05-14",
-  "status": "pending"
+  "status": "collected",
+  "battles": 20
  },
  "3928": {
   "name": "Ontario Open",
   "date": "2022-05-01",
-  "status": "pending"
+  "status": "collected",
+  "battles": 18
  },
  "3870": {
   "name": "NBL Kick Off – Challenger League 2022",
   "date": "2022-04-30",
-  "status": "pending"
+  "status": "collected",
+  "battles": 22
  },
  "3896": {
   "name": "Breaking K Series - Seoul 2022 - Stage 1",
   "date": "2022-04-30",
-  "status": "pending"
+  "status": "collected",
+  "battles": 26
  },
  "3927": {
   "name": "The Flyest | CDS Regional Qualifier",
