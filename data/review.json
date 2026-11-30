@@ -340,5 +340,50 @@
   "stage": "1vs1 Tell a story Top 4 KnockOut",
   "url": "https://and8.dance/en/stats/reports/4737/2412/r/",
   "reason": "could not tell if this category is breaking; not collected"
+ },
+ {
+  "source": "and8",
+  "event_id": "4671",
+  "event": "Rock Da Floor Kid’s Dance Battle National Championship",
+  "date": "2024-04-21",
+  "stage": "1 v 1 Breaking Beginner (Ages 7-12 ) Top 8 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4671/2271/r/",
+  "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "4671",
+  "event": "Rock Da Floor Kid’s Dance Battle National Championship",
+  "date": "2024-04-21",
+  "stage": "1 v 1 Breaking Beginner (Ages 7-12 ) (II) Top 8 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4671/2415/r/",
+  "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "4671",
+  "event": "Rock Da Floor Kid’s Dance Battle National Championship",
+  "date": "2024-04-21",
+  "stage": "1 v 1 Breaking Intermediate (Ages 7-17) Top 8 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4671/2272/r/",
+  "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "4671",
+  "event": "Rock Da Floor Kid’s Dance Battle National Championship",
+  "date": "2024-04-21",
+  "stage": "1 v 1 Breaking Adult (18+) Top 8 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4671/2274/r/",
+  "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "4671",
+  "event": "Rock Da Floor Kid’s Dance Battle National Championship",
+  "date": "2024-04-21",
+  "stage": "1 v 1 Baby Breaker – (BBaby: under 6 years old) Top 8 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4671/2270/r/",
+  "reason": "no battles found"
  }
 ]

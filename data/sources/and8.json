@@ -1351,27 +1351,32 @@
  "4719": {
   "name": "Le Championnat Breaking Québec",
   "date": "2024-04-27",
-  "status": "pending"
+  "status": "collected",
+  "battles": 56
  },
  "4741": {
   "name": "Campeonato Nacional Breaking",
   "date": "2024-04-25",
-  "status": "pending"
+  "status": "collected",
+  "battles": 24
  },
  "4671": {
   "name": "Rock Da Floor Kid’s Dance Battle National Championship",
   "date": "2024-04-21",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4674": {
   "name": "Solid House Event 2024",
   "date": "2024-04-21",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4725": {
   "name": "Romanian National Street Dance & Breaking Championship",
   "date": "2024-04-21",
-  "status": "pending"
+  "status": "collected",
+  "battles": 45
  },
  "4723": {
   "name": "Breaking K Series - 2024 Stage 1",
