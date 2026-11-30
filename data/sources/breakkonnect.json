@@ -1490,27 +1490,32 @@
  "3913": {
   "name": "Spring Breaks",
   "date": "2025-03-30",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3928": {
   "name": "Return of the Imperials Part 2: The Jam",
   "date": "2025-03-29",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3846": {
   "name": "Master of Jam Vol. 6",
   "date": "2025-03-29",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3903": {
   "name": "Capital City Breaking League - Event One",
   "date": "2025-03-28",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3680": {
   "name": "Fresh Break Down 2025",
   "date": "2025-03-28",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3906": {
   "name": "*YBC x Twin Cities Breaking League Event 2*",
