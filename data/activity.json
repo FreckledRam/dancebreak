@@ -1,5 +1,17 @@
 [
  {
+  "time": "2026-11-30T17:22:10Z",
+  "kind": "check",
+  "source": "and8",
+  "text": "571 events listed, Run cancelled: error scraping event: SVJ 2020. The site did not respond. Nothing from this run was saved.",
+  "battles": 0,
+  "events": 0,
+  "run": "2026-11-30T14:45:43Z",
+  "failed": 1,
+  "failed_event": "SVJ 2020",
+  "cancelled": true
+ },
+ {
   "time": "2026-11-30T17:18:48Z",
   "kind": "check",
   "source": "and8",
