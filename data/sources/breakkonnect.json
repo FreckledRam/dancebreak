@@ -2360,27 +2360,32 @@
  "3154": {
   "name": "The Last Spot",
   "date": "2024-07-28",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3243": {
   "name": "Boba Battles 2024 #2",
   "date": "2024-07-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2937": {
   "name": "Panic 39 25th Anniversary",
   "date": "2024-07-27",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3235": {
   "name": "Freestyle is the Key Style",
   "date": "2024-07-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3254": {
   "name": "Los Smooth Vibes",
   "date": "2024-07-21",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3008": {
   "name": "The Elements Volume 3",
