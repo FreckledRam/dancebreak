@@ -2930,27 +2930,32 @@
  "2845": {
   "name": "Get Down For Gaza",
   "date": "2024-03-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2864": {
   "name": "Harlem Throwdown",
   "date": "2024-03-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2802": {
   "name": "Who Got The Juice",
   "date": "2024-03-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2782": {
   "name": "Sintiendo el Ghetto",
   "date": "2024-03-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2757": {
   "name": "World Breaking Classic USA Qualifier",
   "date": "2024-03-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2856": {
   "name": "The Cutz Vol. 3",
