@@ -1525,22 +1525,26 @@
  "4535": {
   "name": "Juste Debout Gold",
   "date": "2023-12-15",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4567": {
   "name": "Amsterdam Breaking Championships",
   "date": "2023-12-09",
-  "status": "pending"
+  "status": "collected",
+  "battles": 14
  },
  "4559": {
   "name": "Solothurner Tanztage 2023",
   "date": "2023-12-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4590": {
   "name": "Coupe de France Breaking à Cergy-Pontoise",
   "date": "2023-12-02",
-  "status": "pending"
+  "status": "collected",
+  "battles": 14
  },
  "4592": {
   "name": "Ultimate Battle",
