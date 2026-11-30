@@ -1549,27 +1549,32 @@
  "4592": {
   "name": "Ultimate Battle",
   "date": "2023-12-02",
-  "status": "pending"
+  "status": "collected",
+  "battles": 2
  },
  "4529": {
   "name": "Battle East 23",
   "date": "2023-11-25",
-  "status": "pending"
+  "status": "collected",
+  "battles": 32
  },
  "4580": {
   "name": "Urban Essentials",
   "date": "2023-11-25",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4575": {
   "name": "IRISH National Ranking Battle",
   "date": "2023-11-19",
-  "status": "pending"
+  "status": "collected",
+  "battles": 8
  },
  "4582": {
   "name": "Romanian Breaking & Street Dance Cup 2023",
   "date": "2023-11-19",
-  "status": "pending"
+  "status": "collected",
+  "battles": 46
  },
  "4410": {
   "name": "Breakin Boundaries 2023",
