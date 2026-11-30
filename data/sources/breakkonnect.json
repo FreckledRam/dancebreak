@@ -2210,27 +2210,32 @@
  "3306": {
   "name": "Give Me Your Energy",
   "date": "2024-08-31",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3297": {
   "name": "Who Got the Props & Break Fluid",
   "date": "2024-08-31",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3286": {
   "name": "Return of Shaolin",
   "date": "2024-08-31",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3248": {
   "name": "Snipes Pro Breaking Tour presents Bboy City xxx",
   "date": "2024-08-31",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3287": {
   "name": "Square Biz",
   "date": "2024-08-24",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3246": {
   "name": "The Chicago Tribe 30th Anniversary Jam",
