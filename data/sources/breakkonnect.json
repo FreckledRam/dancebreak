@@ -1460,27 +1460,32 @@
  "3820": {
   "name": "Master the Art 16",
   "date": "2025-04-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3758": {
   "name": "STRAIGHT TO THE POINT VOL 2",
   "date": "2025-04-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3922": {
   "name": "Dollar Menu Volume 10",
   "date": "2025-04-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3923": {
   "name": "Tri-State Breaking Event 2",
   "date": "2025-03-30",
-  "status": "pending"
+  "status": "collected",
+  "battles": 13
  },
  "3914": {
   "name": "AAU SOCAL BREAKING LEAGUE - QUALIFIER #2",
   "date": "2025-03-30",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "3913": {
   "name": "Spring Breaks",

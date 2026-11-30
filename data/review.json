@@ -1195,5 +1195,14 @@
   "stage": "1vs1 D2 Top 8 KnockOut",
   "url": "https://breakkonnect.com/battle/1885/brackets",
   "reason": "7 battles decided, 6 have judge scores"
+ },
+ {
+  "source": "breakkonnect",
+  "event_id": "3923",
+  "event": "Tri-State Breaking Event 2",
+  "date": "2025-03-30",
+  "stage": "1vs1 Division 3- Novice Top 8 KnockOut",
+  "url": "https://breakkonnect.com/battle/1899/brackets",
+  "reason": "7 battles decided, 6 have judge scores"
  }
 ]
