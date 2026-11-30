@@ -2119,27 +2119,32 @@
  "4130": {
   "name": "Freedom City 5",
   "date": "2022-09-25",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "3846": {
   "name": "Breaking Austrian Youth Open (BAYO)",
   "date": "2022-09-17",
-  "status": "pending"
+  "status": "collected",
+  "battles": 60
  },
  "4080": {
   "name": "WDSF BfG Challenge Series - Montreal (Canada)",
   "date": "2022-09-04",
-  "status": "pending"
+  "status": "collected",
+  "battles": 48
  },
  "4096": {
   "name": "Le Battle Distrix",
   "date": "2022-09-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4174": {
   "name": "Shin Kong Dance Session Vol.19 Final",
   "date": "2022-09-03",
-  "status": "pending"
+  "status": "collected",
+  "battles": 4
  },
  "3804": {
   "name": "The World Battle 2022",
