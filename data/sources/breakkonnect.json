@@ -1970,27 +1970,32 @@
  "3432": {
   "name": "Desertstorm battle",
   "date": "2024-11-09",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3497": {
   "name": "Rhythmic Damage XVII",
   "date": "2024-11-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3438": {
   "name": "United in Hip Hop",
   "date": "2024-11-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3372": {
   "name": "Victory Breaks Chapter 1",
   "date": "2024-11-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3387": {
   "name": "Battle 4 Boston",
   "date": "2024-11-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3445": {
   "name": "Sol Power",
