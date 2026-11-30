@@ -2030,27 +2030,32 @@
  "3345": {
   "name": "IRON MAN JAM",
   "date": "2024-10-26",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3367": {
   "name": "Worth The Weight 16.3",
   "date": "2024-10-20",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3466": {
   "name": "If You Dare…",
   "date": "2024-10-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3241": {
   "name": "Unbreakable 4",
   "date": "2024-10-19",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3462": {
   "name": "KCS San Antonio",
   "date": "2024-10-13",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3394": {
   "name": "Pro Breaking Tour - Ft. Lauderdale, So. Florida",
