@@ -1,0 +1,240 @@
+{
+ "event": "Break Mission Community Jam Hong Kong 2024 | FLGZ 20th 2v2 Footwork Qualifier | Break Mission 1v1 HK Qualifier",
+ "source": "breakkonnect",
+ "date": "2024-01-28",
+ "year": 2024,
+ "url": "https://breakkonnect.com/event/2692",
+ "battles": [
+  {
+   "system": "PointsPerRound",
+   "red": "Bug test 3",
+   "blue": "Bug test 6",
+   "winner": "Bug test 6",
+   "judges": [
+    "Bon"
+   ],
+   "cells": {
+    "event": "Break Mission Community Jam Hong Kong 2024 | FLGZ 20th 2v2 Footwork Qualifier | Break Mission 1v1 HK Qualifier",
+    "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
+    "r1j1over": "4",
+    "r1j1redp": "6",
+    "r1j1blup": "10",
+    "breaker 1 (red)": "Bug test 3",
+    "breaker 2 (blue)": "Bug test 6",
+    "winner": "Bug test 6",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "6",
+    "breaker 2 points": "10",
+    "judge 1 name": "Bon"
+   },
+   "id": "breakkonnect-2692-1141-17213",
+   "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/17213"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Bug test 11",
+   "blue": "Bug test 6",
+   "winner": "Bug test 6",
+   "judges": [
+    "Bon"
+   ],
+   "cells": {
+    "event": "Break Mission Community Jam Hong Kong 2024 | FLGZ 20th 2v2 Footwork Qualifier | Break Mission 1v1 HK Qualifier",
+    "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
+    "r1j1over": "1",
+    "r1j1redp": "6",
+    "r1j1blup": "7",
+    "breaker 1 (red)": "Bug test 11",
+    "breaker 2 (blue)": "Bug test 6",
+    "winner": "Bug test 6",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "6",
+    "breaker 2 points": "7",
+    "judge 1 name": "Bon"
+   },
+   "id": "breakkonnect-2692-1141-17212",
+   "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/17212"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Bug test 3",
+   "blue": "Bug test 8",
+   "winner": "Bug test 3",
+   "judges": [
+    "EXPRESSION"
+   ],
+   "cells": {
+    "event": "Break Mission Community Jam Hong Kong 2024 | FLGZ 20th 2v2 Footwork Qualifier | Break Mission 1v1 HK Qualifier",
+    "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
+    "r1j1over": "-3",
+    "r1j1redp": "9",
+    "r1j1blup": "6",
+    "breaker 1 (red)": "Bug test 3",
+    "breaker 2 (blue)": "Bug test 8",
+    "winner": "Bug test 3",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "9",
+    "breaker 2 points": "6",
+    "judge 1 name": "EXPRESSION"
+   },
+   "id": "breakkonnect-2692-1141-17211",
+   "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/17211"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Bug test 11",
+   "blue": "Bug test 10",
+   "winner": "Bug test 11",
+   "judges": [
+    "Bon"
+   ],
+   "cells": {
+    "event": "Break Mission Community Jam Hong Kong 2024 | FLGZ 20th 2v2 Footwork Qualifier | Break Mission 1v1 HK Qualifier",
+    "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "breaker 1 (red)": "Bug test 11",
+    "breaker 2 (blue)": "Bug test 10",
+    "winner": "Bug test 11",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "9",
+    "judge 1 name": "Bon"
+   },
+   "id": "breakkonnect-2692-1141-17209",
+   "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/17209"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Bug test 6",
+   "blue": "Bug test 2",
+   "winner": "Bug test 6",
+   "judges": [
+    "EXPRESSION"
+   ],
+   "cells": {
+    "event": "Break Mission Community Jam Hong Kong 2024 | FLGZ 20th 2v2 Footwork Qualifier | Break Mission 1v1 HK Qualifier",
+    "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
+    "r1j1over": "-1",
+    "r1j1redp": "10",
+    "r1j1blup": "9",
+    "breaker 1 (red)": "Bug test 6",
+    "breaker 2 (blue)": "Bug test 2",
+    "winner": "Bug test 6",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "9",
+    "judge 1 name": "EXPRESSION"
+   },
+   "id": "breakkonnect-2692-1141-17210",
+   "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/17210"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Bug test 1",
+   "blue": "Bug test 3",
+   "winner": "Bug test 3",
+   "judges": [
+    "Bon"
+   ],
+   "cells": {
+    "event": "Break Mission Community Jam Hong Kong 2024 | FLGZ 20th 2v2 Footwork Qualifier | Break Mission 1v1 HK Qualifier",
+    "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
+    "r1j1over": "4",
+    "r1j1redp": "6",
+    "r1j1blup": "10",
+    "breaker 1 (red)": "Bug test 1",
+    "breaker 2 (blue)": "Bug test 3",
+    "winner": "Bug test 3",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "6",
+    "breaker 2 points": "10",
+    "judge 1 name": "Bon"
+   },
+   "id": "breakkonnect-2692-1141-17207",
+   "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/17207"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Bug test 8",
+   "blue": "Bug test 4",
+   "winner": "Bug test 8",
+   "judges": [
+    "EXPRESSION"
+   ],
+   "cells": {
+    "event": "Break Mission Community Jam Hong Kong 2024 | FLGZ 20th 2v2 Footwork Qualifier | Break Mission 1v1 HK Qualifier",
+    "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
+    "r1j1over": "-3",
+    "r1j1redp": "10",
+    "r1j1blup": "7",
+    "breaker 1 (red)": "Bug test 8",
+    "breaker 2 (blue)": "Bug test 4",
+    "winner": "Bug test 8",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "7",
+    "judge 1 name": "EXPRESSION"
+   },
+   "id": "breakkonnect-2692-1141-17208",
+   "stage": "1vs1 TEST BATTLE Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/17208"
+  }
+ ]
+}
