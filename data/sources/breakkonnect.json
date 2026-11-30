@@ -1610,27 +1610,32 @@
  "3836": {
   "name": "Salt Lake Breaking League - The Pathway to the 2025 AAU Junior Olympic Games - Event One",
   "date": "2025-03-15",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3819": {
   "name": "Twin Cities Breaking League - The Pathway to the 2025 AAU Junior Olympic Games - Event One",
   "date": "2025-03-15",
-  "status": "pending"
+  "status": "collected",
+  "battles": 22
  },
  "3702": {
   "name": "Northwest Sweet 16 Vancouver Qualifier",
   "date": "2025-03-09",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3810": {
   "name": "LI Get Down",
   "date": "2025-03-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3792": {
   "name": "AAU - SOCAL Breaking League - Event 1",
   "date": "2025-03-08",
-  "status": "pending"
+  "status": "collected",
+  "battles": 15
  },
  "3709": {
   "name": "Breaks Unlimited: Vol. 3",
