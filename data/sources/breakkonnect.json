@@ -3290,27 +3290,32 @@
  "2483": {
   "name": "VICE VERSA",
   "date": "2023-12-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2637": {
   "name": "Break-NG Monthly Sessions | Internewbie Edition",
   "date": "2023-12-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2613": {
   "name": "The Collective",
   "date": "2023-12-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2597": {
   "name": "Break Melee ed. 5",
   "date": "2023-12-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2484": {
   "name": "Capture the Breaker 8",
   "date": "2023-12-02",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2657": {
   "name": "Dance 3",
