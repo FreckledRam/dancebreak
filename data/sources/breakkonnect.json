@@ -4520,27 +4520,32 @@
  "1759": {
   "name": "Rock Champs",
   "date": "2022-01-22",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1737": {
   "name": "CYPHERST8 THROWDOWN 2022 // USA West Coast Qualifiers",
   "date": "2022-01-16",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1710": {
   "name": "Breakingz Battles",
   "date": "2021-12-18",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1706": {
   "name": "Wild 7s 10 Year Anniversary",
   "date": "2021-12-12",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1541": {
   "name": "Youth Breaking Conference 2021",
   "date": "2021-12-11",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1707": {
   "name": "Bgirl City X",
