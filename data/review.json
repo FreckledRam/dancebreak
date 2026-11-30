@@ -592,5 +592,14 @@
   "stage": "",
   "url": "https://and8.dance/en/stats/reports/3210",
   "reason": "set aside after 3 failed attempts. The site did not respond."
+ },
+ {
+  "source": "and8",
+  "event_id": "3205",
+  "event": "JDSF",
+  "date": "2019-07-07",
+  "stage": "",
+  "url": "https://and8.dance/en/stats/reports/3205",
+  "reason": "set aside after 3 failed attempts. The site did not respond."
  }
 ]
