@@ -4070,27 +4070,32 @@
  "2106": {
   "name": "KBL Season Opener",
   "date": "2023-01-28",
-  "status": "pending"
+  "status": "collected",
+  "battles": 13
  },
  "2104": {
   "name": "Event",
   "date": "2023-01-28",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2086": {
   "name": "fake 2",
   "date": "2023-01-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2085": {
   "name": "fake event",
   "date": "2023-01-17",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2041": {
   "name": "Thesis VII (2023) Battles",
   "date": "2023-01-14",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2078": {
   "name": "2ndSundays OPEN",
