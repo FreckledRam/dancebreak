@@ -1734,27 +1734,32 @@
  "4470": {
   "name": "Shin Kong Dance Session Vol.20 Final",
   "date": "2023-09-02",
-  "status": "pending"
+  "status": "collected",
+  "battles": 16
  },
  "4472": {
   "name": "NBL Challenger & Regional - Amsterdam 2023",
   "date": "2023-08-27",
-  "status": "pending"
+  "status": "collected",
+  "battles": 22
  },
  "4476": {
   "name": "Norwegian Breaking League 2 - 2023",
   "date": "2023-08-12",
-  "status": "pending"
+  "status": "collected",
+  "battles": 9
  },
  "4283": {
   "name": "The Notorious IBE 2023",
   "date": "2023-08-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4461": {
   "name": "Shin Kong Dance Session Vol.20 Prelims",
   "date": "2023-07-29",
-  "status": "pending"
+  "status": "collected",
+  "battles": 16
  },
  "4165": {
   "name": "Outbreak Europe 2023 - 20th anniversary",
