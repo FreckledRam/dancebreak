@@ -4,13 +4,13 @@
    "name": "And8",
    "url": "https://and8.dance/en/stats",
    "status": "broken",
-   "last_checked": "2026-11-30T17:56:10Z",
+   "last_checked": "2026-11-30T17:57:29Z",
    "last_changed": "2026-11-30T17:44:36Z",
    "newest_event": "Breaking K Series - 2026 Final",
    "newest_date": "2026-11-29",
-   "note": "Run cancelled: error scraping event: YOG Continental Qualifier Europe. The site did not respond. Nothing from this run was saved.",
+   "note": "Run cancelled: error scraping event: YOG Continental Qualifier Europe. The site did not respond. Nothing from this run was saved. This event has now been set aside so the next run can carry on without it.",
    "events_seen": 538,
-   "events_pending": 23,
+   "events_pending": 22,
    "detail": "RuntimeError: failed after 3 tries: GET https://and8.dance/en/stats/reports/1620/134/?data=1&x=980&y=400&w=1225&type="
   },
   "wdsf": {
