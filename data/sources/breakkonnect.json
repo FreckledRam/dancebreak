@@ -2630,27 +2630,32 @@
  "3083": {
   "name": "Dollar Menu Vol. 9",
   "date": "2024-06-01",
-  "status": "pending"
+  "status": "collected",
+  "battles": 7
  },
  "3065": {
   "name": "HHVFM NIGHT & DAY FEST",
   "date": "2024-06-01",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2706": {
   "name": "Dynamic Rockers Anniversary",
   "date": "2024-06-01",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2938": {
   "name": "Battle For New York",
   "date": "2024-05-26",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "2771": {
   "name": "Rockin' The Bay Vol 1",
   "date": "2024-05-26",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3084": {
   "name": "Cypher Studio NYC: Grand Opening",

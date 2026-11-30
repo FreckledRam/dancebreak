@@ -1,0 +1,240 @@
+{
+ "event": "Dollar Menu Vol. 9",
+ "source": "breakkonnect",
+ "date": "2024-06-01",
+ "year": 2024,
+ "url": "https://breakkonnect.com/event/3083",
+ "battles": [
+  {
+   "system": "PointsPerRound",
+   "red": "floorwalker",
+   "blue": "Flow Vitz",
+   "winner": "Flow Vitz",
+   "judges": [
+    "HenREEEEEEE!!!!!"
+   ],
+   "cells": {
+    "event": "Dollar Menu Vol. 9",
+    "stage": "1vs1 1V1 Top 8 KnockOut",
+    "r1j1over": "10",
+    "r1j1redp": "0",
+    "r1j1blup": "10",
+    "breaker 1 (red)": "floorwalker",
+    "breaker 2 (blue)": "Flow Vitz",
+    "winner": "Flow Vitz",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "0",
+    "breaker 2 points": "10",
+    "judge 1 name": "HenREEEEEEE!!!!!"
+   },
+   "id": "breakkonnect-3083-1361-27145",
+   "stage": "1vs1 1V1 Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/27145"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "HenREEEEEEE!!!!!",
+   "blue": "Flow Vitz",
+   "winner": "Flow Vitz",
+   "judges": [
+    "HenREEEEEEE!!!!!"
+   ],
+   "cells": {
+    "event": "Dollar Menu Vol. 9",
+    "stage": "1vs1 1V1 Top 8 KnockOut",
+    "r1j1over": "10",
+    "r1j1redp": "0",
+    "r1j1blup": "10",
+    "breaker 1 (red)": "HenREEEEEEE!!!!!",
+    "breaker 2 (blue)": "Flow Vitz",
+    "winner": "Flow Vitz",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "0",
+    "breaker 2 points": "10",
+    "judge 1 name": "HenREEEEEEE!!!!!"
+   },
+   "id": "breakkonnect-3083-1361-27144",
+   "stage": "1vs1 1V1 Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/27144"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Tetra",
+   "blue": "floorwalker",
+   "winner": "floorwalker",
+   "judges": [
+    "HenREEEEEEE!!!!!"
+   ],
+   "cells": {
+    "event": "Dollar Menu Vol. 9",
+    "stage": "1vs1 1V1 Top 8 KnockOut",
+    "r1j1over": "10",
+    "r1j1redp": "0",
+    "r1j1blup": "10",
+    "breaker 1 (red)": "Tetra",
+    "breaker 2 (blue)": "floorwalker",
+    "winner": "floorwalker",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "0",
+    "breaker 2 points": "10",
+    "judge 1 name": "HenREEEEEEE!!!!!"
+   },
+   "id": "breakkonnect-3083-1361-27143",
+   "stage": "1vs1 1V1 Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/27143"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Dofu",
+   "blue": "HenREEEEEEE!!!!!",
+   "winner": "HenREEEEEEE!!!!!",
+   "judges": [
+    "HenREEEEEEE!!!!!"
+   ],
+   "cells": {
+    "event": "Dollar Menu Vol. 9",
+    "stage": "1vs1 1V1 Top 8 KnockOut",
+    "r1j1over": "10",
+    "r1j1redp": "0",
+    "r1j1blup": "10",
+    "breaker 1 (red)": "Dofu",
+    "breaker 2 (blue)": "HenREEEEEEE!!!!!",
+    "winner": "HenREEEEEEE!!!!!",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "1",
+    "tie rounds": "0",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "1",
+    "tie vote count": "0",
+    "breaker 1 points": "0",
+    "breaker 2 points": "10",
+    "judge 1 name": "HenREEEEEEE!!!!!"
+   },
+   "id": "breakkonnect-3083-1361-27141",
+   "stage": "1vs1 1V1 Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/27141"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Flow Vitz",
+   "blue": "Sweet T",
+   "winner": "Flow Vitz",
+   "judges": [
+    "HenREEEEEEE!!!!!"
+   ],
+   "cells": {
+    "event": "Dollar Menu Vol. 9",
+    "stage": "1vs1 1V1 Top 8 KnockOut",
+    "r1j1over": "-10",
+    "r1j1redp": "10",
+    "r1j1blup": "0",
+    "breaker 1 (red)": "Flow Vitz",
+    "breaker 2 (blue)": "Sweet T",
+    "winner": "Flow Vitz",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "0",
+    "judge 1 name": "HenREEEEEEE!!!!!"
+   },
+   "id": "breakkonnect-3083-1361-27142",
+   "stage": "1vs1 1V1 Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/27142"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "Tetra",
+   "blue": "Albi-damned",
+   "winner": "Tetra",
+   "judges": [
+    "HenREEEEEEE!!!!!"
+   ],
+   "cells": {
+    "event": "Dollar Menu Vol. 9",
+    "stage": "1vs1 1V1 Top 8 KnockOut",
+    "r1j1over": "-10",
+    "r1j1redp": "10",
+    "r1j1blup": "0",
+    "breaker 1 (red)": "Tetra",
+    "breaker 2 (blue)": "Albi-damned",
+    "winner": "Tetra",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "0",
+    "judge 1 name": "HenREEEEEEE!!!!!"
+   },
+   "id": "breakkonnect-3083-1361-27139",
+   "stage": "1vs1 1V1 Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/27139"
+  },
+  {
+   "system": "PointsPerRound",
+   "red": "floorwalker",
+   "blue": "TV Breaks",
+   "winner": "floorwalker",
+   "judges": [
+    "HenREEEEEEE!!!!!"
+   ],
+   "cells": {
+    "event": "Dollar Menu Vol. 9",
+    "stage": "1vs1 1V1 Top 8 KnockOut",
+    "r1j1over": "-10",
+    "r1j1redp": "10",
+    "r1j1blup": "0",
+    "breaker 1 (red)": "floorwalker",
+    "breaker 2 (blue)": "TV Breaks",
+    "winner": "floorwalker",
+    "battle rounds": "1",
+    "number of judges": "1",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "0",
+    "tie rounds": "0",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "0",
+    "tie vote count": "0",
+    "breaker 1 points": "10",
+    "breaker 2 points": "0",
+    "judge 1 name": "HenREEEEEEE!!!!!"
+   },
+   "id": "breakkonnect-3083-1361-27140",
+   "stage": "1vs1 1V1 Top 8 KnockOut",
+   "url": "https://breakkonnect.com/sparring/27140"
+  }
+ ]
+}
