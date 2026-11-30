@@ -520,5 +520,14 @@
   "stage": "",
   "url": "https://and8.dance/en/stats/reports/3780",
   "reason": "set aside after 3 failed attempts. The site did not respond."
+ },
+ {
+  "source": "and8",
+  "event_id": "3927",
+  "event": "The Flyest | CDS Regional Qualifier",
+  "date": "2022-04-23",
+  "stage": "1vs1 B-Girl Top 4 Knock-Out",
+  "url": "https://and8.dance/en/stats/reports/3927/1034/?data=1&x=980&y=400&w=1225&type=r",
+  "reason": "SashaFox vs Emma: no export column for r5j1arti, r5j1inte, r5j1over, r5j1phys"
  }
 ]

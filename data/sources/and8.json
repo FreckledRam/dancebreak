@@ -2349,7 +2349,8 @@
  "3927": {
   "name": "The Flyest | CDS Regional Qualifier",
   "date": "2022-04-23",
-  "status": "pending"
+  "status": "collected",
+  "battles": 35
  },
  "3802": {
   "name": "Red Bull BC One Cypher Austria 2022",
@@ -2371,12 +2372,14 @@
  "3828": {
   "name": "National Championship on Breaking & Street Dance",
   "date": "2022-03-19",
-  "status": "pending"
+  "status": "collected",
+  "battles": 65
  },
  "3788": {
   "name": "Russian Open Breaking Championships (ROBC) 2021",
   "date": "2021-12-11",
-  "status": "pending"
+  "status": "collected",
+  "battles": 48
  },
  "3714": {
   "name": "WDSF World Championship 2021 - Paris",
@@ -2386,12 +2389,14 @@
  "3777": {
   "name": "Breaking K Series - Seoul 2021 - Final",
   "date": "2021-11-27",
-  "status": "pending"
+  "status": "collected",
+  "battles": 24
  },
  "3745": {
   "name": "SNIPES Battle of the Year International 2021",
   "date": "2021-11-21",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "3767": {
   "name": "Battle of the South 2021",
