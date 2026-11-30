@@ -4430,27 +4430,32 @@
  "1869": {
   "name": "Cypher Assault - Cypher Battle for $100",
   "date": "2022-05-08",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1880": {
   "name": "Soxi Pad 2022",
   "date": "2022-05-04",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1849": {
   "name": "APEX Breaking Battles",
   "date": "2022-04-30",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1870": {
   "name": "Workshop x Session (FUNDRAISER)",
   "date": "2022-04-24",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1833": {
   "name": "Smoke",
   "date": "2022-04-09",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "1845": {
   "name": "Cypher Assault - Cypher Contest for $100",
