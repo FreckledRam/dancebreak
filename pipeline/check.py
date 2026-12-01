@@ -125,6 +125,8 @@ def plain_reason(exc: Exception) -> str:
     name = type(exc).__name__
     if name == "ParseError":
         return "The page layout was not recognised, so the site has probably changed."
+    if "(HTTP 5" in str(exc):
+        return "The site answered with a server error."
     if "failed after" in str(exc) or name in ("ConnectError", "ReadTimeout", "ConnectTimeout", "HTTPStatusError", "TransportError"):
         return "The site did not respond."
     return "Something unexpected went wrong."
@@ -256,7 +258,8 @@ def run_source(key: str, fetch, st: dict, review: list, full: bool, limit: int, 
         traceback.print_exc()
         for (_, _), ev in seed_links:
             index[ev["id"]]["status"] = "pending"
-        finish(f"Did not run: {exc}. Nothing was scraped.", str(exc.__cause__ or exc), 0, 0, skipped=True)
+        finish(f"Did not run: {exc}. Nothing was scraped.", str(exc.__cause__ or exc), 0, 0, skipped=True,
+               error=str(exc.__cause__ or exc))
         return False
 
     RUN.update(running=True, current=key)       # tell the site a run has started before the slow part begins
@@ -289,7 +292,8 @@ def run_source(key: str, fetch, st: dict, review: list, full: bool, limit: int, 
             finish(f"Run cancelled: error scraping event: {ev['name']}. {plain_reason(exc)} "
                    "Nothing from this run was saved."
                    + (" This event has now been set aside so the next run can carry on without it." if set_aside else ""),
-                   entry["error"], 0, 0, failed=1, failed_event=ev["name"], cancelled=True)
+                   entry["error"], 0, 0, failed=1, failed_event=ev["name"], cancelled=True, error=entry["error"],
+                   set_aside=set_aside)
             return True             # worth another go: a repeat failure is set aside after MAX_ATTEMPTS
         staged.append((ev, battles, problems))
         RUN["sources"][key]["done"] = n

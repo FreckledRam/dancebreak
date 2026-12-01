@@ -324,13 +324,44 @@ function renderStatus(status, activity) {
 
   $('#runs-table tbody').innerHTML = (status.runs || []).map((r) => `<tr>
     <td style="white-space:nowrap">${esc(new Date(r.time).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }))}</td>
-    <td><span class="status ${r.ok ? 'ok' : 'error'}">${r.ok ? 'OK' : 'Error'}</span>${r.note ? `<small>${esc(r.note)}</small>` : ''}</td>
+    <td>${runResult(r)}</td>
     <td class="num">${r.events.toLocaleString()}</td><td class="num">${r.battles.toLocaleString()}</td>
-  </tr>`).join('') || '<tr><td colspan="4" class="muted">No runs yet.</td></tr>';
+  </tr>${runErrors(r)}`).join('') || '<tr><td colspan="4" class="muted">No runs yet.</td></tr>';
 
   renderQuality(status);
   renderAdded(status);
 }
+
+// Recent runs: a run with errors is a button that opens a row below it listing them.
+// Open rows are remembered by run time, because the page redraws the table every 15 seconds.
+const openRuns = new Set();
+const runId = (r) => `run-${r.time.replace(/\W/g, '')}`;
+
+function runResult(r) {
+  const word = `<span class="status ${r.ok ? 'ok' : 'error'}">${r.ok ? 'OK' : 'Error'}</span>`;
+  const note = r.note ? `<small>${esc(r.note)}</small>` : '';
+  if (!(r.errors || []).length) return word + note;
+  return `<button type="button" class="run-toggle" data-run="${esc(r.time)}" aria-expanded="${openRuns.has(r.time)}" aria-controls="${runId(r)}">${word}${note}</button>`;
+}
+
+function runErrors(r) {
+  if (!(r.errors || []).length) return '';
+  const item = (e) => {
+    const tries = e.tries > 1 ? `Tried ${e.tries} times.` : '';
+    const text = esc(e.error).replace(/https?:\/\/[^\s<]+/g, (u) => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+    return `<li><b>${esc(e.event || e.scraper)}</b><small>${[e.event && `${esc(e.scraper)}.`, tries, e.set_aside && 'Set aside.'].filter(Boolean).join(' ')}</small><p>${text}</p></li>`;
+  };
+  return `<tr class="run-errors" id="${runId(r)}"${openRuns.has(r.time) ? '' : ' hidden'}><td colspan="4"><ul>${r.errors.map(item).join('')}</ul></td></tr>`;
+}
+
+$('#runs-table').addEventListener('click', (e) => {
+  const button = e.target.closest('.run-toggle');
+  if (!button) return;
+  const open = button.getAttribute('aria-expanded') !== 'true';
+  openRuns[open ? 'add' : 'delete'](button.dataset.run);
+  button.setAttribute('aria-expanded', open);
+  document.getElementById(button.getAttribute('aria-controls')).hidden = !open;
+});
 
 // the Added tile: battles and events over the chosen stretch of runs
 function addedTile(status, last) {

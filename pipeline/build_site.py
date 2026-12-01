@@ -75,9 +75,32 @@ def quality_codes(b: dict, ev: dict) -> str:
     return codes
 
 
+def event_errors() -> dict:
+    """(source, event name) -> the last technical error, for log entries from before they carried their own."""
+    out = {}
+    for path in (store.DATA / "sources").glob("*.json"):
+        for e in json.loads(path.read_text(encoding="utf-8")).values():
+            if e.get("error"):
+                out[path.stem, e["name"]] = e["error"]
+    return out
+
+
+def add_error(run: dict, name: str, a: dict, known: dict) -> None:
+    """List a failed entry under its run. An event retried in the same run is one line with a count of tries."""
+    event = a.get("failed_event") or ""
+    error = a.get("error") or known.get((a["source"], event)) or a["text"]
+    aside = bool(a.get("set_aside")) or "set aside" in a["text"]
+    for e in run["errors"]:
+        if event and (e["scraper"], e["event"]) == (name, event):
+            e["tries"] += 1
+            e["set_aside"] = e["set_aside"] or aside
+            return
+    run["errors"].append({"scraper": name, "event": event, "tries": 1, "set_aside": aside, "error": error})
+
+
 def runs(activity: list) -> list:
-    """One row per run, newest first, from the per-source log entries."""
-    out = []
+    """One row per run, newest first, from the per-source log entries. Each run's "errors" has the detail."""
+    out, known = [], event_errors()
     for a in activity:
         if a["kind"] != "check":
             continue
@@ -87,7 +110,7 @@ def runs(activity: list) -> list:
                          else last["_t"] - t < timedelta(minutes=20))
         if not same:
             last = {"time": a["time"], "run": a.get("run"), "_t": t, "events": 0, "battles": 0, "ok": True, "note": "",
-                    "_down": set(), "_failed": {}, "_notes": []}
+                    "errors": [], "_down": set(), "_failed": {}, "_notes": [], "_cancelled": {}}
             out.append(last)
         m = re.search(r"from (\d+) events", a["text"])
         last["events"] += a["events"] if "events" in a else int(m.group(1)) if m else 0
@@ -96,10 +119,13 @@ def runs(activity: list) -> list:
         name = state.SOURCES.get(a["source"], {}).get("name", a["source"])
         old = re.search(r"(\d+) failed to parse", a["text"])
         failed = a.get("failed") or (int(old.group(1)) if old else 0)
+        if a.get("skipped") or a.get("cancelled") or a.get("listing_failed") or "Could not" in a["text"] or failed:
+            add_error(last, name, a, known)
         if a.get("skipped"):
             last["_notes"].append(f"{name} did not run: its pre-scrape check failed.")
         elif a.get("cancelled"):
-            last["_notes"].append(f"{name} run cancelled: error scraping {a.get('failed_event') or 'an event'}. Nothing saved.")
+            # counted once per event below, however many times it was tried
+            last["_cancelled"].setdefault(name, set()).add(a.get("failed_event") or "")
         elif a.get("listing_failed") or "Could not" in a["text"]:
             last["_down"].add(name)
         elif failed:
@@ -107,6 +133,8 @@ def runs(activity: list) -> list:
             last["_failed"][name] = (count + failed, event or a.get("failed_event"))
     for r in out:       # one short sentence per scraper that had trouble
         notes = r["_notes"] + [f"Could not reach {name}." for name in sorted(r["_down"])]
+        for name, events in r["_cancelled"].items():
+            notes.append(f"{name}: {len(events)} event{'' if len(events) == 1 else 's'} could not be scraped.")
         for name, (count, event) in r["_failed"].items():
             which = f": {event}" if event and count == 1 else ""
             notes.append(f"Error scraping {count} {name} event{'' if count == 1 else 's'}{which}.")

@@ -477,6 +477,22 @@ table.rank > tbody > tr.detail > td { border-radius: 8px; }
 #runs-table td, #runs-table th { padding-right: 14px; }
 #runs-table td:last-child, #runs-table th:last-child { padding-right: 2px; }
 #runs-table td:nth-child(2) { width: 100%; }
+/* a run with errors opens a row below it that lists them */
+#runs-table .run-toggle { all: unset; box-sizing: border-box; display: block; width: 100%; position: relative; padding-right: 22px; cursor: pointer; }
+#runs-table .run-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+#runs-table .run-toggle small { display: block; color: var(--muted); font-size: 13px; }
+#runs-table .run-toggle::after { content: ""; position: absolute; right: 6px; top: 7px; width: 6px; height: 6px; border: solid var(--muted);
+  border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); transition: transform .15s; }
+#runs-table .run-toggle[aria-expanded="true"]::after { transform: translateY(3px) rotate(225deg); }
+#runs-table .run-errors ul { list-style: none; margin: 0; padding: 0; }
+#runs-table .run-errors li { padding: 8px 0; }
+#runs-table .run-errors li + li { border-top: 1px solid var(--line); }
+#runs-table .run-errors b { font-weight: 600; }
+#runs-table .run-errors p { margin: 4px 0 0; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
+@media (max-width: 680px) {
+  #runs-table tr:not(.run-errors) td:first-child { white-space: normal !important; min-width: 62px; }
+  #runs-table td, #runs-table th { padding-right: 10px; letter-spacing: 0; }
+}
 
 /* the logo's third bar: the Events green, standing between the heights of the red and the blue */
 header .brand .mark { gap: 5px; }

@@ -20,6 +20,7 @@ class Fetcher:
         self.requests = 0
 
     def request(self, method: str, url: str, **kwargs) -> httpx.Response:
+        why = ""
         for attempt in range(3):
             wait = self.delay - (time.monotonic() - self._last)
             if wait > 0:
@@ -31,10 +32,11 @@ class Fetcher:
                 if resp.status_code < 500:
                     resp.raise_for_status()
                     return resp
-            except httpx.TransportError:
-                pass
+                why = f"HTTP {resp.status_code}"
+            except httpx.TransportError as exc:
+                why = type(exc).__name__
             time.sleep(5 * (attempt + 1))
-        raise RuntimeError(f"failed after 3 tries: {method} {url}")
+        raise RuntimeError(f"failed after 3 tries ({why}): {method} {url}")
 
     def get(self, url: str, **kwargs) -> str:
         return self.request("GET", url, **kwargs).text
