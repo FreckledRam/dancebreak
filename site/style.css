@@ -490,7 +490,7 @@ table.rank > tbody > tr.detail > td { border-radius: 8px; }
 #runs-table .run-errors b { font-weight: 600; }
 #runs-table .run-errors p { margin: 4px 0 0; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
 @media (max-width: 680px) {
-  #runs-table tr:not(.run-errors) td:first-child { white-space: normal !important; min-width: 62px; }
+  #runs-table tr:not(.run-errors) td:first-child { white-space: normal !important; min-width: 78px; }
   #runs-table td, #runs-table th { padding-right: 10px; letter-spacing: 0; }
 }
 
