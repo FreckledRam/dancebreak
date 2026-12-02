@@ -2658,7 +2658,9 @@
  "3205": {
   "name": "JDSF",
   "date": "2019-07-07",
-  "status": "pending"
+  "status": "failed",
+  "error": "RuntimeError: failed after 3 tries (HTTP 500): GET https://and8.dance/en/stats/reports/3205/289/?data=1&x=590&y=490&w=1225&type=",
+  "attempts": 1
  },
  "3162": {
   "name": "WDSF World Breaking Championship 2019 - Nanjing",
