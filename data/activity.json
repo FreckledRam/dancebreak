@@ -1,5 +1,37 @@
 [
  {
+  "time": "2026-12-02T21:17:58Z",
+  "kind": "check",
+  "source": "breakkonnect",
+  "text": "1335 events listed.",
+  "battles": 0,
+  "events": 0,
+  "run": "2026-12-02T16:17:52Z"
+ },
+ {
+  "time": "2026-12-02T21:17:22Z",
+  "kind": "check",
+  "source": "wdsf",
+  "text": "54 events listed.",
+  "battles": 0,
+  "events": 0,
+  "run": "2026-12-02T16:17:52Z"
+ },
+ {
+  "time": "2026-12-02T21:15:34Z",
+  "kind": "check",
+  "source": "and8",
+  "text": "572 events listed, Run cancelled: error scraping event: Silverback Open 2018. The site answered with a server error. Nothing from this run was saved.",
+  "battles": 0,
+  "events": 0,
+  "run": "2026-12-02T16:17:52Z",
+  "failed": 1,
+  "failed_event": "Silverback Open 2018",
+  "cancelled": true,
+  "error": "RuntimeError: failed after 3 tries (HTTP 500): GET https://and8.dance/en/stats/reports/2536/230/?data=1&x=615&y=615&w=1225&type=",
+  "set_aside": false
+ },
+ {
   "time": "2026-12-02T21:05:43Z",
   "kind": "check",
   "source": "and8",

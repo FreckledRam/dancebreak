@@ -8,16 +8,16 @@
    "last_changed": "2026-12-02T08:01:28Z",
    "newest_event": "Red Bull BC One World Final Toronto 2026",
    "newest_date": "2026-11-29",
-   "note": "Run cancelled: error scraping event: BOTY International 2018. The site answered with a server error. Nothing from this run was saved. This event has now been set aside so the next run can carry on without it.",
+   "note": "Run cancelled: error scraping event: Silverback Open 2018. The site answered with a server error. Nothing from this run was saved.",
    "events_seen": 539,
    "events_pending": 9,
-   "detail": "RuntimeError: failed after 3 tries (HTTP 500): GET https://and8.dance/en/stats/reports/2884/248/?data=1&x=615&y=615&w=1225&type="
+   "detail": "RuntimeError: failed after 3 tries (HTTP 500): GET https://and8.dance/en/stats/reports/2536/230/?data=1&x=615&y=615&w=1225&type="
   },
   "wdsf": {
    "name": "WDSF",
    "url": "https://www.worlddancesport.org/Calendar/Results?DisciplineIds=104",
    "status": "ok",
-   "last_checked": "2026-12-02T08:01:31Z",
+   "last_checked": "2026-12-02T21:17:22Z",
    "last_changed": "2026-11-30T18:16:01Z",
    "newest_event": "WDSF Continental Championship Breaking - Hong Kong, China 2026",
    "newest_date": "2026-11-22",
@@ -30,7 +30,7 @@
    "name": "Break Konnect",
    "url": "https://breakkonnect.com/events",
    "status": "ok",
-   "last_checked": "2026-12-02T08:01:33Z",
+   "last_checked": "2026-12-02T21:17:58Z",
    "last_changed": "2026-11-30T19:01:44Z",
    "newest_event": "Furious Styles Crew 33yr Anniversary",
    "newest_date": "2026-11-27",
