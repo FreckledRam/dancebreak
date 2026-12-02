@@ -43,3 +43,31 @@ def test_no_battle():
 if __name__ == "__main__":      # regenerate expected output after a deliberate parser change
     for name in BATTLES:
         (FIX / f"{name}.json").write_text(json.dumps(parsed(name), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+class Clicks:
+    """A fake fetcher for one Final bracket: the first click is a battle, the second fails, the rest are empty."""
+    def __init__(self, broken):
+        self.broken, self.battle = broken, (FIX / "threefold.html").read_text(encoding="utf-8")
+
+    def get(self, url):
+        if "data=1" not in url:
+            return "<html>stage</html>"
+        if "x=980&y=400" in url:
+            if self.broken == "all":
+                raise RuntimeError("failed after 3 tries (HTTP 500): GET " + url)
+            return self.battle
+        if self.broken == "one" and "x=615&y=280" in url:
+            raise RuntimeError("failed after 3 tries (HTTP 500): GET " + url)
+        return ""
+
+
+def test_broken_click_skips_one_battle():
+    found, problems = and8.scrape_stage(Clicks("one"), "https://x/en/stats/reports/1/2/r/", "Final KnockOut")
+    assert len(found) == 1
+    assert len(problems) == 1 and "could not be loaded" in problems[0] and "x=615&y=280" in problems[0]
+
+
+def test_nothing_loaded_still_fails():
+    with pytest.raises(RuntimeError):
+        and8.scrape_stage(Clicks("all"), "https://x/en/stats/reports/1/2/r/", "Final KnockOut")

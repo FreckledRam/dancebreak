@@ -282,13 +282,26 @@ def scrape_stage(fetch, stage_url: str, label: str, save=None) -> tuple[list[dic
             seen.add(_signature(battle))
             found.append({**battle, "url": url, "group": group})
 
+    failed = []
+
+    def click(url: str) -> str | None:
+        """One battle link. And8 answers some old bracket clicks with a server error every time: skip just
+        that one and keep the rest of the stage, so a single broken battle cannot sink a whole event."""
+        try:
+            return fetch.get(url)
+        except RuntimeError as exc:
+            failed.append((url, str(exc)))
+            return None
+
     groups = HTMLParser(page).css("div.RR_Group")
     if groups:
         for group in groups:
             name = group.css_first("div.RR_open_hide")
             name = name.text(strip=True) if name else ""
             for n, link in enumerate(group.css("a.rr_battles"), 1):
-                html = fetch.get(link.attributes["href"])
+                html = click(link.attributes["href"])
+                if html is None:
+                    continue
                 save(f"{name or 'group'}-{n}.html".replace(" ", "_"), html)
                 add(html, link.attributes["href"], name)
     elif re.search(r"smoke", label, re.I):
@@ -301,11 +314,18 @@ def scrape_stage(fetch, stage_url: str, label: str, save=None) -> tuple[list[dic
         base = re.sub(r"/r/?$", "/", stage_url)
         for x, y in BRACKET_POINTS[size]:
             url = f"{base}?data=1&x={x}&y={y}&w=1225&type={'r' if new_style else ''}"
-            html = fetch.get(url)
+            html = click(url)
+            if html is None:
+                continue
             if "dancer1_h" in html:
                 save(f"x{x}y{y}.html", html)
             add(html, url)
 
+    if failed and not found:
+        raise RuntimeError(failed[0][1])    # nothing loaded at all: more likely the site is down, so retry later
+    for url, why in failed:
+        problems.append(f"one battle link could not be loaded and was skipped, so this stage may be missing a battle. "
+                        f"{why.split(':')[0]}: {url}")
     if stated and int(stated.group(1)) != len(found) + len(byes):
         problems.append(f"page says {stated.group(1)} battles, found {len(found)}")
     elif not found:
