@@ -532,15 +532,6 @@
  },
  {
   "source": "and8",
-  "event_id": "3630",
-  "event": "Austrian Breaking Championships 2021",
-  "date": "2021-06-05",
-  "stage": "",
-  "url": "https://and8.dance/en/stats/reports/3630",
-  "reason": "set aside after 3 failed attempts. The site did not respond."
- },
- {
-  "source": "and8",
   "event_id": "3664",
   "event": "BC One Austra 2021",
   "date": "2021-05-21",
@@ -1231,5 +1222,14 @@
   "stage": "1vs1 1v1 Bboy/Bgirl Top 16 KnockOut",
   "url": "https://breakkonnect.com/battle/1151/brackets",
   "reason": "15 battles decided, 1 have judge scores"
+ },
+ {
+  "source": "and8",
+  "event_id": "3630",
+  "event": "Austrian Breaking Championships 2021",
+  "date": "2021-06-05",
+  "stage": "",
+  "url": "https://and8.dance/en/stats/reports/3630",
+  "reason": "set aside after 3 failed attempts. The site answered with a server error."
  }
 ]
