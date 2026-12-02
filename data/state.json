@@ -3,15 +3,15 @@
   "and8": {
    "name": "And8",
    "url": "https://and8.dance/en/stats",
-   "status": "ok",
-   "last_checked": "2026-12-02T16:19:37Z",
+   "status": "broken",
+   "last_checked": "2026-12-02T16:34:37Z",
    "last_changed": "2026-12-02T08:01:28Z",
    "newest_event": "Red Bull BC One World Final Toronto 2026",
    "newest_date": "2026-11-29",
-   "note": null,
+   "note": "Run cancelled: error scraping event: Austrian Breaking Championships 2021. The site answered with a server error. Nothing from this run was saved.",
    "events_seen": 539,
-   "events_pending": 0,
-   "detail": null
+   "events_pending": 18,
+   "detail": "RuntimeError: failed after 3 tries (HTTP 500): GET https://and8.dance/en/stats/reports/3630/364/?data=1&x=615&y=175&w=1225&type="
   },
   "wdsf": {
    "name": "WDSF",
