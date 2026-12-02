@@ -2517,9 +2517,9 @@
  "3545": {
   "name": "SVJ 2020",
   "date": "2020-07-18",
-  "status": "failed",
+  "status": "skipped",
   "error": "RuntimeError: failed after 3 tries (HTTP 500): GET https://and8.dance/en/stats/reports/3545/353/?data=1&x=615&y=615&w=1225&type=",
-  "attempts": 2
+  "attempts": 3
  },
  "3568": {
   "name": "Taipei Bboy City 2020 Fight Covid19 1vs1 Live Stream",

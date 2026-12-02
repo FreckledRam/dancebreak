@@ -532,15 +532,6 @@
  },
  {
   "source": "and8",
-  "event_id": "3545",
-  "event": "SVJ 2020",
-  "date": "2020-07-18",
-  "stage": "",
-  "url": "https://and8.dance/en/stats/reports/3545",
-  "reason": "set aside after 3 failed attempts. The site did not respond."
- },
- {
-  "source": "and8",
   "event_id": "3155",
   "event": "Undisputed 2019",
   "date": "2019-12-14",
@@ -1230,6 +1221,15 @@
   "date": "2021-05-21",
   "stage": "",
   "url": "https://and8.dance/en/stats/reports/3664",
+  "reason": "set aside after 3 failed attempts. The site answered with a server error."
+ },
+ {
+  "source": "and8",
+  "event_id": "3545",
+  "event": "SVJ 2020",
+  "date": "2020-07-18",
+  "stage": "",
+  "url": "https://and8.dance/en/stats/reports/3545",
   "reason": "set aside after 3 failed attempts. The site answered with a server error."
  }
 ]
