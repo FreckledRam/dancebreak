@@ -532,15 +532,6 @@
  },
  {
   "source": "and8",
-  "event_id": "3210",
-  "event": "BIS 2019",
-  "date": "2019-09-01",
-  "stage": "",
-  "url": "https://and8.dance/en/stats/reports/3210",
-  "reason": "set aside after 3 failed attempts. The site did not respond."
- },
- {
-  "source": "and8",
   "event_id": "3205",
   "event": "JDSF",
   "date": "2019-07-07",
@@ -1230,6 +1221,15 @@
   "date": "2019-10-25",
   "stage": "",
   "url": "https://and8.dance/en/stats/reports/3088",
+  "reason": "set aside after 3 failed attempts. The site answered with a server error."
+ },
+ {
+  "source": "and8",
+  "event_id": "3210",
+  "event": "BIS 2019",
+  "date": "2019-09-01",
+  "stage": "",
+  "url": "https://and8.dance/en/stats/reports/3210",
   "reason": "set aside after 3 failed attempts. The site answered with a server error."
  }
 ]

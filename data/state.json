@@ -4,13 +4,13 @@
    "name": "And8",
    "url": "https://and8.dance/en/stats",
    "status": "broken",
-   "last_checked": "2026-12-02T20:08:53Z",
+   "last_checked": "2026-12-02T20:27:12Z",
    "last_changed": "2026-12-02T08:01:28Z",
    "newest_event": "Red Bull BC One World Final Toronto 2026",
    "newest_date": "2026-11-29",
-   "note": "Run cancelled: error scraping event: BIS 2019. The site answered with a server error. Nothing from this run was saved.",
+   "note": "Run cancelled: error scraping event: BIS 2019. The site answered with a server error. Nothing from this run was saved. This event has now been set aside so the next run can carry on without it.",
    "events_seen": 539,
-   "events_pending": 12,
+   "events_pending": 11,
    "detail": "RuntimeError: failed after 3 tries (HTTP 500): GET https://and8.dance/en/stats/reports/3210/307/?data=1&x=615&y=615&w=1225&type="
   },
   "wdsf": {
