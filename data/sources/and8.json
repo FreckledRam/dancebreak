@@ -3117,5 +3117,10 @@
   "date": "2015-06-25",
   "status": "nothing_to_collect",
   "battles": 0
+ },
+ "5326": {
+  "name": "Red Bull BC One World Final Toronto 2026",
+  "date": "2026-11-29",
+  "status": "pending"
  }
 }

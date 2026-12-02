@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:23:30Z",
+ "updated": "2026-12-02T07:58:45Z",
  "upcoming": [
   {
    "source": "and8",
@@ -248,7 +248,7 @@
    "start": "2027-03-06",
    "end": "2027-03-06",
    "url": "https://and8.dance/en/e/5756",
-   "place": "34020 Triest, Italy",
+   "place": "Triest / Montedoro Shopping Center, Italy",
    "image": null
   },
   {
@@ -295,10 +295,10 @@
    "source": "and8",
    "id": "5760",
    "name": "BATALHA DA LAJE 2027",
-   "start": "2027-03-26",
-   "end": "2027-03-28",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
    "url": "https://and8.dance/en/e/5760",
-   "place": "Brazil",
+   "place": "RUA 3, VIDIGAL - RIO DE JANEIRO - RJ BRAZIL, Brazil",
    "image": null
   },
   {
@@ -528,10 +528,24 @@
  ],
  "headlines": [
   {
+   "title": "Video. Jet Leg and Syssy crowned breaking world champions in Toronto",
+   "source": "Euronews.com",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFJ3QUhpdHR4NHRORFlVRGN1d2ZvUmJ5THBXenpWNUtzN3ZVN2RGVXRCNkpqNUFNZ2lTZDg4ajRuWDh2UlFWQkRmdkxXY2FVcmJDVWVqYzNCdUM1ZWJKblRmNjkwZkxjMGNYLUFCTHZUMkZmQmgxV3JVNlo0SW1iemlMTUVaeU1ZdGIwQ3cwTzhmb3ZSUGNHZHJYT3hvaUppbTVSZnVYdTltdHZYQVRUeHpB?oc=5",
+   "image": null
+  },
+  {
    "title": "B-Boy Kim Jong-ho Reclaims Breaking K Final Title and National Team Spot After 5 Years",
    "source": "news.sbs.co.kr",
    "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84RGluNFlPV184MXh0OXNIN3ljSEtEY1R1VDJxMGpXRGdha242US1yVWwwc2dCOWRBaDRCdVNQUERpWkF0b1VSX3R5QmZHYVY3Q2hieVQxWFRZU04xTW1LMHVOQnc3Zw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwT2tQdFY2N3JVbGpzWTJEMFZJcjJLUmk5cVVGcVBPYjF6dEZiNklvbXhOeWw3QlpOQmxiel9DcHV0RUZxVVE2cXhqMzBjNS1JQ20zY1ZZZEltVjdXVnNZSzI2bXhsb05PY0VmNEVB?oc=5",
+   "image": null
+  },
+  {
+   "title": "The Red Bull BC One Champions Hall of Fame",
+   "source": "Red Bull",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96bjB2RHFHTjBjR3JLbW5WTWN2eGFZSFJjdzMyZURsaUN3UnZuMWw1WWdWSHc1WnhxMjVYY3ptazV0cTRBa3VaZG8ydGRtMTIwSnZfdkRDX3NfVkFzMmNmOHN3Vnh4UUJiMHBPbWFoRG9LQ0x1YWc?oc=5",
    "image": null
   },
   {
@@ -542,24 +556,17 @@
    "image": null
   },
   {
+   "title": "Red Bull BC One Cypher UK 2026",
+   "source": "Red Bull",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nQ0xDNEd0cTlGZ0xjMVJkUEdpQUNLSWRNQ0ZXQ0oyS2Z4LWJVOW0tTjRmYm43dE95OXR0Vjk5blhPNjFleXFmRkZXVG9mS2Vmay1CRGZxaFNYRXdPdmkxOU5oVWt0UQ?oc=5",
+   "image": null
+  },
+  {
    "title": "What the Red Bull BC One World Final judges are looking for in a champion",
    "source": "Red Bull",
-   "date": "2026-11-24",
+   "date": "2026-11-23",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsaC1yeDBzSGVvNFItRUE0U19TYUd3czdWeXEya09BVE5Ycm8zTjdaS1l4c2xzNzBHeHlLaHIyOXYteDRrS29hRVJFQXJXc3FpQWdmZzh6ajM5NkFFakxaLTZ6eVdocXIyRkJpQWlIMGtHV0NDTUE?oc=5",
-   "image": null
-  },
-  {
-   "title": "Khenobu: The Quest To Conquer",
-   "source": "Red Bull",
-   "date": "2026-11-20",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1udHR1Q0l6N3FDZGdNbkZRN2w4SWJocGJRUFg3V25KLW1OcXVPSFFySVNUUTdYNEcwODRtUXNELU1nSXRGQjBFNHhMaUpGMVhRYlQyRHdVR3RsZE04a0ZfcGtGZ1FtamhGVTBQN2JzcU9qLVVrNlFBc1pQRQ?oc=5",
-   "image": null
-  },
-  {
-   "title": "Red Bull BC One All Stars presents Korean B-Boys",
-   "source": "Red Bull",
-   "date": "2026-11-20",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ0x6eVo2TnZpMVNWeklOR0YwTmw4MEQ0U0liaDExZXo3QzlCUzRmd1VKc3JucDZJU2F3b293SmgtUUxSamZtaTYxaExrUTRUWEtEQl9Jak5TNXNYUE5ka2Y5UkVaRWZRbEJMTXlfTFFhM2hsemxsOEZ4MlM5d25OaFRjc05zWEFYODV1Wk1n?oc=5",
    "image": null
   },
   {
@@ -570,6 +577,20 @@
    "image": null
   },
   {
+   "title": "Bomba Beach: B-Boy Niek Traa video – extra",
+   "source": "Red Bull",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQWxoOG1PTEJSZTJKQkJNRDFKUTJGN1o0NkZxVDg5MDRvRGRCQ25rVVREY0FuMzNJaTY3T3kyWTBESVhNRmFRRGN5NzVkdVNHTVBNMHNOZWZ0QXFCYXFLZnpBNm54c0NtYkh1QnB5THFWYnNWbjBqQVZHdExxaXJYd1ppdlRVNTNiUHNB?oc=5",
+   "image": null
+  },
+  {
+   "title": "Red Bull BC One All Stars presents Korean B-Boys",
+   "source": "Red Bull",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ0x6eVo2TnZpMVNWeklOR0YwTmw4MEQ0U0liaDExZXo3QzlCUzRmd1VKc3JucDZJU2F3b293SmgtUUxSamZtaTYxaExrUTRUWEtEQl9Jak5TNXNYUE5ka2Y5UkVaRWZRbEJMTXlfTFFhM2hsemxsOEZ4MlM5d25OaFRjc05zWEFYODV1Wk1n?oc=5",
+   "image": null
+  },
+  {
    "title": "True Filipino Hustler: B-boy Haslah",
    "source": "Red Bull",
    "date": "2026-11-20",
@@ -577,10 +598,10 @@
    "image": null
   },
   {
-   "title": "Learn to breakdance with Mikel: The Indian Step",
+   "title": "The 8 basic elements of breaking every beginner should know",
    "source": "Red Bull",
-   "date": "2026-11-20",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdTZPVkdSanVmZHAwckthbzNyRThGZDBTSG9Sdi1xNms4Wm1Oa0o5S1ZpcGEwM2Z3R0dLRzE0Q09ZNGpDNlF1c0lTS2hYYm8wZ25kVnNxVFlDOWZPY3c4OG0wSEhDVkRBb3dDZnE0QktiUW94SHo4QXJyUnRRbk1JT2NDaDFYNGxURHVjY3FyaHpJMnFsUHY5UkFJd2F6TmR1NjVuNlozUQ?oc=5",
+   "date": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BWVBRajh3cFhqWGQySlp0UnFLemFvbndrNTh6RGVEU3VBY3YwemxaNEszQlRzOElLazhHM0lXMjk5WVpxWTlCVXlQWGEtREMxQks2OUlZSWgyQlVIWTQxeXZHVTZwWVdHQVY0SkVYSUlJNkpVbDZNRTBXZw?oc=5",
    "image": null
   }
  ],
