@@ -2493,9 +2493,9 @@
  "3664": {
   "name": "BC One Austra 2021",
   "date": "2021-05-21",
-  "status": "failed",
+  "status": "skipped",
   "error": "RuntimeError: failed after 3 tries (HTTP 500): GET https://and8.dance/en/stats/reports/3664/361/?data=1&x=935&y=610&w=1225&type=",
-  "attempts": 2
+  "attempts": 3
  },
  "3671": {
   "name": "CAMPIONATUL NAȚIONAL DE BREAKING",
