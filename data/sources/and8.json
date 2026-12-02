@@ -938,7 +938,8 @@
  "5759": {
   "name": "Breaking K Series - 2026 Final",
   "date": "2026-11-29",
-  "status": "pending"
+  "status": "collected",
+  "battles": 72
  },
  "5735": {
   "name": "Castle Rock Jam - Kids Edition 2026",
@@ -3121,6 +3122,7 @@
  "5326": {
   "name": "Red Bull BC One World Final Toronto 2026",
   "date": "2026-11-29",
-  "status": "pending"
+  "status": "collected",
+  "battles": 14
  }
 }
