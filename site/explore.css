@@ -94,3 +94,12 @@ table.stat th[scope=row] { font-size: 14px; border-bottom: 1px solid var(--line)
 .ev .ev { left: 22px; max-width: min(944px, calc(100vw - 136px)); }
 @media (max-width: 680px) { .ev .ev { max-width: calc(100vw - 128px); } }
 @media (min-width: 681px) and (max-width: 1000px) { table.grid thead th, #battles table.grid thead th { font-size: 11px; } }
+
+/* Explore only: dropdowns slide down and fade in as they open */
+@keyframes drop { from { opacity: 0; transform: translateY(-6px); } }
+#explore .fields:not([hidden]), #explore #compare-dates:not([hidden]), #explore .result .raw:not([hidden]) { animation: drop .2s ease-out; }
+#explore tr.detail > td { animation: drop .22s ease-out; }
+body:has(#explore:not([hidden])) #colmenu { animation: drop .16s ease-out; }
+@media (prefers-reduced-motion: reduce) {
+  #explore .fields, #explore #compare-dates, #explore .result .raw, #explore tr.detail > td, #colmenu { animation: none !important; }
+}
