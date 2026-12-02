@@ -532,15 +532,6 @@
  },
  {
   "source": "and8",
-  "event_id": "3155",
-  "event": "Undisputed 2019",
-  "date": "2019-12-14",
-  "stage": "",
-  "url": "https://and8.dance/en/stats/reports/3155",
-  "reason": "set aside after 3 failed attempts. The site did not respond."
- },
- {
-  "source": "and8",
   "event_id": "3244",
   "event": "Malmö Hip-Hop Weekend 2019",
   "date": "2019-11-01",
@@ -1230,6 +1221,15 @@
   "date": "2020-07-18",
   "stage": "",
   "url": "https://and8.dance/en/stats/reports/3545",
+  "reason": "set aside after 3 failed attempts. The site answered with a server error."
+ },
+ {
+  "source": "and8",
+  "event_id": "3155",
+  "event": "Undisputed 2019",
+  "date": "2019-12-14",
+  "stage": "",
+  "url": "https://and8.dance/en/stats/reports/3155",
   "reason": "set aside after 3 failed attempts. The site answered with a server error."
  }
 ]
