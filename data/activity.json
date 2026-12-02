@@ -1,5 +1,19 @@
 [
  {
+  "time": "2026-12-02T20:55:53Z",
+  "kind": "check",
+  "source": "and8",
+  "text": "572 events listed, Run cancelled: error scraping event: BOTY International 2018. The site answered with a server error. Nothing from this run was saved.",
+  "battles": 0,
+  "events": 0,
+  "run": "2026-12-02T16:17:52Z",
+  "failed": 1,
+  "failed_event": "BOTY International 2018",
+  "cancelled": true,
+  "error": "RuntimeError: failed after 3 tries (HTTP 500): GET https://and8.dance/en/stats/reports/2884/248/?data=1&x=615&y=615&w=1225&type=",
+  "set_aside": false
+ },
+ {
   "time": "2026-12-02T20:46:03Z",
   "kind": "check",
   "source": "and8",

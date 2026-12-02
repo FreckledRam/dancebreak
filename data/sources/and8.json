@@ -2754,7 +2754,7 @@
   "date": "2018-11-17",
   "status": "failed",
   "error": "RuntimeError: failed after 3 tries (HTTP 500): GET https://and8.dance/en/stats/reports/2884/248/?data=1&x=615&y=615&w=1225&type=",
-  "attempts": 1
+  "attempts": 2
  },
  "2924": {
   "name": "Freestyle Session 2018",
