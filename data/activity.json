@@ -1,5 +1,19 @@
 [
  {
+  "time": "2026-12-02T16:51:18Z",
+  "kind": "check",
+  "source": "and8",
+  "text": "572 events listed, Run cancelled: error scraping event: Austrian Breaking Championships 2021. The site answered with a server error. Nothing from this run was saved.",
+  "battles": 0,
+  "events": 0,
+  "run": "2026-12-02T16:17:52Z",
+  "failed": 1,
+  "failed_event": "Austrian Breaking Championships 2021",
+  "cancelled": true,
+  "error": "RuntimeError: failed after 3 tries (HTTP 500): GET https://and8.dance/en/stats/reports/3630/364/?data=1&x=615&y=175&w=1225&type=",
+  "set_aside": false
+ },
+ {
   "time": "2026-12-02T16:34:37Z",
   "kind": "check",
   "source": "and8",
