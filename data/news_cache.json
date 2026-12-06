@@ -140,17 +140,9 @@
    "breaking": true,
    "place": ""
   },
-  "5744": {
-   "breaking": true,
-   "place": "Dessau, Germany"
-  },
   "5746": {
    "breaking": true,
    "place": "Ostend, Belgium"
-  },
-  "5747": {
-   "breaking": false,
-   "place": ""
   },
   "5742": {
    "breaking": false,
@@ -239,6 +231,14 @@
   "5775": {
    "breaking": true,
    "place": ""
+  },
+  "5781": {
+   "breaking": true,
+   "place": "Gent, Belgium"
+  },
+  "5782": {
+   "breaking": true,
+   "place": "Celje, Slovenia"
   }
  }
 }

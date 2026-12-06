@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:46:40Z",
+ "updated": "2026-12-06T18:43:36Z",
  "upcoming": [
   {
    "source": "and8",
@@ -19,16 +19,6 @@
    "end": "2026-12-06",
    "url": "https://www.worlddancesport.org/Events/Paris-France-04122026-06122026-8805",
    "place": "Paris, France",
-   "image": null
-  },
-  {
-   "source": "and8",
-   "id": "5744",
-   "name": "Dancing Dessau 2026",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://and8.dance/en/e/5744",
-   "place": "Dessau, Germany",
    "image": null
   },
   {
@@ -243,6 +233,16 @@
   },
   {
    "source": "and8",
+   "id": "5781",
+   "name": "Red Bull BC One Cypher Belgium 2027",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "url": "https://and8.dance/en/e/5781",
+   "place": "Gent, Belgium",
+   "image": null
+  },
+  {
+   "source": "and8",
    "id": "5756",
    "name": "Breaking Bora Battle 2027",
    "start": "2027-03-06",
@@ -413,6 +413,16 @@
   },
   {
    "source": "and8",
+   "id": "5782",
+   "name": "Original Break the Floor 2027",
+   "start": "2027-07-02",
+   "end": "2027-07-03",
+   "url": "https://and8.dance/en/e/5782",
+   "place": "Celje, Slovenia",
+   "image": null
+  },
+  {
+   "source": "and8",
    "id": "5652",
    "name": "Dance! All In 2026!",
    "start": "2027-07-03",
@@ -484,6 +494,13 @@
  ],
  "features": [
   {
+   "title": "Historic Night in Paris: Breaking and Hip Hop Unite to Crown New World Champions at the Adidas Arena",
+   "source": "WDSF",
+   "date": "2026-12-06",
+   "url": "https://www.worlddancesport.org/News/wdsf-world-championships-paris-2026-day-2-breaking-hip-hop-recap-3981",
+   "image": "https://www.worlddancesport.org/media/a83e0de4-5ddc-43a4-89b7-b518009f952f/480x280/landscape/dsc_3579.jpg"
+  },
+  {
    "title": "Paris Welcomes the World: 1st Day of the 2026 WDSF World Championships Breaking & Hip-Hop Freestyle",
    "source": "WDSF",
    "date": "2026-12-04",
@@ -517,16 +534,23 @@
    "date": "2026-11-20",
    "url": "https://www.worlddancesport.org/News/2026-wdsf-world-championships-breaking-paris-olympic-reunion-3970",
    "image": "https://www.worlddancesport.org/media/31841695-6bc8-4df6-a3a5-b5080094d15e/480x280/landscape/2026-wdsf-world-champs-paris-2026_olympic-stars-converge-article_16x9.jpg.jpeg"
-  },
-  {
-   "title": "Hiyo and Holy Rain Crowned Gold Medallists Before IOC President Kirsty Coventry as Breaking Concludes at the 2026 Youth Olympic Games",
-   "source": "WDSF",
-   "date": "2026-11-13",
-   "url": "https://www.worlddancesport.org/News/newsdakar-2026-youth-olympic-games-breaking-finals-hiyo-holy-rain-gold-3967",
-   "image": "https://www.worlddancesport.org/media/fac3ffb2-fb73-4f76-ada7-b5010186ebd8/480x280/landscape/hal09500.jpg"
   }
  ],
  "headlines": [
+  {
+   "title": "B-Girl Royal defends Breaking World Championship in Paris",
+   "source": "News.com.au",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS1Y3YlIxSHpnRnI2cHpEVEJGWVZ2VkYxNGV6eVNrQVBVMzYwTU9PdnlGU0xPWmFfb2piYmdFWTFnRHVLclNzMzEtak9zV19LSEdvUzdFbnp0NWpscVZEUGliM0hWZk1hX242b3NzdUZWeVJmeDM0X25WTXllTXlfMHBpVDQ2bTlTcWQ4R0FCU01HMzVUQ005Zm5neGdPaTB0SGhLaWI3U3hpcWtzZjhobUJxOUVPZS14SWVGN3ExclZSV3RuWVY0WdIByAFBVV95cUxOS1Y3YlIxSHpnRnI2cHpEVEJGWVZ2VkYxNGV6eVNrQVBVMzYwTU9PdnlGU0xPWmFfb2piYmdFWTFnRHVLclNzMzEtak9zV19LSEdvUzdFbnp0NWpscVZEUGliM0hWZk1hX242b3NzdUZWeVJmeDM0X25WTXllTXlfMHBpVDQ2bTlTcWQ4R0FCU01HMzVUQ005Zm5neGdPaTB0SGhLaWI3U3hpcWtzZjhobUJxOUVPZS14SWVGN3ExclZSV3RuWVY0WQ?oc=5",
+   "image": null
+  },
+  {
+   "title": "Guo Pu Defends Women's Breaking Title in Paris",
+   "source": "Wisevoter",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTWZ0dzVLNUdPRl9oRndXZ1haWXllS29BbGdfZ1ZVZE9qd2hKRmFKaDhBcms5SzJXSXRGZkJvYzlXdWszNlVCVEJ2NjlzWTVTZ1hjZDFBQlFXNUZlR1Vlb2FsTmttZWM5c2lvSy0zWnZvYkE2M2xnOTZMZFF6dWdmU2g0ZEFlMFN5?oc=5",
+   "image": null
+  },
   {
    "title": "Video. Jet Leg and Syssy crowned breaking world champions in Toronto",
    "source": "Euronews.com",
@@ -565,7 +589,7 @@
   {
    "title": "Who's made it to the Red Bull BC One World Final 2026?",
    "source": "Red Bull",
-   "date": "2026-11-28",
+   "date": "2026-11-27",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HeWg5WFVxVWp1OFRhb0cwNXJzTDFMMFZqYlF5SzFibk1CLUpvWVo1RjBBc2Z5dVZ3U1ptaGE2QTV0UmZzcnJBVWdiQjlTSFhQRUVuOUVoNjVoek90VlhKdE1pMUtPdE1JNUZUaWRSM2wxc3M?oc=5",
    "image": null
   }
