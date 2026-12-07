@@ -1,9 +1,5 @@
 {
  "and8": {
-  "5632": {
-   "breaking": true,
-   "place": ""
-  },
   "5708": {
    "breaking": true,
    "place": "Erfurt, Germany"
@@ -151,10 +147,6 @@
   "5745": {
    "breaking": false,
    "place": ""
-  },
-  "5750": {
-   "breaking": true,
-   "place": "Saarbrücken, Germany"
   },
   "5749": {
    "breaking": true,

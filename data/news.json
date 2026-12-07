@@ -1,36 +1,6 @@
 {
- "updated": "2026-12-06T18:43:36Z",
+ "updated": "2026-12-07T23:50:13Z",
  "upcoming": [
-  {
-   "source": "and8",
-   "id": "5632",
-   "name": "WDSF World Championshipts - Paris - France",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "url": "https://and8.dance/en/e/5632",
-   "place": "Paris, France",
-   "image": null
-  },
-  {
-   "source": "wdsf",
-   "id": "8805",
-   "name": "World Championships",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "url": "https://www.worlddancesport.org/Events/Paris-France-04122026-06122026-8805",
-   "place": "Paris, France",
-   "image": null
-  },
-  {
-   "source": "and8",
-   "id": "5750",
-   "name": "Fortuna Breaking Battle 2026",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "url": "https://and8.dance/en/e/5750",
-   "place": "Saarbrücken, Germany",
-   "image": null
-  },
   {
    "source": "and8",
    "id": "5683",
@@ -494,6 +464,13 @@
  ],
  "features": [
   {
+   "title": "Grand Finale in Paris: Shigekix Defends Breaking World Title as Rubix Completes Historic Triple Crown in Hip-Hop Freestyle at the Adidas Arena",
+   "source": "WDSF",
+   "date": "2026-12-07",
+   "url": "https://www.worlddancesport.org/News/wdsf-world-championships-paris-2026-finale-rubix-shigekix-recap-3982",
+   "image": "https://www.worlddancesport.org/media/09d83277-702a-4472-9b7a-b5190004a2ad/480x280/landscape/dsc_5140.jpg"
+  },
+  {
    "title": "Historic Night in Paris: Breaking and Hip Hop Unite to Crown New World Champions at the Adidas Arena",
    "source": "WDSF",
    "date": "2026-12-06",
@@ -527,13 +504,6 @@
    "date": "2026-11-23",
    "url": "https://www.worlddancesport.org/News/2026-wdsf-asian-championships-breaking-adult-hong-kong-recap-3974",
    "image": "https://www.worlddancesport.org/media/399fbe19-bfcb-4307-ab7f-b50b013ddf11/480x280/landscape/0z0a5426-opq5224398046.jpg"
-  },
-  {
-   "title": "Olympic Generations Unite in Paris for 2026 WDSF World Championships Breaking Adult as Momentum Builds for ‘Breaking for Brisbane 2032’",
-   "source": "WDSF",
-   "date": "2026-11-20",
-   "url": "https://www.worlddancesport.org/News/2026-wdsf-world-championships-breaking-paris-olympic-reunion-3970",
-   "image": "https://www.worlddancesport.org/media/31841695-6bc8-4df6-a3a5-b5080094d15e/480x280/landscape/2026-wdsf-world-champs-paris-2026_olympic-stars-converge-article_16x9.jpg.jpeg"
   }
  ],
  "headlines": [
@@ -594,5 +564,7 @@
    "image": null
   }
  ],
- "errors": {}
+ "errors": {
+  "headlines": "failed after 3 tries (HTTP 503): GET https://news.google.com/rss/search"
+ }
 }
