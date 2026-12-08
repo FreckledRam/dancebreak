@@ -231,6 +231,14 @@
   "5782": {
    "breaking": true,
    "place": "Celje, Slovenia"
+  },
+  "5784": {
+   "breaking": true,
+   "place": "Burghausen, Germany"
+  },
+  "5777": {
+   "breaking": false,
+   "place": ""
   }
  }
 }

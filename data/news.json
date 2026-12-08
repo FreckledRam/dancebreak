@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:50:13Z",
+ "updated": "2026-12-08T21:56:22Z",
  "upcoming": [
   {
    "source": "and8",
@@ -199,6 +199,16 @@
    "end": "2027-02-21",
    "url": "https://and8.dance/en/e/5554",
    "place": "Athens, Greece",
+   "image": null
+  },
+  {
+   "source": "and8",
+   "id": "5784",
+   "name": "Castle Rock Jam Vol. 9 - Winter Edition 2027",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "url": "https://and8.dance/en/e/5784",
+   "place": "Burghausen, Germany",
    "image": null
   },
   {
@@ -508,10 +518,17 @@
  ],
  "headlines": [
   {
+   "title": "Highlights of 2026 WDSF World Breaking & Hip-Hop Freestyle Championships",
+   "source": "Xinhua",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrQXBYTjhRR25QYkxBSWlHNXhZOGV2S3FzX1BVSk1tMG42cmxMZ2JpV3Z1UnM3UU9lVGVpUEgzT09ZWjRET1JHMlNiY1dwclhYVUtHaDlTNnM5dmNhcHExNWd6V2R4QmpqTlMtSFRSN2NfdnVCX1FJVjZpS2Y?oc=5",
+   "image": null
+  },
+  {
    "title": "B-Girl Royal defends Breaking World Championship in Paris",
    "source": "News.com.au",
    "date": "2026-12-06",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS1Y3YlIxSHpnRnI2cHpEVEJGWVZ2VkYxNGV6eVNrQVBVMzYwTU9PdnlGU0xPWmFfb2piYmdFWTFnRHVLclNzMzEtak9zV19LSEdvUzdFbnp0NWpscVZEUGliM0hWZk1hX242b3NzdUZWeVJmeDM0X25WTXllTXlfMHBpVDQ2bTlTcWQ4R0FCU01HMzVUQ005Zm5neGdPaTB0SGhLaWI3U3hpcWtzZjhobUJxOUVPZS14SWVGN3ExclZSV3RuWVY0WdIByAFBVV95cUxOS1Y3YlIxSHpnRnI2cHpEVEJGWVZ2VkYxNGV6eVNrQVBVMzYwTU9PdnlGU0xPWmFfb2piYmdFWTFnRHVLclNzMzEtak9zV19LSEdvUzdFbnp0NWpscVZEUGliM0hWZk1hX242b3NzdUZWeVJmeDM0X25WTXllTXlfMHBpVDQ2bTlTcWQ4R0FCU01HMzVUQ005Zm5neGdPaTB0SGhLaWI3U3hpcWtzZjhobUJxOUVPZS14SWVGN3ExclZSV3RuWVY0WQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHpLR09mRnFIU3RiMGtPZW5fQ1FJd1dVc0Z4NHhPeHh6dmxZajZSUmdFcVVqbE91OWl6Vk5xVVJHRXFmZ0lwTTdXVmFISXhfWlNoMVNJMjQ1cHlkTE1RTEpHVm9ZY20zQ2tjdTFpNVltX2lGbjZZMzFna3o0WERGVHFkWGduc0RXbzZFaVZ0TEhMN1BOS1BtWkMzd19BREVpcVpaSXJQb2NLN3liamp2QUVDZ0NXRXVMYjVGZWxfQXEySGvSAcgBQVVfeXFMTktWN2JSMUh6Z0ZyNnB6RFRCRllWdlZGMTRlenlTa0FQVTM2ME1PT3Z5RlNMT1phX29qYmJnRVkxZ0R1S3JTczMxLWpPc1dfS0hHb1M3RW56dDVqbHFWRFBpYjNIVmZNYV9uNm9zc3VGVnlSZngzNF9uVk15ZU15XzBwaVQ0Nm05U3FkOEdBQlNNRzM1VENNOWZuZ3hnT2kwdEhoS2liN1N4aXFrc2Y4aG1CcTlFT2UteEllRjdxMXJWUld0bllWNFk?oc=5",
    "image": null
   },
   {
@@ -543,17 +560,17 @@
    "image": null
   },
   {
-   "title": "Syssy and Jet Leg triumph at Red Bull BC One World Final Toronto 2026",
+   "title": "True Filipino Hustler: B-boy Haslah",
    "source": "Red Bull",
    "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjFpWGVCc2ZEZDVYSFpocl9PM21yS0RidXJqMk42QUJrVmluNUk0Vmp1NlZ3eDVjY1hIQmxhTXJCS1d4ekQwVHJkTEp6Rm5lR0l4Z2l6bVNGQm9pWlB0ajQxb2xVeDNKZnp2OTNhd1J6UUZWTk9aTXhheHQ1cTdyRDY2NkJZNWkwNmV0N2FB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcUFJSnd5YXRIMHNCa295QnVvaUM3c29BR1dkbWpxVjktZEVhaWpLZDlHSUJzSzZkUDJGSW1RdjFuank5anlvR3otTXJrNE0wUzdURlYtSmZfR0M4dHRVcHl4X0JMN3hSWDY5eHlNNFNLaVlYdmFPbTlKTi1qcWo2S01BeUwtXzV5ZXdOZHFn?oc=5",
    "image": null
   },
   {
-   "title": "B-boy Photography: Eden Ang shows us how it’s done",
+   "title": "Syssy and Jet Leg triumph at Red Bull BC One World Final Toronto 2026",
    "source": "Red Bull",
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbk9ZeFJ2SlBVRk9UUFQ0Z1AzSEZVSWg3aHZ4eTdXWlZDQnd1WDZhRXg4WHA0TE9Kb0VSbDR3MzVQNVAzdUlpdHo1aFZTaFJ2TDk2WnlhSm9GZlJKbGNfelZiRV9xRHZfbkg3VFRiWklSNlIwQkZtQi1UdzV4WXhzUUl1Q1hUZU9GM3gwOVFQYlVRZm11bl9kemlPUQ?oc=5",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjFpWGVCc2ZEZDVYSFpocl9PM21yS0RidXJqMk42QUJrVmluNUk0Vmp1NlZ3eDVjY1hIQmxhTXJCS1d4ekQwVHJkTEp6Rm5lR0l4Z2l6bVNGQm9pWlB0ajQxb2xVeDNKZnp2OTNhd1J6UUZWTk9aTXhheHQ1cTdyRDY2NkJZNWkwNmV0N2FB?oc=5",
    "image": null
   },
   {
@@ -564,7 +581,5 @@
    "image": null
   }
  ],
- "errors": {
-  "headlines": "failed after 3 tries (HTTP 503): GET https://news.google.com/rss/search"
- }
+ "errors": {}
 }
