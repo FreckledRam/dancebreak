@@ -324,8 +324,9 @@
   "battles": 0
  },
  "8805": {
-  "name": "WDSF event in Paris France 2026",
+  "name": "WDSF World Championships Breaking - Paris 2026",
   "date": "2026-12-06",
-  "status": "pending"
+  "status": "collected",
+  "battles": 128
  }
 }

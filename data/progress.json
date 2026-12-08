@@ -1,14 +1,14 @@
 {
- "running": true,
+ "running": false,
  "started": "2026-12-08T21:56:22Z",
- "current": "wdsf",
+ "current": null,
  "sources": {
   "wdsf": {
    "todo": 1,
-   "done": 0,
+   "done": 1,
    "started": "2026-12-08T21:56:34Z",
    "eta_seconds": 12
   }
  },
- "updated": "2026-12-08T21:56:34Z"
+ "updated": "2026-12-08T21:56:49Z"
 }
