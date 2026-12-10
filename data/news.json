@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:56:22Z",
+ "updated": "2026-12-10T00:53:27Z",
  "upcoming": [
   {
    "source": "and8",
@@ -89,6 +89,16 @@
    "end": "2026-12-13",
    "url": "https://and8.dance/en/e/5720",
    "place": "Thessaloniki, Greece",
+   "image": null
+  },
+  {
+   "source": "and8",
+   "id": "5785",
+   "name": "HSPS BT i PGZ",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "url": "https://and8.dance/en/e/5785",
+   "place": "Tala Ple(j)s, Croatia",
    "image": null
   },
   {
@@ -470,6 +480,16 @@
    "url": "https://and8.dance/en/e/5672",
    "place": "Dynamo Zürich, Switzerland",
    "image": null
+  },
+  {
+   "source": "and8",
+   "id": "5773",
+   "name": "DPC Jam World Final 2027",
+   "start": "2027-10-09",
+   "end": "2027-10-09",
+   "url": "https://and8.dance/en/e/5773",
+   "place": "Zurich, Switzerland",
+   "image": null
   }
  ],
  "features": [
@@ -525,10 +545,10 @@
    "image": null
   },
   {
-   "title": "B-Girl Royal defends Breaking World Championship in Paris",
-   "source": "News.com.au",
-   "date": "2026-12-06",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHpLR09mRnFIU3RiMGtPZW5fQ1FJd1dVc0Z4NHhPeHh6dmxZajZSUmdFcVVqbE91OWl6Vk5xVVJHRXFmZ0lwTTdXVmFISXhfWlNoMVNJMjQ1cHlkTE1RTEpHVm9ZY20zQ2tjdTFpNVltX2lGbjZZMzFna3o0WERGVHFkWGduc0RXbzZFaVZ0TEhMN1BOS1BtWkMzd19BREVpcVpaSXJQb2NLN3liamp2QUVDZ0NXRXVMYjVGZWxfQXEySGvSAcgBQVVfeXFMTktWN2JSMUh6Z0ZyNnB6RFRCRllWdlZGMTRlenlTa0FQVTM2ME1PT3Z5RlNMT1phX29qYmJnRVkxZ0R1S3JTczMxLWpPc1dfS0hHb1M3RW56dDVqbHFWRFBpYjNIVmZNYV9uNm9zc3VGVnlSZngzNF9uVk15ZU15XzBwaVQ0Nm05U3FkOEdBQlNNRzM1VENNOWZuZ3hnT2kwdEhoS2liN1N4aXFrc2Y4aG1CcTlFT2UteEllRjdxMXJWUld0bllWNFk?oc=5",
+   "title": "\"I Prepared Like Never Before\". B-Girl Stefani Posts Her Best Result at the Breaking World Championship",
+   "source": "detalks.media",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTTg3SU5SZkFCSThYTUxCeXpXcGVXTGxlZ3VfRzF3YkExTW82Z3hJUGl4NHBITDItVGZDMktyUDV4WkwtaU5TTzY2bmFwYS1adE5xMEFGenN3UGQ1QWx0V2pyY0NkRWZYcmMtZjA3Mlh6TG1lM1dFbnFrVFhyOEpEUV9FVllDRVhnZUxSdVAta3U3RVAta1JONU5CT1lGaHhIVndsTXNFUVNKQUZ0d1d1a3ZCXzh0bkhXaEYyOENGNFZseExTNjUyWQ?oc=5",
    "image": null
   },
   {
@@ -546,17 +566,17 @@
    "image": null
   },
   {
-   "title": "B-Boy Kim Jong-ho Reclaims Breaking K Final Title and National Team Spot After 5 Years",
-   "source": "news.sbs.co.kr",
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwT2tQdFY2N3JVbGpzWTJEMFZJcjJLUmk5cVVGcVBPYjF6dEZiNklvbXhOeWw3QlpOQmxiel9DcHV0RUZxVVE2cXhqMzBjNS1JQ20zY1ZZZEltVjdXVnNZSzI2bXhsb05PY0VmNEVB?oc=5",
-   "image": null
-  },
-  {
    "title": "B-boy Menno Crowned King of Red Bull BC One",
    "source": "Red Bull",
    "date": "2026-11-30",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdkxrQjNDR2ZKcGw5VURsd09ybkxSNDlmc1M0NlFLMzQzTWVhNUJ0R2ZwXzQ0OXZuaENnNkhsZWNRNzRZTGVRbUpHOTJCVFZOSWNHTWQ1Q0N2N2VPXzF3N0l6OHRLVjBxVm8wN2IxSzZSQnlxUkszNDVudkNNYS1DcDRNcV9GYzNGWkNKTlRCbHcyTFZwTTJhRlRpOXBZZE95TXpBdQ?oc=5",
+   "image": null
+  },
+  {
+   "title": "B-Boy Kim Jong-ho Reclaims Breaking K Final Title and National Team Spot After 5 Years",
+   "source": "news.sbs.co.kr",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwT2tQdFY2N3JVbGpzWTJEMFZJcjJLUmk5cVVGcVBPYjF6dEZiNklvbXhOeWw3QlpOQmxiel9DcHV0RUZxVVE2cXhqMzBjNS1JQ20zY1ZZZEltVjdXVnNZSzI2bXhsb05PY0VmNEVB?oc=5",
    "image": null
   },
   {
