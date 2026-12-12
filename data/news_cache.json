@@ -251,6 +251,10 @@
   "5786": {
    "breaking": false,
    "place": ""
+  },
+  "5787": {
+   "breaking": true,
+   "place": "Duisburg, Germany"
   }
  }
 }
