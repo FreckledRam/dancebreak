@@ -3108,5 +3108,10 @@
   "date": "2026-11-29",
   "status": "collected",
   "battles": 14
+ },
+ "5726": {
+  "name": "BBoy & BGirl France 2026",
+  "date": "2026-12-12",
+  "status": "pending"
  }
 }

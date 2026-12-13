@@ -1,36 +1,6 @@
 {
- "updated": "2026-12-12T03:21:20Z",
+ "updated": "2026-12-13T02:00:04Z",
  "upcoming": [
-  {
-   "source": "and8",
-   "id": "5683",
-   "name": "67 Jam 2026",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://and8.dance/en/e/5683",
-   "place": "Hamburg, Germany",
-   "image": null
-  },
-  {
-   "source": "and8",
-   "id": "5726",
-   "name": "BBoy & BGirl France 2026",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://and8.dance/en/e/5726",
-   "place": "Lille, France",
-   "image": null
-  },
-  {
-   "source": "and8",
-   "id": "5708",
-   "name": "Breaking Battle Series",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://and8.dance/en/e/5708",
-   "place": "Erfurt, Germany",
-   "image": null
-  },
   {
    "source": "breakkonnect",
    "id": "5026",
@@ -40,46 +10,6 @@
    "url": "https://breakkonnect.com/event/5026",
    "place": "Miami, FL, USA",
    "image": "https://images-ivn6elc3dq-uc.a.run.app/24cccc37-60ce-4d6e-a827-c5dc0515ed54/480/300"
-  },
-  {
-   "source": "and8",
-   "id": "5689",
-   "name": "Ground Zero Crew 30th Anniversary 2026",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://and8.dance/en/e/5689",
-   "place": "Miami, USA",
-   "image": null
-  },
-  {
-   "source": "and8",
-   "id": "5610",
-   "name": "Pre-Christmas Battle 2026",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://and8.dance/en/e/5610",
-   "place": "Wetzikon, Switzerland",
-   "image": null
-  },
-  {
-   "source": "and8",
-   "id": "5415",
-   "name": "Streetdance Battle Series 2026 - Vol. 3",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://and8.dance/en/e/5415",
-   "place": "Linz, Austria",
-   "image": null
-  },
-  {
-   "source": "and8",
-   "id": "5611",
-   "name": "World Kids Breaking Champion Swiss",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://and8.dance/en/e/5611",
-   "place": "Lordz Dance Academy, Switzerland",
-   "image": null
   },
   {
    "source": "and8",
