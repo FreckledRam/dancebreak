@@ -3112,7 +3112,8 @@
  "5726": {
   "name": "BBoy & BGirl France 2026",
   "date": "2026-12-12",
-  "status": "pending"
+  "status": "collected",
+  "battles": 29
  },
  "5702": {
   "name": "JDSF Breaking Block Battle Series 2026 - Middle West Block",
