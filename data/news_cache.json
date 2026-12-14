@@ -1,9 +1,5 @@
 {
  "and8": {
-  "5702": {
-   "breaking": true,
-   "place": ""
-  },
   "5378": {
    "breaking": true,
    "place": "Dubai, United Arab Emirates"
@@ -91,10 +87,6 @@
   "5663": {
    "breaking": false,
    "place": "Karlsruhe, Germany"
-  },
-  "5720": {
-   "breaking": true,
-   "place": "Thessaloniki, Greece"
   },
   "5722": {
    "breaking": true,
@@ -212,10 +204,6 @@
    "breaking": false,
    "place": ""
   },
-  "5785": {
-   "breaking": true,
-   "place": ""
-  },
   "5774": {
    "breaking": true,
    "place": ""
@@ -227,6 +215,10 @@
   "5787": {
    "breaking": true,
    "place": "Duisburg, Germany"
+  },
+  "5778": {
+   "breaking": true,
+   "place": "Vaduz, Liechtenstein"
   }
  }
 }

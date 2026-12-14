@@ -1,46 +1,6 @@
 {
- "updated": "2026-12-13T02:00:04Z",
+ "updated": "2026-12-14T01:53:54Z",
  "upcoming": [
-  {
-   "source": "breakkonnect",
-   "id": "5026",
-   "name": "Ground Zero Crew 30 Year Anniversary",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "url": "https://breakkonnect.com/event/5026",
-   "place": "Miami, FL, USA",
-   "image": "https://images-ivn6elc3dq-uc.a.run.app/24cccc37-60ce-4d6e-a827-c5dc0515ed54/480/300"
-  },
-  {
-   "source": "and8",
-   "id": "5720",
-   "name": "Battle Of The Best 2026",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "url": "https://and8.dance/en/e/5720",
-   "place": "Thessaloniki, Greece",
-   "image": null
-  },
-  {
-   "source": "and8",
-   "id": "5785",
-   "name": "HSPS BT i PGZ",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "url": "https://and8.dance/en/e/5785",
-   "place": "Tala Ple(j)s, Croatia",
-   "image": null
-  },
-  {
-   "source": "and8",
-   "id": "5702",
-   "name": "JDSF Breaking Block Battle Series 2026 - Middle West Block",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "url": "https://and8.dance/en/e/5702",
-   "place": "Nagamori Shigenobu Civic Center, Japan",
-   "image": null
-  },
   {
    "source": "and8",
    "id": "5771",
@@ -140,6 +100,16 @@
    "url": "https://breakkonnect.com/event/4977",
    "place": "Chamblee, GA, USA",
    "image": "https://images-ivn6elc3dq-uc.a.run.app/33263e2b-929c-494a-bee9-dcc7d35d74c4/480/300"
+  },
+  {
+   "source": "and8",
+   "id": "5778",
+   "name": "Dance Battle FL Vol. 4",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "url": "https://and8.dance/en/e/5778",
+   "place": "Vaduz, Liechtenstein",
+   "image": null
   },
   {
    "source": "and8",
@@ -502,45 +472,31 @@
    "image": null
   },
   {
+   "title": "Japan’s B-Boy Shigekix defeats countryman Hiro 10 to retain WDSF World Breaking Championship crown",
+   "source": "News.com.au",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbm40cnVQbXRNRk5ZbE1ublRuOW84QXJCMXJ2TkwwNTljZkMxWFJobXVEanMzOTJoWnlpNUVSbHh5UDlIRHk2d3FKWkxPLUZKdUtSZno1Zk5WU0JmNFNWZnRhYkJkZ1FxSzNEVl9uM3RJYjJnSGQ1Y0RTaEQ4bGZ2T0ZpYk9zS0hxTWNNeWZHeHM0WEdlemg1U0NVZ3dIV3R5OWdUSmd0X1RMQzRvSno5YlBqZE5HUE1RWDRYMUJ0VGttMHA3WnpmZ2ZGQ2J4eW1MaUZqM3JMR29PRGJIUDByMTJ6WlF0TzJGWUJReExBZnBfY1BKbnlNdtIB_gFBVV95cUxNaUhGcGdhUUYyZVkxcVBCRE03Qnh6VDQ2RmhLY29leVNKSmtpelRwUFZtWFY5QllJc2RTcXV6ZV9oSi0zcURXNVQ5MEl5VDJnZXNSQTRQRHo3RklIV25vRmxlUEhEOEMyM3ZhNkpVand5NHhGdTFobDZVSy1uX1dBNEhkd0x3RFMwbk9WeVdQY2ducmNJQ2pXd1FObVk5Sk85SHN6dW9DUnhyT0dqaTRuQnBvTXpwWFdzS2ZUMkFibkxKa3EwSnRHN3I4SVVVUDdiYWNzTTIzWERTMWdhSVNIMkh1aDlWcGRYUW5YX0hWVERfc0hJU1RYa0JOaHplUQ?oc=5",
+   "image": null
+  },
+  {
+   "title": "Moment – B-Boy Shigekix defends Breaking World Championship in Paris",
+   "source": "News.com.au",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORGF4YkhFSU5OVlBvMnJTcC1nTmpEN2lfTTZjaldYeURHRzBYRlZYN291WkV5NXJUZXpUdGh0bDE3RUFCQjlQNnVhYjVhbk5nbnEyRGhCVmFvZjdKSnBlaDlHWXg3LVo2Z3d4SU4xS2p0QkE1V1dRY3g0SnZJaFc5VFRySEM5c2M1M1JZV09HSXJQR25rRWVORzVRM2lzQlVUTjhMQXZveFhKNXY4WWdHYll6akZSeTJEazNDVGVTZnFOak9IaERwa002V2F0ejjSAdQBQVVfeXFMT2wzazdLcEJleldrUS1WY3B6dnRYSUZ3V3NjeGd3bVZPcG1pNWMxRDR4cGxPTUZ0VzJsNTJiRm1lajVQdnNNOU5mSE0wSGNmTUhGMktuT19Xdk9mYzZ6S1F1dnZIblNTUFFENTk4ZzhYWVcyVXNsVmlNUmI0eGc1WjFJSGx1b2lJX0FfZVBOLVV2V01FY0JmTTFNNUhkblhOczRYeWZtQ1NJUW1BMmVEUy1nZ2pnWUhEam5yWHNSZFQ0Tnh1V1ZMemRhWmtZcGZ3UzhFSWg?oc=5",
+   "image": null
+  },
+  {
    "title": "Video. Jet Leg and Syssy crowned breaking world champions in Toronto",
-   "source": "Euronews.com",
+   "source": "Euronews",
    "date": "2026-12-01",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFJ3QUhpdHR4NHRORFlVRGN1d2ZvUmJ5THBXenpWNUtzN3ZVN2RGVXRCNkpqNUFNZ2lTZDg4ajRuWDh2UlFWQkRmdkxXY2FVcmJDVWVqYzNCdUM1ZWJKblRmNjkwZkxjMGNYLUFCTHZUMkZmQmgxV3JVNlo0SW1iemlMTUVaeU1ZdGIwQ3cwTzhmb3ZSUGNHZHJYT3hvaUppbTVSZnVYdTltdHZYQVRUeHpB?oc=5",
-   "image": null
-  },
-  {
-   "title": "B-Boy Kim Jong-ho Reclaims Breaking K Final Title and National Team Spot After 5 Years",
-   "source": "news.sbs.co.kr",
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwT2tQdFY2N3JVbGpzWTJEMFZJcjJLUmk5cVVGcVBPYjF6dEZiNklvbXhOeWw3QlpOQmxiel9DcHV0RUZxVVE2cXhqMzBjNS1JQ20zY1ZZZEltVjdXVnNZSzI2bXhsb05PY0VmNEVB?oc=5",
-   "image": null
-  },
-  {
-   "title": "B-boy Menno Crowned King of Red Bull BC One",
-   "source": "Red Bull",
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdkxrQjNDR2ZKcGw5VURsd09ybkxSNDlmc1M0NlFLMzQzTWVhNUJ0R2ZwXzQ0OXZuaENnNkhsZWNRNzRZTGVRbUpHOTJCVFZOSWNHTWQ1Q0N2N2VPXzF3N0l6OHRLVjBxVm8wN2IxSzZSQnlxUkszNDVudkNNYS1DcDRNcV9GYzNGWkNKTlRCbHcyTFZwTTJhRlRpOXBZZE95TXpBdQ?oc=5",
    "image": null
   },
   {
    "title": "Syssy and Jet Leg triumph at Red Bull BC One World Final Toronto 2026",
    "source": "Red Bull",
    "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjFpWGVCc2ZEZDVYSFpocl9PM21yS0RidXJqMk42QUJrVmluNUk0Vmp1NlZ3eDVjY1hIQmxhTXJCS1d4ekQwVHJkTEp6Rm5lR0l4Z2l6bVNGQm9pWlB0ajQxb2xVeDNKZnp2OTNhd1J6UUZWTk9aTXhheHQ1cTdyRDY2NkJZNWkwNmV0N2FB?oc=5",
-   "image": null
-  },
-  {
-   "title": "Who's made it to the Red Bull BC One World Final 2026?",
-   "source": "Red Bull",
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HeWg5WFVxVWp1OFRhb0cwNXJzTDFMMFZqYlF5SzFibk1CLUpvWVo1RjBBc2Z5dVZ3U1ptaGE2QTV0UmZzcnJBVWdiQjlTSFhQRUVuOUVoNjVoek90VlhKdE1pMUtPdE1JNUZUaWRSM2wxc3M?oc=5",
-   "image": null
-  },
-  {
-   "title": "Bboy LegoSam Small Size Big Wins, 3",
-   "source": "Red Bull",
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOG8wTUFQaC02MDZCaG1qcDBmRThfaGF2MFd4cFIwSjQ1MHNEOHdSTzJlUHg0X1hzNGRYYWIwcm93TEs5ZDctS0VpMHhWd1J5b2tFQnlsUjZoZDRZb2hZZkhRNXI4dlY2b2ZTVkxOS1hKc3lNOS1KNXFoUE1XRk1HbzNpT21XR2NyeHhj?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLVRXMDRsQ2F0Ty1acFgwQU56bVNKRWpqRE1BeGdrT1hPbkwxSjBNX0JHd3JUREcwcm5FaWsyZDZJSzFIdG1XREQwMVptRE1LTTAxVzlmU0ZlVVV1Y1hxSXdBcl9lT1pJQ2tBOEp1QURvNmNWaGFLVmpSVEI2SE9sY3BvT0tsdUxmN0FvVQ?oc=5",
    "image": null
   }
  ],
