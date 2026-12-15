@@ -4,6 +4,9 @@
  "date": "2026-12-13",
  "year": 2026,
  "url": "https://and8.dance/en/stats/reports/5785",
+ "city": null,
+ "country": null,
+ "place_url": "https://and8.dance/en/e/5785",
  "battles": [
   {
    "system": "Threefold",
@@ -57,7 +60,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4828/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5785-4828-finalknockout-01",
-   "stage": "B razred B-girls Osnovci (Juvenile II) Final KnockOut"
+   "stage": "B razred B-girls Osnovci (Juvenile II) Final KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -99,7 +104,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4831/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5785-4831-finalknockout-01",
-   "stage": "B razred B-boys Predškolci (Preschool) Final KnockOut"
+   "stage": "B razred B-boys Predškolci (Preschool) Final KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -141,7 +148,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4832/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-5785-4832-top8knockout-01",
-   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut"
+   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -183,7 +192,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4832/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-5785-4832-top8knockout-02",
-   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut"
+   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -225,7 +236,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4832/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-5785-4832-top8knockout-03",
-   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut"
+   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -267,7 +280,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4832/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-5785-4832-top8knockout-04",
-   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut"
+   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -309,7 +324,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4832/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-5785-4832-top8knockout-05",
-   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut"
+   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -351,7 +368,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4832/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-5785-4832-top8knockout-06",
-   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut"
+   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -393,7 +412,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4832/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-5785-4832-top8knockout-07",
-   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut"
+   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -435,7 +456,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4832/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-5785-4832-top8knockout-08",
-   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut"
+   "stage": "B razred B-boys Ml.osnovci (Juvenile I) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -489,7 +512,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=615&y=175&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-01",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -543,7 +568,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=615&y=525&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-02",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -597,7 +624,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=745&y=360&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-03",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -651,7 +680,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=480&y=360&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-04",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -705,7 +736,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=785&y=495&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-05",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -759,7 +792,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=785&y=225&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-06",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -813,7 +848,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=440&y=495&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-07",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -867,7 +904,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=440&y=225&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-08",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -921,7 +960,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=1085&y=540&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-09",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -975,7 +1016,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=1085&y=405&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-10",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1029,7 +1072,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=1085&y=270&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-11",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1083,7 +1128,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=1085&y=135&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-12",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1137,7 +1184,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=135&y=540&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-13",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1191,7 +1240,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=135&y=405&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-14",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1245,7 +1296,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=135&y=270&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-15",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1299,7 +1352,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4833/?data=1&x=135&y=135&w=1225&type=r",
    "id": "and8-5785-4833-top16knockout-16",
-   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut"
+   "stage": "B razred B-boys Osnovci (Juvenile II) Top 16 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1353,7 +1408,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4834/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5785-4834-top4knockout-01",
-   "stage": "B razred B-boys Mladež (Junior II) Top 4 KnockOut"
+   "stage": "B razred B-boys Mladež (Junior II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1407,7 +1464,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4834/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-5785-4834-top4knockout-02",
-   "stage": "B razred B-boys Mladež (Junior II) Top 4 KnockOut"
+   "stage": "B razred B-boys Mladež (Junior II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1461,7 +1520,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4834/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-5785-4834-top4knockout-03",
-   "stage": "B razred B-boys Mladež (Junior II) Top 4 KnockOut"
+   "stage": "B razred B-boys Mladež (Junior II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1515,7 +1576,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4834/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-5785-4834-top4knockout-04",
-   "stage": "B razred B-boys Mladež (Junior II) Top 4 KnockOut"
+   "stage": "B razred B-boys Mladež (Junior II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1581,7 +1644,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4835/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-5785-4835-top8knockout-01",
-   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut"
+   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1635,7 +1700,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4835/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-5785-4835-top8knockout-02",
-   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut"
+   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1689,7 +1756,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4835/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-5785-4835-top8knockout-03",
-   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut"
+   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1743,7 +1812,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4835/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-5785-4835-top8knockout-04",
-   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut"
+   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1797,7 +1868,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4835/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-5785-4835-top8knockout-05",
-   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut"
+   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1851,7 +1924,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4835/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-5785-4835-top8knockout-06",
-   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut"
+   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1905,7 +1980,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4835/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-5785-4835-top8knockout-07",
-   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut"
+   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -1959,7 +2036,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4835/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-5785-4835-top8knockout-08",
-   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut"
+   "stage": "B razred B-boys St.mladež (Youth) Top 8 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2013,7 +2092,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4836/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5785-4836-finalknockout-01",
-   "stage": "A razred B-boys Osnovci (Juvenile II) Final KnockOut"
+   "stage": "A razred B-boys Osnovci (Juvenile II) Final KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2067,7 +2148,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4837/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5785-4837-top4knockout-01",
-   "stage": "A razred B-boys Mladež (Junior II) Top 4 KnockOut"
+   "stage": "A razred B-boys Mladež (Junior II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2121,7 +2204,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4837/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-5785-4837-top4knockout-02",
-   "stage": "A razred B-boys Mladež (Junior II) Top 4 KnockOut"
+   "stage": "A razred B-boys Mladež (Junior II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2175,7 +2260,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4837/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-5785-4837-top4knockout-03",
-   "stage": "A razred B-boys Mladež (Junior II) Top 4 KnockOut"
+   "stage": "A razred B-boys Mladež (Junior II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2229,7 +2316,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4837/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-5785-4837-top4knockout-04",
-   "stage": "A razred B-boys Mladež (Junior II) Top 4 KnockOut"
+   "stage": "A razred B-boys Mladež (Junior II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2283,7 +2372,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4838/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5785-4838-finalknockout-01",
-   "stage": "A razred B-boys St.mladež (Youth) Final KnockOut"
+   "stage": "A razred B-boys St.mladež (Youth) Final KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2337,7 +2428,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4839/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5785-4839-finalknockout-01",
-   "stage": "I razred B-girls Odrasli (Adult) Final KnockOut"
+   "stage": "I razred B-girls Odrasli (Adult) Final KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2391,7 +2484,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4841/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5785-4841-finalknockout-01",
-   "stage": "PGZ B-boys Predškolci (Preschool) Final KnockOut"
+   "stage": "PGZ B-boys Predškolci (Preschool) Final KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2445,7 +2540,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4842/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5785-4842-finalknockout-01",
-   "stage": "PGZ B-boys Ml.osnovci (Juvenile I) Final KnockOut"
+   "stage": "PGZ B-boys Ml.osnovci (Juvenile I) Final KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2487,7 +2584,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4843/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5785-4843-top4knockout-01",
-   "stage": "PGZ B-boys Osnovci (Juvenile II) Top 4 KnockOut"
+   "stage": "PGZ B-boys Osnovci (Juvenile II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2529,7 +2628,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4843/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-5785-4843-top4knockout-02",
-   "stage": "PGZ B-boys Osnovci (Juvenile II) Top 4 KnockOut"
+   "stage": "PGZ B-boys Osnovci (Juvenile II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2571,7 +2672,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4843/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-5785-4843-top4knockout-03",
-   "stage": "PGZ B-boys Osnovci (Juvenile II) Top 4 KnockOut"
+   "stage": "PGZ B-boys Osnovci (Juvenile II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2613,7 +2716,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4843/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-5785-4843-top4knockout-04",
-   "stage": "PGZ B-boys Osnovci (Juvenile II) Top 4 KnockOut"
+   "stage": "PGZ B-boys Osnovci (Juvenile II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2667,7 +2772,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4844/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5785-4844-top4knockout-01",
-   "stage": "PGZ B-boys Mladež (Junior II) Top 4 KnockOut"
+   "stage": "PGZ B-boys Mladež (Junior II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2721,7 +2828,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4844/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-5785-4844-top4knockout-02",
-   "stage": "PGZ B-boys Mladež (Junior II) Top 4 KnockOut"
+   "stage": "PGZ B-boys Mladež (Junior II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2775,7 +2884,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4844/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-5785-4844-top4knockout-03",
-   "stage": "PGZ B-boys Mladež (Junior II) Top 4 KnockOut"
+   "stage": "PGZ B-boys Mladež (Junior II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2841,7 +2952,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4844/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-5785-4844-top4knockout-04",
-   "stage": "PGZ B-boys Mladež (Junior II) Top 4 KnockOut"
+   "stage": "PGZ B-boys Mladež (Junior II) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2895,7 +3008,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4845/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5785-4845-top4knockout-01",
-   "stage": "PGZ B-boys St.mladež (Youth) Top 4 KnockOut"
+   "stage": "PGZ B-boys St.mladež (Youth) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -2949,7 +3064,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4845/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-5785-4845-top4knockout-02",
-   "stage": "PGZ B-boys St.mladež (Youth) Top 4 KnockOut"
+   "stage": "PGZ B-boys St.mladež (Youth) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3015,7 +3132,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4845/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-5785-4845-top4knockout-03",
-   "stage": "PGZ B-boys St.mladež (Youth) Top 4 KnockOut"
+   "stage": "PGZ B-boys St.mladež (Youth) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3069,7 +3188,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4845/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-5785-4845-top4knockout-04",
-   "stage": "PGZ B-boys St.mladež (Youth) Top 4 KnockOut"
+   "stage": "PGZ B-boys St.mladež (Youth) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3123,7 +3244,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4846/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5785-4846-top4knockout-01",
-   "stage": "PGZ B-boys Odrasli (Adult) Top 4 KnockOut"
+   "stage": "PGZ B-boys Odrasli (Adult) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3177,7 +3300,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4846/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-5785-4846-top4knockout-02",
-   "stage": "PGZ B-boys Odrasli (Adult) Top 4 KnockOut"
+   "stage": "PGZ B-boys Odrasli (Adult) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3231,7 +3356,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4846/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-5785-4846-top4knockout-03",
-   "stage": "PGZ B-boys Odrasli (Adult) Top 4 KnockOut"
+   "stage": "PGZ B-boys Odrasli (Adult) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   },
   {
    "system": "Threefold",
@@ -3285,7 +3412,9 @@
    },
    "url": "https://and8.dance/en/stats/reports/5785/4846/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-5785-4846-top4knockout-04",
-   "stage": "PGZ B-boys Odrasli (Adult) Top 4 KnockOut"
+   "stage": "PGZ B-boys Odrasli (Adult) Top 4 KnockOut",
+   "red_country": null,
+   "blue_country": null
   }
  ]
 }
