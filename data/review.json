@@ -1231,5 +1231,32 @@
   "stage": "",
   "url": "https://and8.dance/en/stats/reports/2884",
   "reason": "set aside after 3 failed attempts. The site answered with a server error."
+ },
+ {
+  "source": "and8",
+  "event_id": "5785",
+  "event": "HSPS BT i PGZ",
+  "date": "2026-12-13",
+  "stage": "B razred B-girls Ml.osnovci (Juvenile I) Top 1 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/5785/4827/r/",
+  "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "5785",
+  "event": "HSPS BT i PGZ",
+  "date": "2026-12-13",
+  "stage": "B razred B-girls Mladež (Junior II) Top 1 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/5785/4829/r/",
+  "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "5785",
+  "event": "HSPS BT i PGZ",
+  "date": "2026-12-13",
+  "stage": "B razred B-girls St.mladež (Youth) Top 1 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/5785/4830/r/",
+  "reason": "no battles found"
  }
 ]
