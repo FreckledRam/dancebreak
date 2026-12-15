@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:53:54Z",
+ "updated": "2026-12-15T07:38:39Z",
  "upcoming": [
   {
    "source": "and8",
@@ -170,16 +170,6 @@
    "url": "https://and8.dance/en/e/5524",
    "place": "Zagreb, Croatia",
    "image": null
-  },
-  {
-   "source": "breakkonnect",
-   "id": "4948",
-   "name": "FreshBreakDown 5th Anniversary",
-   "start": "2027-03-13",
-   "end": "2027-03-14",
-   "url": "https://breakkonnect.com/event/4948",
-   "place": "New Jersey, USA",
-   "image": "https://images-ivn6elc3dq-uc.a.run.app/fb5f5d41-c378-481f-a5e3-557e75577111/480/300"
   },
   {
    "source": "and8",
@@ -458,6 +448,20 @@
  ],
  "headlines": [
   {
+   "title": "Afrobreak 2026 sends two dancers to São Paulo",
+   "source": "NewsGhana",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Vem5nQWpQNmtBYS1TSWdCR3g1cFhGVWI3TEcxWVdnTTdEc012WXdzVUVjUzFvd3kxMHBlR0pfb2JwdHZZRzBNS2NkTGx3NGxKM2hVa3B6RWFzU1o3TnEwd1JnYVJlUHZpRV80QUdUaVlSM2pOYjNrbHZYOA?oc=5",
+   "image": null
+  },
+  {
+   "title": "Benin and South Africa dancers win Afrobreak Brazil places",
+   "source": "NewsGhana",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNWU4ZVJ3OXZFenRVakxoaENhZWZudjNheFMya0RBZEhQM2JaUWJDcnRaZEg1eldEUGNGRTlNZjBHRjRiYmhQQm1MZ3RTQkx4bTd3M1ZXZVkybnV4a1hZU0VMSExKQUdZdW1VTGh5Ul9kcVVhd2U3QTJaYVRMaXRqcy1vcG5ELVplRHpmRQ?oc=5",
+   "image": null
+  },
+  {
    "title": "\"I Prepared Like Never Before\". B-Girl Stefani Posts Her Best Result at the Breaking World Championship",
    "source": "detalks.media",
    "date": "2026-12-07",
@@ -465,17 +469,10 @@
    "image": null
   },
   {
-   "title": "B-Girl Royal defends Breaking World Championship in Paris",
-   "source": "News.com.au",
+   "title": "China's Guo makes history with back-to-back breaking world titles",
+   "source": "Xinhua",
    "date": "2026-12-06",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHpLR09mRnFIU3RiMGtPZW5fQ1FJd1dVc0Z4NHhPeHh6dmxZajZSUmdFcVVqbE91OWl6Vk5xVVJHRXFmZ0lwTTdXVmFISXhfWlNoMVNJMjQ1cHlkTE1RTEpHVm9ZY20zQ2tjdTFpNVltX2lGbjZZMzFna3o0WERGVHFkWGduc0RXbzZFaVZ0TEhMN1BOS1BtWkMzd19BREVpcVpaSXJQb2NLN3liamp2QUVDZ0NXRXVMYjVGZWxfQXEySGvSAcgBQVVfeXFMTktWN2JSMUh6Z0ZyNnB6RFRCRllWdlZGMTRlenlTa0FQVTM2ME1PT3Z5RlNMT1phX29qYmJnRVkxZ0R1S3JTczMxLWpPc1dfS0hHb1M3RW56dDVqbHFWRFBpYjNIVmZNYV9uNm9zc3VGVnlSZngzNF9uVk15ZU15XzBwaVQ0Nm05U3FkOEdBQlNNRzM1VENNOWZuZ3hnT2kwdEhoS2liN1N4aXFrc2Y4aG1CcTlFT2UteEllRjdxMXJWUld0bllWNFk?oc=5",
-   "image": null
-  },
-  {
-   "title": "Japan’s B-Boy Shigekix defeats countryman Hiro 10 to retain WDSF World Breaking Championship crown",
-   "source": "News.com.au",
-   "date": "2026-12-06",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbm40cnVQbXRNRk5ZbE1ublRuOW84QXJCMXJ2TkwwNTljZkMxWFJobXVEanMzOTJoWnlpNUVSbHh5UDlIRHk2d3FKWkxPLUZKdUtSZno1Zk5WU0JmNFNWZnRhYkJkZ1FxSzNEVl9uM3RJYjJnSGQ1Y0RTaEQ4bGZ2T0ZpYk9zS0hxTWNNeWZHeHM0WEdlemg1U0NVZ3dIV3R5OWdUSmd0X1RMQzRvSno5YlBqZE5HUE1RWDRYMUJ0VGttMHA3WnpmZ2ZGQ2J4eW1MaUZqM3JMR29PRGJIUDByMTJ6WlF0TzJGWUJReExBZnBfY1BKbnlNdtIB_gFBVV95cUxNaUhGcGdhUUYyZVkxcVBCRE03Qnh6VDQ2RmhLY29leVNKSmtpelRwUFZtWFY5QllJc2RTcXV6ZV9oSi0zcURXNVQ5MEl5VDJnZXNSQTRQRHo3RklIV25vRmxlUEhEOEMyM3ZhNkpVand5NHhGdTFobDZVSy1uX1dBNEhkd0x3RFMwbk9WeVdQY2ducmNJQ2pXd1FObVk5Sk85SHN6dW9DUnhyT0dqaTRuQnBvTXpwWFdzS2ZUMkFibkxKa3EwSnRHN3I4SVVVUDdiYWNzTTIzWERTMWdhSVNIMkh1aDlWcGRYUW5YX0hWVERfc0hJU1RYa0JOaHplUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vTTlmcW5HYks4NXFXcEdDcmxEZ01YM3JzQjB4R3JxWEhiZ1FxR3JOZlhRLVlfazBRU1d2VWMxSXo1Qnc1Nk4xNWhua3dFLTVSdFp5dUJKWFNHVUVSc2pDUmtVNEh4Ml9GRFFuUkhjQVFaN1NTNHZTWmtyR0c?oc=5",
    "image": null
   },
   {
@@ -486,17 +483,31 @@
    "image": null
   },
   {
+   "title": "B-Girl Royal defends Breaking World Championship in Paris",
+   "source": "News.com.au",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHpLR09mRnFIU3RiMGtPZW5fQ1FJd1dVc0Z4NHhPeHh6dmxZajZSUmdFcVVqbE91OWl6Vk5xVVJHRXFmZ0lwTTdXVmFISXhfWlNoMVNJMjQ1cHlkTE1RTEpHVm9ZY20zQ2tjdTFpNVltX2lGbjZZMzFna3o0WERGVHFkWGduc0RXbzZFaVZ0TEhMN1BOS1BtWkMzd19BREVpcVpaSXJQb2NLN3liamp2QUVDZ0NXRXVMYjVGZWxfQXEySGvSAcgBQVVfeXFMTktWN2JSMUh6Z0ZyNnB6RFRCRllWdlZGMTRlenlTa0FQVTM2ME1PT3Z5RlNMT1phX29qYmJnRVkxZ0R1S3JTczMxLWpPc1dfS0hHb1M3RW56dDVqbHFWRFBpYjNIVmZNYV9uNm9zc3VGVnlSZngzNF9uVk15ZU15XzBwaVQ0Nm05U3FkOEdBQlNNRzM1VENNOWZuZ3hnT2kwdEhoS2liN1N4aXFrc2Y4aG1CcTlFT2UteEllRjdxMXJWUld0bllWNFk?oc=5",
+   "image": null
+  },
+  {
+   "title": "Moment: China’s B-Girl Royal dazzles in Paris to retain WDSF World Breaking Championship crown",
+   "source": "News.com.au",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSEpkeEppN28yUkN6aG9KczFVNzU3em9TV1gtVWlYY183M2ZsdzZlOEFUZ2ctZGpkb1d1dGJaclBxcGpwVXJLQnpWLThTRV8zXzBfTGpVaUxvX2czV0FDbVpFRjNXOVVldFZzUkhrSmV5SXdIeGVNelhmWHdqdjVxMkRWZmhJMTdtYWVMWWZycGRVU1dIZmtmZFFTNjhsQ1k3Q052SHlMelplanFneVE5RWtYNHlWcEpKQ3RLN1M4V25vMjZiRE9DWXVVUmNMM29pendMQjIxSm1NRUpmS3BmT2N0WmZxZ3RuaUNkTTVEaVNBd9IB9wFBVV95cUxOZWJleXJvT0I2V1NhR0hGMkx5aUJublVSWTF3cUdZRHhRdjJYNlBRSEJjUTlRSkhEOWlTWjZnUXhLN0hleUdVQzRReDhJZTlmZTdocHBKMFZRbVlVaVFyQVFldkVoMWNtc0R3b1kyOGZGX0dGTTQtN1UzTzctOEtjZEpFTENvRklob3N4cGZUREE3dkt4Q1RHWXRObnlpV005U1RuTkVJakxicmZoTXE4djJ1eFpOQmJLUWJlXy0zUUNQdHpMNXQ1S1I4ZTkzNktVSVRxd1REM1I1MUxqSVUwcTVvVEhLYUJteXBIUVF4NkhFTzJRRU1z?oc=5",
+   "image": null
+  },
+  {
+   "title": "Japan’s B-Boy Shigekix defeats countryman Hiro 10 to retain WDSF World Breaking Championship crown",
+   "source": "News.com.au",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbm40cnVQbXRNRk5ZbE1ublRuOW84QXJCMXJ2TkwwNTljZkMxWFJobXVEanMzOTJoWnlpNUVSbHh5UDlIRHk2d3FKWkxPLUZKdUtSZno1Zk5WU0JmNFNWZnRhYkJkZ1FxSzNEVl9uM3RJYjJnSGQ1Y0RTaEQ4bGZ2T0ZpYk9zS0hxTWNNeWZHeHM0WEdlemg1U0NVZ3dIV3R5OWdUSmd0X1RMQzRvSno5YlBqZE5HUE1RWDRYMUJ0VGttMHA3WnpmZ2ZGQ2J4eW1MaUZqM3JMR29PRGJIUDByMTJ6WlF0TzJGWUJReExBZnBfY1BKbnlNdtIB_gFBVV95cUxNaUhGcGdhUUYyZVkxcVBCRE03Qnh6VDQ2RmhLY29leVNKSmtpelRwUFZtWFY5QllJc2RTcXV6ZV9oSi0zcURXNVQ5MEl5VDJnZXNSQTRQRHo3RklIV25vRmxlUEhEOEMyM3ZhNkpVand5NHhGdTFobDZVSy1uX1dBNEhkd0x3RFMwbk9WeVdQY2ducmNJQ2pXd1FObVk5Sk85SHN6dW9DUnhyT0dqaTRuQnBvTXpwWFdzS2ZUMkFibkxKa3EwSnRHN3I4SVVVUDdiYWNzTTIzWERTMWdhSVNIMkh1aDlWcGRYUW5YX0hWVERfc0hJU1RYa0JOaHplUQ?oc=5",
+   "image": null
+  },
+  {
    "title": "Video. Jet Leg and Syssy crowned breaking world champions in Toronto",
    "source": "Euronews",
    "date": "2026-12-01",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFJ3QUhpdHR4NHRORFlVRGN1d2ZvUmJ5THBXenpWNUtzN3ZVN2RGVXRCNkpqNUFNZ2lTZDg4ajRuWDh2UlFWQkRmdkxXY2FVcmJDVWVqYzNCdUM1ZWJKblRmNjkwZkxjMGNYLUFCTHZUMkZmQmgxV3JVNlo0SW1iemlMTUVaeU1ZdGIwQ3cwTzhmb3ZSUGNHZHJYT3hvaUppbTVSZnVYdTltdHZYQVRUeHpB?oc=5",
-   "image": null
-  },
-  {
-   "title": "Syssy and Jet Leg triumph at Red Bull BC One World Final Toronto 2026",
-   "source": "Red Bull",
-   "date": "2026-11-30",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLVRXMDRsQ2F0Ty1acFgwQU56bVNKRWpqRE1BeGdrT1hPbkwxSjBNX0JHd3JUREcwcm5FaWsyZDZJSzFIdG1XREQwMVptRE1LTTAxVzlmU0ZlVVV1Y1hxSXdBcl9lT1pJQ2tBOEp1QURvNmNWaGFLVmpSVEI2SE9sY3BvT0tsdUxmN0FvVQ?oc=5",
    "image": null
   }
  ],
