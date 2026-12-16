@@ -219,6 +219,10 @@
   "5778": {
    "breaking": true,
    "place": "Vaduz, Liechtenstein"
+  },
+  "5783": {
+   "breaking": true,
+   "place": ""
   }
  }
 }

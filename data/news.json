@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:44:49Z",
+ "updated": "2026-12-16T19:55:06Z",
  "upcoming": [
   {
    "source": "and8",
@@ -159,6 +159,16 @@
    "end": "2027-03-06",
    "url": "https://and8.dance/en/e/5749",
    "place": "OT Nippes, Germany",
+   "image": null
+  },
+  {
+   "source": "and8",
+   "id": "5783",
+   "name": "Trocke Dance Battle 15",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "url": "https://and8.dance/en/e/5783",
+   "place": "Le tROCKé Café, France",
    "image": null
   },
   {
@@ -404,6 +414,13 @@
  ],
  "features": [
   {
+   "title": "WDSF Statement on Breaking at the Brisbane 2032 Olympic Games",
+   "source": "WDSF",
+   "date": "2026-12-16",
+   "url": "https://www.worlddancesport.org/News/newswdsf-statement-breaking-brisbane-2032-olympic-games-3989",
+   "image": "https://www.worlddancesport.org/media/820ce260-b31a-47d4-aa92-b522010aa757/480x280/landscape/wdsf%20x%20breaking.png"
+  },
+  {
    "title": "Grand Finale in Paris: Shigekix Defends Breaking World Title as Rubix Completes Historic Triple Crown in Hip-Hop Freestyle at the Adidas Arena",
    "source": "WDSF",
    "date": "2026-12-07",
@@ -437,13 +454,6 @@
    "date": "2026-11-26",
    "url": "https://www.worlddancesport.org/News/2026-wdsf-world-breaking-hip-hop-freestyle-championships-paris-dates-3975",
    "image": "https://www.worlddancesport.org/media/2e7cfb03-93f2-4e24-83b4-b4c700f5624a/480x280/landscape/kv%2016_9%20en.jpg"
-  },
-  {
-   "title": "The Continental Cypher in Hong Kong: 2026 WDSF Asian Championships",
-   "source": "WDSF",
-   "date": "2026-11-23",
-   "url": "https://www.worlddancesport.org/News/2026-wdsf-asian-championships-breaking-adult-hong-kong-recap-3974",
-   "image": "https://www.worlddancesport.org/media/399fbe19-bfcb-4307-ab7f-b50b013ddf11/480x280/landscape/0z0a5426-opq5224398046.jpg"
   }
  ],
  "headlines": [
@@ -452,13 +462,6 @@
    "source": "NewsGhana",
    "date": "2026-12-09",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Vem5nQWpQNmtBYS1TSWdCR3g1cFhGVWI3TEcxWVdnTTdEc012WXdzVUVjUzFvd3kxMHBlR0pfb2JwdHZZRzBNS2NkTGx3NGxKM2hVa3B6RWFzU1o3TnEwd1JnYVJlUHZpRV80QUdUaVlSM2pOYjNrbHZYOA?oc=5",
-   "image": null
-  },
-  {
-   "title": "Benin and South Africa dancers win Afrobreak Brazil places",
-   "source": "NewsGhana",
-   "date": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNWU4ZVJ3OXZFenRVakxoaENhZWZudjNheFMya0RBZEhQM2JaUWJDcnRaZEg1eldEUGNGRTlNZjBHRjRiYmhQQm1MZ3RTQkx4bTd3M1ZXZVkybnV4a1hZU0VMSExKQUdZdW1VTGh5Ul9kcVVhd2U3QTJaYVRMaXRqcy1vcG5ELVplRHpmRQ?oc=5",
    "image": null
   },
   {
@@ -480,6 +483,13 @@
    "source": "News.com.au",
    "date": "2026-12-06",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORGF4YkhFSU5OVlBvMnJTcC1nTmpEN2lfTTZjaldYeURHRzBYRlZYN291WkV5NXJUZXpUdGh0bDE3RUFCQjlQNnVhYjVhbk5nbnEyRGhCVmFvZjdKSnBlaDlHWXg3LVo2Z3d4SU4xS2p0QkE1V1dRY3g0SnZJaFc5VFRySEM5c2M1M1JZV09HSXJQR25rRWVORzVRM2lzQlVUTjhMQXZveFhKNXY4WWdHYll6akZSeTJEazNDVGVTZnFOak9IaERwa002V2F0ejjSAdQBQVVfeXFMT2wzazdLcEJleldrUS1WY3B6dnRYSUZ3V3NjeGd3bVZPcG1pNWMxRDR4cGxPTUZ0VzJsNTJiRm1lajVQdnNNOU5mSE0wSGNmTUhGMktuT19Xdk9mYzZ6S1F1dnZIblNTUFFENTk4ZzhYWVcyVXNsVmlNUmI0eGc1WjFJSGx1b2lJX0FfZVBOLVV2V01FY0JmTTFNNUhkblhOczRYeWZtQ1NJUW1BMmVEUy1nZ2pnWUhEam5yWHNSZFQ0Tnh1V1ZMemRhWmtZcGZ3UzhFSWg?oc=5",
+   "image": null
+  },
+  {
+   "title": "Japan's B-Boy Shigekix defeats countryman Hiro 10 to retain WDSF World Breaking Championship crown",
+   "source": "Herald Sun",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOLWNlS1FIVXFlR3AxaEpvTFFORml0YlNJRHRzVjJaa05DY0t0X3drM3NwdFl3STNlVEJYOU43aTBZQ2FIdjM4NnJnSzJSeTNQWlhVZHhqSVA1am1MN1RMMTFWNHk3TlZoZFNBNE9CNXZZMHB0U2hNejZ5ZWVlLTFqaUx0cWVaQ3VDc0RRUzIzcVYzMWFaa2JndGZvN3N2THRxM3lPakNOWVZWMkt2UF9GV1NsbXdhNHpVVU00SDZMRnJVeDIyM2R3QjhTNFRLelI3WWtxWlJ0ZDVzSGd1bUJTTmZaZkwwSnlkZGNTc1QteEFvenBLM2JTN1BXWEFVdjg?oc=5",
    "image": null
   },
   {
