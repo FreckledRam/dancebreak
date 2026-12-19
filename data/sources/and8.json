@@ -3126,5 +3126,10 @@
   "date": "2026-12-13",
   "status": "collected",
   "battles": 63
+ },
+ "5378": {
+  "name": "Dubai Open Breaking 2026",
+  "date": "2026-12-18",
+  "status": "pending"
  }
 }
