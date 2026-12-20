@@ -128,10 +128,6 @@
    "breaking": true,
    "place": ""
   },
-  "5757": {
-   "breaking": true,
-   "place": ""
-  },
   "5760": {
    "breaking": true,
    "place": ""
@@ -163,10 +159,6 @@
   "5768": {
    "breaking": true,
    "place": "Hannover, Germany"
-  },
-  "5771": {
-   "breaking": true,
-   "place": "Plochingen, Germany"
   },
   "5772": {
    "breaking": true,
@@ -221,6 +213,10 @@
    "place": "Vaduz, Liechtenstein"
   },
   "5783": {
+   "breaking": true,
+   "place": ""
+  },
+  "5791": {
    "breaking": true,
    "place": ""
   }
