@@ -1258,5 +1258,23 @@
   "stage": "B razred B-girls St.mladež (Youth) Top 1 KnockOut",
   "url": "https://and8.dance/en/stats/reports/5785/4830/r/",
   "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "5378",
+  "event": "Dubai Open Breaking 2026",
+  "date": "2026-12-18",
+  "stage": "1vs1 Junior Men Top 32 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/5378/4002/r/",
+  "reason": "page says 32 battles, found 1"
+ },
+ {
+  "source": "and8",
+  "event_id": "5378",
+  "event": "Dubai Open Breaking 2026",
+  "date": "2026-12-18",
+  "stage": "1vs1 Junior Women Top 16 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/5378/4862/r/",
+  "reason": "page says 16 battles, found 4"
  }
 ]
