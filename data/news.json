@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-20T15:41:10Z",
+ "updated": "2026-12-21T19:48:26Z",
  "upcoming": [
-  {
-   "source": "and8",
-   "id": "5378",
-   "name": "Dubai Open Breaking 2026",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "url": "https://and8.dance/en/e/5378",
-   "place": "Dubai, United Arab Emirates",
-   "image": null
-  },
   {
    "source": "and8",
    "id": "5740",
@@ -30,6 +20,16 @@
    "url": "https://www.worlddancesport.org/Events/Kurume-City-Japan-16012027-17012027-8907",
    "place": "Kurume City, Japan",
    "image": null
+  },
+  {
+   "source": "breakkonnect",
+   "id": "5089",
+   "name": "BreakMaxxing",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "url": "https://breakkonnect.com/event/5089",
+   "place": "",
+   "image": "https://images-ivn6elc3dq-uc.a.run.app/0888e7d3-aba6-4c66-afa1-45db6e3d1b82/480/300"
   },
   {
    "source": "and8",
@@ -122,6 +122,16 @@
    "image": null
   },
   {
+   "source": "breakkonnect",
+   "id": "5085",
+   "name": "For The Love",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "url": "https://breakkonnect.com/event/5085",
+   "place": "Avondale, AZ, USA",
+   "image": "https://images-ivn6elc3dq-uc.a.run.app/0474bb79-26ec-473c-919c-04b1e227a868/480/300"
+  },
+  {
    "source": "and8",
    "id": "5781",
    "name": "Red Bull BC One Cypher Belgium 2027",
@@ -160,6 +170,16 @@
    "url": "https://and8.dance/en/e/5783",
    "place": "Le tROCKé Café, France",
    "image": null
+  },
+  {
+   "source": "breakkonnect",
+   "id": "5087",
+   "name": "Bashville Stampede",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "url": "https://breakkonnect.com/event/5087",
+   "place": "Nashville, TN, USA",
+   "image": "https://images-ivn6elc3dq-uc.a.run.app/b4898b76-fb41-447c-85a2-71fbb45a02b0/480/300"
   },
   {
    "source": "and8",
@@ -220,16 +240,6 @@
    "url": "https://and8.dance/en/e/5765",
    "place": "Salach, Germany",
    "image": null
-  },
-  {
-   "source": "breakkonnect",
-   "id": "4959",
-   "name": "DC at 20",
-   "start": "2027-05-08",
-   "end": "2027-05-08",
-   "url": "https://breakkonnect.com/event/4959",
-   "place": "Dumaguete City, Negros Oriental, Philippines",
-   "image": "https://images-ivn6elc3dq-uc.a.run.app/4bc2dae2-ac5a-41f9-92fd-131b5e827033/480/300"
   },
   {
    "source": "and8",
@@ -451,7 +461,14 @@
    "title": "The history of Red Bull BC One",
    "source": "Red Bull",
    "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmFONFc0aGdnNjhJU1pNYkNPZjRXMkxreWNhczhLNGdqMm9Cek9yakJ1WlZJQjhfbjFpdTg3WUIzazZ0TFczU29TcDlRdU5uSkRVWEMtV01lV0VaTHlDY0hOa3FXdmhvSG5HclhYQXN0SjRrd2xOclBLZHNKMW9VMkNBcTd2RnZWQlJvdmR4OGdULWlvbGJNQ1JMWF9PLTV5MmtHTGZrQ0tOT2NNNXFETGJ6c05BeE0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlYyNVp0RTdDLVdXT1N5RmFBT0pzbkFPeHlVMVNCdjJtcEZHM2RiYkRCR2s4aEp6SlRFSnRuN3hpZ01FY1I2U3lWN2UtU211QjIwWFRLUFNNUVJxZUZPa2o4V1NxWWdVMUx0NjdjdlJ2R0ZwTmpZZ3hIS1ppVThUMkRuZFZfWnlVVnFwRndQbDJNMVRUTjdtb3BaTDByV1UzR2NJODZlQUhpeWV4NXRWQWl5dm9LZw?oc=5",
+   "image": null
+  },
+  {
+   "title": "This Young guy Shocked everyone by its singing😱🌟#bgt #agt #goldenbuzzer #skills #creatorsearchinginsight #cool",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPczR0Yi1VM0xUNWZaSmpucFFsUG5ZZGRzOVBmbGdldlQ4TlBGdFhjT3FPeDBuQ0tBbzNHYXhjNGhJVHlIcUhhRHFzNFJ3R19IMW5ZdHhLcVJNU0V6YzFGQnB4VHlGZlk4WWlrSVdNSEQ0cENqQUI3Mzlmbl9HX1FDa3ZWUG5reFNjSUZOZWJZdlVFTlpQME83NFkzZDZ5aXVXLTJTYjdzeFRVazBfbENEbVBnZ0FGcDZWN25hd0lNS2lFdlpJQTBSQ3M2d1BBcUhocndRTXlZRng0MHNHdkxsNy1rRDNHUi1keW1PZE1TeC1iRWYtd2pPNkFB?oc=5",
    "image": null
   },
   {
@@ -462,10 +479,10 @@
    "image": null
   },
   {
-   "title": "That intro is next level!! 🤯🔥 B-boy Issin at @redbullbcone World Final in Toronto 🇨🇦🏆 #redbullbcone #breaking #bboy #breakdance #fyp",
+   "title": "🤯😱😱🔥OMG#trending #fyypp #viralpage #Reels #family #NFLgame",
    "source": "NewsBreak: Local News & Alerts",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYlVLVUtmOVVLcktQWE1QUEo4NVdnM0EwNzJfd1ByMnd2WEJlV21KMzF4VUV4RTJOelVlYWc0a0pReE9nR2NlRGxXcmhrLUpuRGFRckRUOGFtUmlxS2dFQklmbEYzSE56X0xIM3BhRWloaTRibjFSX1ppbUhvVjBhWktLUlBZUVRJYjRLU0RUSG51aWJ3UEMzdWtzc2FveUoxa01HdFdDNG1ZSDlxcXpKU0N2bTdjNlZ2bXlUS09xQmxRMDIya3ZvVlRDUGt3QVZWTEUwQUY4d01mVnpVekxWdWFFcjhVNklDaUFfMW01emxvY3AtRjJ3cm1Vek9NcnNFOERVWlJEdVphYzA?oc=5",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeERuTVhvTk1JcGdBRTE2ZHZlbHBzRmN4RHlsWi1wU2swNnE5UkNFb0c5UFYzUzRYcTd2QmRQY2dxVUtPM1ZLRHRNZkFfYm1nYkp6b2gxdjF5ZGR0VmhJa2NVVnVybkVyZDI1a2p3emUtZXJfMzR3TmFWdjRrUnlpcUlxcTNOX2JLaU5xN1BUcjJBWlR3TnUxaHk5Y1o3UXhUbDdBMG5IZ3JmTlgwcjBiS0lOSS1PQQ?oc=5",
    "image": null
   },
   {
@@ -476,10 +493,10 @@
    "image": null
   },
   {
-   "title": "🤖🤖#dance #art #tutting #freestyle #artist #ThePawfectMoment #OddlySatisfying",
+   "title": "rip mamba || #kobebryant #lakers #edit #viral #kobe",
    "source": "NewsBreak: Local News & Alerts",
-   "date": "2026-12-13",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN0ZLRjZEbXJrdEE3MHFLWEMtTmNuS1BEUmJZcHpqVEtvdG5URTU4YmdpYy1td01UTjVFVVZ1NkJqY09DOV9TN051LUdXNE8xU2QtdGU5T2R6UWdhSGo3SzdlNlk0MWtqVk5wTmV2aE9QaXdSU2YtbE00UmxPNjNxSXhLZzNBZTNOaThVX3BxZTItWFhTMXJSeU9kMC1YWnpubHFhQS13ODdac184bGtMeE1USnBEeWJGUGJPVElRMXpGODZjUU5kNkFR?oc=5",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWp3UEtaelJnaHd1TzlOMWFNSElQd3p0eEdKci1QaExsSU9Qb1lQVGdmeHBhbi03NkR1SjBoaGx4OUZFRmsyNGdIeWFBb0tlaWxOVWNHdDY2SkRjLUdHNXJET1Q4VjNDSVZqRlczM0VSWFF1Sk56bjJqS0JjQWpMaG5tSUtrOHJZM0V2ejduSlpQbjRlcWRxaFlERFV2UlVhY1JFeFdJSS1mMG5wUHU4?oc=5",
    "image": null
   },
   {
@@ -487,20 +504,6 @@
    "source": "NewsGhana",
    "date": "2026-12-09",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNWU4ZVJ3OXZFenRVakxoaENhZWZudjNheFMya0RBZEhQM2JaUWJDcnRaZEg1eldEUGNGRTlNZjBHRjRiYmhQQm1MZ3RTQkx4bTd3M1ZXZVkybnV4a1hZU0VMSExKQUdZdW1VTGh5Ul9kcVVhd2U3QTJaYVRMaXRqcy1vcG5ELVplRHpmRQ?oc=5",
-   "image": null
-  },
-  {
-   "title": "\"I Prepared Like Never Before\". B-Girl Stefani Posts Her Best Result at the Breaking World Championship",
-   "source": "detalks.media",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTTg3SU5SZkFCSThYTUxCeXpXcGVXTGxlZ3VfRzF3YkExTW82Z3hJUGl4NHBITDItVGZDMktyUDV4WkwtaU5TTzY2bmFwYS1adE5xMEFGenN3UGQ1QWx0V2pyY0NkRWZYcmMtZjA3Mlh6TG1lM1dFbnFrVFhyOEpEUV9FVllDRVhnZUxSdVAta3U3RVAta1JONU5CT1lGaHhIVndsTXNFUVNKQUZ0d1d1a3ZCXzh0bkhXaEYyOENGNFZseExTNjUyWQ?oc=5",
-   "image": null
-  },
-  {
-   "title": "China's breaking champ takes a spin in Paris world championships",
-   "source": "CGTN",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObWpKN3ZHRlRVTEFseTFKb0ZGaXRDTmJMZHVqcmxCLVRYcWp6c0c4dWh1cHhhcm5tLUZra0dSemdNQWZYZlVyMFlJaDJ3RE1rX0hXZHZNeGUwRi15emlPeHZVbGVpaWN4U19rZTZkUWR2cHNFUUtxVHAtVUZCaXhUbmVkVk05WlhGajNhM2RYcXVyOFktNnh3MkNZcGY3WUhud1dtbTNvWWNpSmJuRng2YVlpRlFza0JzR09IclhYVFo?oc=5",
    "image": null
   }
  ],
