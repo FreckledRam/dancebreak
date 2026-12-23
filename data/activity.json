@@ -1,5 +1,34 @@
 [
  {
+  "time": "2026-12-23T17:16:44Z",
+  "kind": "check",
+  "source": "breakkonnect",
+  "text": "107 events listed.",
+  "battles": 0,
+  "events": 0,
+  "run": "2026-12-23T17:14:53Z"
+ },
+ {
+  "time": "2026-12-23T17:16:42Z",
+  "kind": "check",
+  "source": "wdsf",
+  "text": "4 events listed.",
+  "battles": 0,
+  "events": 0,
+  "run": "2026-12-23T17:14:53Z"
+ },
+ {
+  "time": "2026-12-23T17:16:39Z",
+  "kind": "check",
+  "source": "and8",
+  "text": "174 events listed, Did not run: a test scrape of a known event (Dubai Open Breaking 2026) no longer matches what was collected before, so the site has probably changed. Nothing was scraped.",
+  "battles": 0,
+  "events": 0,
+  "run": "2026-12-23T17:14:53Z",
+  "skipped": true,
+  "error": "a test scrape of a known event (Dubai Open Breaking 2026) no longer matches what was collected before, so the site has probably changed"
+ },
+ {
   "time": "2026-12-22T17:34:29Z",
   "kind": "check",
   "source": "breakkonnect",

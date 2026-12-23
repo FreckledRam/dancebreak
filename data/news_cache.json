@@ -215,6 +215,14 @@
   "5791": {
    "breaking": true,
    "place": ""
+  },
+  "5794": {
+   "breaking": true,
+   "place": "Baden, Switzerland"
+  },
+  "5789": {
+   "breaking": true,
+   "place": "Rostock, Germany"
   }
  }
 }
