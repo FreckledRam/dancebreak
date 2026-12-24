@@ -92,8 +92,7 @@
  "5358": {
   "name": "German Breaking Championships 2026",
   "date": "2026-07-26",
-  "status": "collected",
-  "battles": 44
+  "status": "pending"
  },
  "5633": {
   "name": "WDSF 3vs3 台灣選拔",
@@ -146,8 +145,7 @@
  "5269": {
   "name": "World Kidz Breaking Champion 2026",
   "date": "2026-05-24",
-  "status": "collected",
-  "battles": 84
+  "status": "pending"
  },
  "5508": {
   "name": "NBL Youth League Eindhoven (Urban Dansdagen)",
@@ -212,8 +210,7 @@
  "5350": {
   "name": "ROCK HARDER",
   "date": "2026-03-22",
-  "status": "nothing_to_collect",
-  "battles": 0
+  "status": "pending"
  },
  "5355": {
   "name": "CDance Battle Vol 8",
@@ -464,8 +461,7 @@
  "5224": {
   "name": "The Freshest Prince:ess of Austria 2025",
   "date": "2025-09-21",
-  "status": "collected",
-  "battles": 18
+  "status": "pending"
  },
  "5207": {
   "name": "Swiss Breaking Championship 2025",
@@ -512,14 +508,12 @@
  "5129": {
   "name": "Move For Freedom 2025",
   "date": "2025-08-03",
-  "status": "nothing_to_collect",
-  "battles": 0
+  "status": "pending"
  },
  "4903": {
   "name": "German Breaking Championships 2025",
   "date": "2025-08-02",
-  "status": "collected",
-  "battles": 76
+  "status": "pending"
  },
  "4954": {
   "name": "Cypher Town ✘ Silverback Europe",
@@ -566,8 +560,7 @@
  "5177": {
   "name": "Molde Dansefestival 2025",
   "date": "2025-07-05",
-  "status": "nothing_to_collect",
-  "battles": 0
+  "status": "pending"
  },
  "5002": {
   "name": "Streetdance Battle Series 2025 – Vol. 4",
@@ -968,8 +961,7 @@
  "4942": {
   "name": "Solothurner Tanztage 2024",
   "date": "2024-12-08",
-  "status": "nothing_to_collect",
-  "battles": 0
+  "status": "pending"
  },
  "4868": {
   "name": "Streetdance Battle Series Upper Austria – Vol. 4 – Grand Final",
@@ -1232,8 +1224,7 @@
  "4782": {
   "name": "Canada National Breaking Championship Weekend",
   "date": "2024-07-14",
-  "status": "collected",
-  "battles": 52
+  "status": "pending"
  },
  "4754": {
   "name": "Streetdance Battle Series Upper Austria – Vol. 2",
@@ -1286,8 +1277,7 @@
  "4650": {
   "name": "German Breaking Championship 2024",
   "date": "2024-05-26",
-  "status": "collected",
-  "battles": 40
+  "status": "pending"
  },
  "4558": {
   "name": "World Kidz Breaking Champion 2024",
@@ -1460,8 +1450,7 @@
  "4596": {
   "name": "B-Girl City XII",
   "date": "2024-03-03",
-  "status": "nothing_to_collect",
-  "battles": 0
+  "status": "pending"
  },
  "4639": {
   "name": "Streetdance Battle Series Upper Austria – Vol. 1",
@@ -1538,8 +1527,7 @@
  "4559": {
   "name": "Solothurner Tanztage 2023",
   "date": "2023-12-03",
-  "status": "nothing_to_collect",
-  "battles": 0
+  "status": "pending"
  },
  "4590": {
   "name": "Coupe de France Breaking à Cergy-Pontoise",
@@ -2029,8 +2017,7 @@
  "4250": {
   "name": "National Championship on Breaking + Street Dance",
   "date": "2022-11-27",
-  "status": "collected",
-  "battles": 39
+  "status": "pending"
  },
  "4247": {
   "name": "Breaking K Series 2022 Final",
@@ -2219,8 +2206,7 @@
  "3882": {
   "name": "Find Your Flow Festival 2022 Day 2",
   "date": "2022-07-03",
-  "status": "nothing_to_collect",
-  "battles": 0
+  "status": "pending"
  },
  "3943": {
   "name": "ROCK HARDER: Battle for the North",
@@ -2261,8 +2247,7 @@
  "3388": {
   "name": "Late Night Battle 2019",
   "date": "2022-06-11",
-  "status": "nothing_to_collect",
-  "battles": 0
+  "status": "pending"
  },
  "3998": {
   "name": "French Breaking Championship 2022",
@@ -2555,8 +2540,7 @@
  "3255": {
   "name": "TLB Prague 2020",
   "date": "2020-03-07",
-  "status": "nothing_to_collect",
-  "battles": 0
+  "status": "pending"
  },
  "3248": {
   "name": "Castle Rock Jam & Battle - Vol. 3",
@@ -3044,8 +3028,7 @@
  "391": {
   "name": "World Afro Dance 2016",
   "date": "2016-05-13",
-  "status": "nothing_to_collect",
-  "battles": 0
+  "status": "pending"
  },
  "375": {
   "name": "the dance",
@@ -3130,8 +3113,7 @@
  "5378": {
   "name": "Dubai Open Breaking 2026",
   "date": "2026-12-18",
-  "status": "collected",
-  "battles": 5
+  "status": "pending"
  },
  "5757": {
   "name": "Swiss Breaking Championship 2026",

@@ -14,6 +14,12 @@ const dash = '<span class="muted">-</span>';
 // the same rule as analytics.key in the pipeline: one person whatever the capitals, accents and spaces
 const personKey = (s) => s.normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '') || s.trim().toLowerCase();
 
+// A battle's stage is the competition and its bracket phase in one: "1vs1 B-Girls Adult Top 16 KnockOut".
+// The competition is what is left once the phase is cut off; the phase is shown as the battle's Stage.
+const PHASE = /\s*[-–:,]?\s*\b(?:top\s*\d+|finals?|semi[- ]?finals?|quarter[- ]?finals?|round\s*-?robin|pre\s*-?qualifiers?|knock\s*-?outs?|group\s+\w+|battle\s+for\s+(?:3rd|third)|3rd\s+place|third\s+place|prelims?|preselection|elimination|best\s*\d+|last\s*\d+)\b.*$/i;
+const competitionOf = (stage) => String(stage || '').replace(PHASE, '').trim() || String(stage || '') || NULL;
+const phaseOf = (stage) => { const c = competitionOf(stage); return String(stage || '').slice(c.length).trim() || String(stage || ''); };
+
 // ---- the battles, as objects. Battles whose system is uncertain are held out, as everywhere else.
 let BATTLES = [];
 const JUDGE_NAMES = {};
@@ -335,7 +341,7 @@ async function showBattle(td, b) {
   } catch { td.firstChild.textContent = 'Could not load this battle. Try again.'; }
 }
 
-// ---- an event opened: its battles, one table per judging system, with that system's columns
+// ---- an event opened: its competitions (1vs1 B-Boys, 1vs1 B-Girls...). One click more opens a competition's battles.
 async function showEvent(td, row) {
   td.innerHTML = '<div class="ev"><span class="muted">Loading…</span></div>';
   const box = td.firstChild;
@@ -346,13 +352,40 @@ async function showEvent(td, row) {
     info.one_vote !== null && `${info.one_vote}% decided by one vote`].filter(Boolean).join(' · ') : '';
   box.innerHTML = facts || ev.url ? `<p class="key" title="Field: average Elo today of the eight highest-rated breakers who entered. The percentages cover the whole event">${esc(facts)}${
     ev.url ? `${facts ? ' · ' : ''}<a href="${esc(ev.url)}" target="_blank" rel="noopener">Source page</a>` : ''}</p>` : '';
+  const comps = new Map();
+  for (const b of row.list) { const c = competitionOf(b.stage); if (!comps.has(c)) comps.set(c, []); comps.get(c).push(b); }
+  const rows = [...comps].map(([name, list]) => {
+    const judges = new Map();
+    list.forEach((x) => x.jk.forEach((k, i) => judges.set(k, JUDGE_NAMES[k] || x.judges[i])));
+    return { k: name, name, event: row.name, title: `${row.name}, ${name}`, list,
+      system: [...new Set(list.map((x) => x.system))].join(', '), people: countsOf(list).people, battles: list.length,
+      judges: judges.size, names: [...judges.values()].join(', ') };
+  });
+  const part = document.createElement('div');
+  part.innerHTML = '<div class="filters"></div><div class="scroll"><table class="rank comps"></table></div><div class="pager"></div>';
+  box.append(part);
+  rankTable(part.querySelector('table'), part.querySelector('.pager'), [
+    ['name', 'Competition', { fmt: (r) => `<b>${esc(r.name)}</b>`, tip: 'The category, as the source names it without the bracket part. Click a row for its battles' }],
+    ['system', 'Judging system', { tip: 'How the battles were judged' }],
+    ['people', 'Entrants', { num: true, tip: 'Different competitors in the battles that match' }],
+    ['battles', 'Battles', { num: true, tip: 'Battles that match. Only 1 vs 1 battles are recorded' }],
+    ['judges', 'Judges', { num: true, tip: 'Different judges in the battles that match' }],
+    ['names', 'Judge names', { fmt: (r) => `<span class="names" title="${esc(r.names)}">${esc(r.names) || dash}</span>`, tip: 'Everyone who judged the battles that match' }],
+  ], { pageSize: 25, tools: part.querySelector('.filters'), file: 'event_competitions', title: `${row.name}, competitions`, total: () => rows.length,
+    outside: () => [['Event', row.name], ...filterWords(EXPLORE.f)], onRow: () => '',
+    onOpen: (td, c) => { td.innerHTML = '<div class="ev"></div>'; showBattles(td.firstChild, c, ev); } }).set(rows);
+}
+
+// ---- a competition opened: its battles, one table per judging system, with that system's columns
+function showBattles(box, row, ev) {
   const systems = Object.groupBy ? Object.groupBy(row.list, (b) => b.system) : row.list.reduce((o, b) => ((o[b.system] ??= []).push(b), o), {});
+  const several = Object.keys(systems).length > 1;
   for (const [system, list] of Object.entries(systems)) {
     const part = document.createElement('div');
-    part.innerHTML = `<div class="filters"><h4>${esc(system)}</h4></div><div class="scroll"><table class="rank battles"></table></div><div class="pager"></div>`;
+    part.innerHTML = `<div class="filters">${several ? `<h4>${esc(system)}</h4>` : ''}</div><div class="scroll"><table class="rank battles"></table></div><div class="pager"></div>`;
     box.append(part);
     const full = list.map((b) => {
-      const battle = ev.battles[b.idx], rounds = scoreCells(battle), out = { ...b, k: String(b.n) };
+      const battle = ev.battles[b.idx], rounds = scoreCells(battle), out = { ...b, k: String(b.n), phase: phaseOf(b.stage) };
       const overall = (c) => c?.over ?? c?.vote;
       const way = (v) => (v === undefined || v === '' ? 0 : v === 'red' || +v < 0 ? -1 : v === 'blue' || +v > 0 ? 1 : 0);
       let red = 0, blue = 0;
@@ -384,13 +417,13 @@ async function showEvent(td, row) {
     const person = (side, k) => [side, side === 'red' ? 'Red' : 'Blue', { tip: `Breaker on the ${side} side`,
       fmt: (x) => `<i class="tick ${side}"></i>${x[k] ? `<a class="plink" data-breaker="${esc(x[k])}">${esc(x[side])}</a>` : esc(x[side])}` }];
     rankTable(part.querySelector('table'), part.querySelector('.pager'), [
-      ['stage', 'Stage', { tip: 'The category and bracket, as the source names it' }], person('red', 'rk'), person('blue', 'bk'),
+      ['phase', 'Stage', { tip: 'The part of the bracket, as the source names it' }], person('red', 'rk'), person('blue', 'bk'),
       ['winner', 'Winner', { fmt: (x) => `<b>${esc(x.winner)}</b>`, tip: 'Who won the battle' }],
       ...(system === 'Traditional' ? [] : [['rounds', 'Rounds', { num: true, tip: 'Rounds in the battle' }],
         ['roundWins', 'Round wins', { num: true, tip: 'Rounds won by red, then by blue' }]]),
       ['votes', 'Votes', { num: true, tip: 'Judge votes for red, then for blue, over every round' }], ...scoreCols,
-    ], { pageSize: 25, tools: part.querySelector('.filters'), file: 'event_battles', title: `${row.name}, ${system}`, total: () => full.length,
-      outside: () => [['Event', row.name], ['Judging system', system], ...filterWords(EXPLORE.f)], onRow: () => '', onOpen: showBattle }).set(full);
+    ], { pageSize: 25, tools: part.querySelector('.filters'), file: 'event_battles', title: `${row.title}, ${system}`, total: () => full.length,
+      outside: () => [['Event', row.event], ['Competition', row.name], ['Judging system', system], ...filterWords(EXPLORE.f)], onRow: () => '', onOpen: showBattle }).set(full);
   }
 }
 
@@ -404,6 +437,7 @@ function eventRows(list) {
     mine.forEach((x) => x.jk.forEach((k, i) => judges.set(k, JUDGE_NAMES[k] || x.judges[i])));
     return { k: file, name: b.event, when: b.date || (b.year ? String(b.year) : null), year: b.year, md: b.md || null,
       place: b.places.at(-1) || null, system: [...new Set(mine.map((x) => x.system))].join(', '), people: c.people, battles: mine.length,
+      comps: new Set(mine.map((x) => competitionOf(x.stage))).size,
       judges: c.judges, names: [...judges.values()].join(', '), list: mine };
   });
 }
@@ -448,6 +482,7 @@ function startExplore() {
     ['when', 'Year', { num: true, fmt: (r) => r.year || dash, tip: 'The year the event took place. Sorting by it puts events in date order', csv: [['Year', (r) => r.year]], group: { of: (v) => v.slice(0, 4) } }],
     ['md', 'Month', { fmt: (r) => r.md || dash, tip: 'Month and day (MM-DD). Some events record only the year', group: { of: (v) => v.slice(0, 2), label: (m) => MONTHS[+m - 1] } }],
     ['place', 'Location', { fmt: (r) => (r.place ? esc(r.place) : '<span class="muted">Null</span>'), tip: 'Where the event was held. Null when the source does not say' }],
+    ['comps', 'Competitions', { num: true, tip: 'Competitions with battles that match, such as 1vs1 B-Boys and 1vs1 B-Girls. Click a row to see them' }],
     ['system', 'System', { tip: 'The judging system, or systems, of the battles that match' }],
     ['people', 'Competitors', { num: true, tip: 'Different competitors in the battles that match' }],
     ['battles', 'Battles', { num: true, tip: 'Battles that match. Only 1 vs 1 battles are recorded' }],

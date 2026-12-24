@@ -53,9 +53,9 @@ class Clicks:
     def get(self, url):
         if "data=1" not in url:
             return "<html>stage</html>"
+        if self.broken == "all":
+            raise RuntimeError("failed after 3 tries (HTTP 500): GET " + url)
         if "x=980&y=400" in url:
-            if self.broken == "all":
-                raise RuntimeError("failed after 3 tries (HTTP 500): GET " + url)
             return self.battle
         if self.broken == "one" and "x=615&y=280" in url:
             raise RuntimeError("failed after 3 tries (HTTP 500): GET " + url)
@@ -71,3 +71,23 @@ def test_broken_click_skips_one_battle():
 def test_nothing_loaded_still_fails():
     with pytest.raises(RuntimeError):
         and8.scrape_stage(Clicks("all"), "https://x/en/stats/reports/1/2/r/", "Final KnockOut")
+
+
+def test_failed_and_empty_clicks_are_flagged_not_fatal():
+    class EmptyAndBroken(Clicks):
+        def get(self, url):
+            if "x=980&y=400" in url:
+                raise RuntimeError("failed after 3 tries (HTTP 500): GET " + url)
+            return "<html>stage</html>" if "data=1" not in url else ""
+    found, problems = and8.scrape_stage(EmptyAndBroken("one"), "https://x/en/stats/reports/1/2/r/", "Final KnockOut")
+    assert found == [] and any("could not be loaded" in p for p in problems)
+
+
+def test_multi_day_event_is_one_event():
+    day = lambda d, cat, url: {"id": "5378", "name": "Dubai Open Breaking 2026", "date": d, "url": "u",
+                               "categories": [{"name": cat, "id": "1", "stages": [{"label": "Top 8", "url": url}]}]}
+    out = and8.merge_days([day("2026-12-20", "1vs1 Men", "a"), day("2026-12-19", "1vs1 Men", "b"),
+                           day("2026-12-18", "1vs1 Junior", "c")])
+    assert len(out) == 1
+    assert out[0]["date"] == "2026-12-18"
+    assert [len(c["stages"]) for c in out[0]["categories"]] == [2, 1]

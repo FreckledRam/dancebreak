@@ -73,7 +73,29 @@ def list_events(fetch, years: list[int] | None = None) -> list[dict]:
         else:
             html = fetch.post(f"{BASE}/reports/", data={"is_ajax": 1, "year": year})
         events += parse_listing(html)
-    return events
+    return merge_days(events)
+
+
+def merge_days(events: list[dict]) -> list[dict]:
+    """A multi-day event is listed once per day under the same report id (Dubai Open Breaking 2026:
+    Dec 18, 19 and 20), each row carrying that day's categories. Collected row by row, the same id
+    was scraped three times with different days' battles, and the pre-scrape check compared three
+    copies of one event. One event per id: the first day's date, every day's categories."""
+    merged = {}
+    for ev in events:
+        if ev["id"] not in merged:
+            merged[ev["id"]] = {**ev, "categories": list(ev["categories"])}
+            continue
+        keep = merged[ev["id"]]
+        keep["date"] = min(keep["date"], ev["date"])
+        for cat in ev["categories"]:
+            same = next((c for c in keep["categories"] if c["name"] == cat["name"] and c.get("id") == cat.get("id")), None)
+            if same is None:
+                keep["categories"].append(cat)
+            else:
+                seen = {st["url"] for st in same["stages"]}
+                same["stages"] += [st for st in cat["stages"] if st["url"] not in seen]
+    return list(merged.values())
 
 
 # ---- battles
@@ -282,11 +304,12 @@ def scrape_stage(fetch, stage_url: str, label: str, save=None) -> tuple[list[dic
             seen.add(_signature(battle))
             found.append({**battle, "url": url, "group": group})
 
-    failed = []
+    failed, tried = [], []
 
     def click(url: str) -> str | None:
         """One battle link. And8 answers some old bracket clicks with a server error every time: skip just
         that one and keep the rest of the stage, so a single broken battle cannot sink a whole event."""
+        tried.append(url)
         try:
             return fetch.get(url)
         except RuntimeError as exc:
@@ -321,8 +344,8 @@ def scrape_stage(fetch, stage_url: str, label: str, save=None) -> tuple[list[dic
                 save(f"x{x}y{y}.html", html)
             add(html, url)
 
-    if failed and not found:
-        raise RuntimeError(failed[0][1])    # nothing loaded at all: more likely the site is down, so retry later
+    if failed and len(failed) == len(tried):
+        raise RuntimeError(failed[0][1])    # every link failed: more likely the site is down, so retry later
     for url, why in failed:
         problems.append(f"one battle link could not be loaded and was skipped, so this stage may be missing a battle. "
                         f"{why.split(':')[0]}: {url}")
