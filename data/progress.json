@@ -5,10 +5,10 @@
  "sources": {
   "and8": {
    "todo": 10,
-   "done": 0,
+   "done": 10,
    "started": "2026-12-25T17:14:44Z",
    "eta_seconds": 450
   }
  },
- "updated": "2026-12-25T17:14:44Z"
+ "updated": "2026-12-25T17:25:26Z"
 }
