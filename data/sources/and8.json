@@ -92,7 +92,8 @@
  "5358": {
   "name": "German Breaking Championships 2026",
   "date": "2026-07-26",
-  "status": "pending"
+  "status": "collected",
+  "battles": 64
  },
  "5633": {
   "name": "WDSF 3vs3 台灣選拔",
@@ -145,7 +146,8 @@
  "5269": {
   "name": "World Kidz Breaking Champion 2026",
   "date": "2026-05-24",
-  "status": "pending"
+  "status": "collected",
+  "battles": 98
  },
  "5508": {
   "name": "NBL Youth League Eindhoven (Urban Dansdagen)",
@@ -210,7 +212,8 @@
  "5350": {
   "name": "ROCK HARDER",
   "date": "2026-03-22",
-  "status": "pending"
+  "status": "collected",
+  "battles": 6
  },
  "5355": {
   "name": "CDance Battle Vol 8",
@@ -461,7 +464,8 @@
  "5224": {
   "name": "The Freshest Prince:ess of Austria 2025",
   "date": "2025-09-21",
-  "status": "pending"
+  "status": "collected",
+  "battles": 51
  },
  "5207": {
   "name": "Swiss Breaking Championship 2025",
@@ -508,12 +512,14 @@
  "5129": {
   "name": "Move For Freedom 2025",
   "date": "2025-08-03",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "4903": {
   "name": "German Breaking Championships 2025",
   "date": "2025-08-02",
-  "status": "pending"
+  "status": "collected",
+  "battles": 84
  },
  "4954": {
   "name": "Cypher Town ✘ Silverback Europe",
@@ -560,7 +566,8 @@
  "5177": {
   "name": "Molde Dansefestival 2025",
   "date": "2025-07-05",
-  "status": "pending"
+  "status": "nothing_to_collect",
+  "battles": 0
  },
  "5002": {
   "name": "Streetdance Battle Series 2025 – Vol. 4",
@@ -3113,16 +3120,19 @@
  "5378": {
   "name": "Dubai Open Breaking 2026",
   "date": "2026-12-18",
-  "status": "pending"
+  "status": "collected",
+  "battles": 12
  },
  "5757": {
   "name": "Swiss Breaking Championship 2026",
   "date": "2026-12-19",
-  "status": "pending"
+  "status": "collected",
+  "battles": 56
  },
  "5415": {
   "name": "Streetdance Battle Series 2026 - Vol. 3",
   "date": "2026-12-12",
-  "status": "pending"
+  "status": "collected",
+  "battles": 48
  }
 }

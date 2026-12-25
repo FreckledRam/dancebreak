@@ -28,15 +28,6 @@
  },
  {
   "source": "and8",
-  "event_id": "5269",
-  "event": "World Kidz Breaking Champion 2026",
-  "date": "2026-05-23",
-  "stage": "1vs1 B-Boy U18 Top 64 KnockOut",
-  "url": "https://and8.dance/en/stats/reports/5269/3757/r/",
-  "reason": "bracket layout not mapped for 'Top 64 KnockOut'"
- },
- {
-  "source": "and8",
   "event_id": "5596",
   "event": "Red Bull BC One Cypher Italy 2026",
   "date": "2026-05-23",
@@ -124,24 +115,6 @@
   "stage": "1vs1 Kids Top 16 KnockOut",
   "url": "https://and8.dance/en/stats/reports/4932/3739/r/",
   "reason": "could not tell if this category is breaking; not collected"
- },
- {
-  "source": "and8",
-  "event_id": "4903",
-  "event": "German Breaking Championships 2025",
-  "date": "2025-08-01",
-  "stage": "1vs1 B-Girl Youth (Quali) Top 4 KnockOut",
-  "url": "https://and8.dance/en/stats/reports/4903/3630/r/",
-  "reason": "no battles found"
- },
- {
-  "source": "and8",
-  "event_id": "4903",
-  "event": "German Breaking Championships 2025",
-  "date": "2025-08-01",
-  "stage": "1vs1 B-Girl Pro (Quali) Top 8 KnockOut",
-  "url": "https://and8.dance/en/stats/reports/4903/3633/r/",
-  "reason": "no battles found"
  },
  {
   "source": "and8",
@@ -1264,6 +1237,24 @@
   "event_id": "5378",
   "event": "Dubai Open Breaking 2026",
   "date": "2026-12-18",
+  "stage": "1vs1 Men Top 32 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/5378/4861/r/",
+  "reason": "page says 32 battles, found 1"
+ },
+ {
+  "source": "and8",
+  "event_id": "5378",
+  "event": "Dubai Open Breaking 2026",
+  "date": "2026-12-18",
+  "stage": "1vs1 Women Top 16 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/5378/4003/r/",
+  "reason": "page says 16 battles, found 5"
+ },
+ {
+  "source": "and8",
+  "event_id": "5378",
+  "event": "Dubai Open Breaking 2026",
+  "date": "2026-12-18",
   "stage": "1vs1 Junior Men Top 32 KnockOut",
   "url": "https://and8.dance/en/stats/reports/5378/4002/r/",
   "reason": "page says 32 battles, found 1"
@@ -1275,6 +1266,33 @@
   "date": "2026-12-18",
   "stage": "1vs1 Junior Women Top 16 KnockOut",
   "url": "https://and8.dance/en/stats/reports/5378/4862/r/",
-  "reason": "page says 16 battles, found 4"
+  "reason": "page says 16 battles, found 5"
+ },
+ {
+  "source": "and8",
+  "event_id": "5269",
+  "event": "World Kidz Breaking Champion 2026",
+  "date": "2026-05-23",
+  "stage": "1vs1 B-Boy U18 Top 64 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/5269/3757/r/",
+  "reason": "bracket layout not mapped for 'Top 64 KnockOut'"
+ },
+ {
+  "source": "and8",
+  "event_id": "4903",
+  "event": "German Breaking Championships 2025",
+  "date": "2025-08-01",
+  "stage": "1vs1 B-Girl Youth (Quali) Top 4 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4903/3630/r/",
+  "reason": "no battles found"
+ },
+ {
+  "source": "and8",
+  "event_id": "4903",
+  "event": "German Breaking Championships 2025",
+  "date": "2025-08-01",
+  "stage": "1vs1 B-Girl Pro (Quali) Top 8 KnockOut",
+  "url": "https://and8.dance/en/stats/reports/4903/3633/r/",
+  "reason": "no battles found"
  }
 ]

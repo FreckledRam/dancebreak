@@ -1,5 +1,32 @@
 [
  {
+  "time": "2026-12-25T17:25:32Z",
+  "kind": "check",
+  "source": "breakkonnect",
+  "text": "107 events listed.",
+  "battles": 0,
+  "events": 0,
+  "run": "2026-12-25T17:13:40Z"
+ },
+ {
+  "time": "2026-12-25T17:25:30Z",
+  "kind": "check",
+  "source": "wdsf",
+  "text": "4 events listed.",
+  "battles": 0,
+  "events": 0,
+  "run": "2026-12-25T17:13:40Z"
+ },
+ {
+  "time": "2026-12-25T17:25:28Z",
+  "kind": "check",
+  "source": "and8",
+  "text": "165 events listed, collected 419 battles from 8 events, 19 waiting.",
+  "battles": 419,
+  "events": 8,
+  "run": "2026-12-25T17:13:40Z"
+ },
+ {
   "time": "2026-12-24T17:17:12Z",
   "kind": "check",
   "source": "breakkonnect",

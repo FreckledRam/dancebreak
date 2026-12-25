@@ -4,10 +4,927 @@
  "date": "2026-07-25",
  "year": 2026,
  "url": "https://and8.dance/en/stats/reports/5358",
- "city": "Hannover",
- "country": "Germany",
- "place_url": "https://and8.dance/en/e/5358",
  "battles": [
+  {
+   "system": "SingleSlider",
+   "red": "Una",
+   "blue": "Mila",
+   "winner": "Una",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Girl Youth Top 4 KnockOut",
+    "r1j1over": "-14",
+    "r1j2over": "18",
+    "r1j3over": "-10",
+    "r1j4over": "-3",
+    "r1j5over": "10",
+    "r2j1over": "-58",
+    "r2j2over": "-11",
+    "r2j3over": "-10",
+    "r2j4over": "-4",
+    "r2j5over": "-31",
+    "r3j1over": "-16",
+    "r3j2over": "5",
+    "r3j3over": "4",
+    "r3j4over": "9",
+    "r3j5over": "26",
+    "breaker 1 (red)": "Una",
+    "breaker 2 (blue)": "Mila",
+    "winner": "Una",
+    "battle rounds": "3",
+    "number of judges": "5",
+    "breaker 1 round wins": "2",
+    "breaker 2 round wins": "1",
+    "breaker 1 vote count": "9",
+    "breaker 2 vote count": "6",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3952/?data=1&x=980&y=400&w=1225&type=r",
+   "id": "and8-5358-3952-top4knockout-01",
+   "stage": "1vs1 B-Girl Youth Top 4 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "esther",
+   "blue": "Lakisha",
+   "winner": "Lakisha",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Girl Youth Top 4 KnockOut",
+    "r1j1over": "54",
+    "r1j2over": "11",
+    "r1j3over": "10",
+    "r1j4over": "19",
+    "r1j5over": "16",
+    "r2j1over": "57",
+    "r2j2over": "13",
+    "r2j3over": "16",
+    "r2j4over": "23",
+    "r2j5over": "34",
+    "r3j1over": "22",
+    "r3j2over": "-21",
+    "r3j3over": "-9",
+    "r3j4over": "30",
+    "r3j5over": "32",
+    "breaker 1 (red)": "esther",
+    "breaker 2 (blue)": "Lakisha",
+    "winner": "Lakisha",
+    "battle rounds": "3",
+    "number of judges": "5",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "3",
+    "breaker 1 vote count": "2",
+    "breaker 2 vote count": "13",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3952/?data=1&x=570&y=400&w=1225&type=r",
+   "id": "and8-5358-3952-top4knockout-02",
+   "stage": "1vs1 B-Girl Youth Top 4 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Mila",
+   "blue": "Lakisha",
+   "winner": "Mila",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Girl Youth Top 4 KnockOut",
+    "r1j1over": "-17",
+    "r1j2over": "-20",
+    "r1j3over": "16",
+    "r1j4over": "-9",
+    "r1j5over": "20",
+    "r2j1over": "-28",
+    "r2j2over": "-32",
+    "r2j3over": "-10",
+    "r2j4over": "-8",
+    "r2j5over": "-12",
+    "breaker 1 (red)": "Mila",
+    "breaker 2 (blue)": "Lakisha",
+    "winner": "Mila",
+    "battle rounds": "2",
+    "number of judges": "5",
+    "breaker 1 round wins": "2",
+    "breaker 2 round wins": "0",
+    "breaker 1 vote count": "8",
+    "breaker 2 vote count": "2",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3952/?data=1&x=590&y=490&w=1225&type=r",
+   "id": "and8-5358-3952-top4knockout-03",
+   "stage": "1vs1 B-Girl Youth Top 4 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Una",
+   "blue": "esther",
+   "winner": "Una",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Girl Youth Top 4 KnockOut",
+    "r1j1over": "-28",
+    "r1j2over": "-26",
+    "r1j3over": "-46",
+    "r1j4over": "-7",
+    "r1j5over": "-14",
+    "r2j1over": "-41",
+    "r2j2over": "-28",
+    "r2j3over": "-39",
+    "r2j4over": "-12",
+    "r2j5over": "-23",
+    "breaker 1 (red)": "Una",
+    "breaker 2 (blue)": "esther",
+    "winner": "Una",
+    "battle rounds": "2",
+    "number of judges": "5",
+    "breaker 1 round wins": "2",
+    "breaker 2 round wins": "0",
+    "breaker 1 vote count": "10",
+    "breaker 2 vote count": "0",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3952/?data=1&x=590&y=300&w=1225&type=r",
+   "id": "and8-5358-3952-top4knockout-04",
+   "stage": "1vs1 B-Girl Youth Top 4 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Snow",
+   "blue": "Tiger5",
+   "winner": "Tiger5",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "-62",
+    "r1j2over": "-14",
+    "r1j3over": "-36",
+    "r1j4over": "-9",
+    "r1j5over": "-15",
+    "r2j1over": "-14",
+    "r2j2over": "9",
+    "r2j3over": "6",
+    "r2j4over": "36",
+    "r2j5over": "29",
+    "r3j1over": "-13",
+    "r3j2over": "16",
+    "r3j3over": "7",
+    "r3j4over": "36",
+    "r3j5over": "-15",
+    "breaker 1 (red)": "Snow",
+    "breaker 2 (blue)": "Tiger5",
+    "winner": "Tiger5",
+    "battle rounds": "3",
+    "number of judges": "5",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "2",
+    "breaker 1 vote count": "8",
+    "breaker 2 vote count": "7",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=615&y=175&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-01",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Cicov",
+   "blue": "Jonah",
+   "winner": "Cicov",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "-36",
+    "r1j2over": "-7",
+    "r1j3over": "21",
+    "r1j4over": "-5",
+    "r1j5over": "-22",
+    "r2j1over": "-22",
+    "r2j2over": "-22",
+    "r2j3over": "-9",
+    "r2j4over": "-3",
+    "r2j5over": "-26",
+    "r3j1over": "17",
+    "r3j2over": "-25",
+    "r3j3over": "5",
+    "r3j4over": "-5",
+    "r3j5over": "-13",
+    "breaker 1 (red)": "Cicov",
+    "breaker 2 (blue)": "Jonah",
+    "winner": "Cicov",
+    "battle rounds": "3",
+    "number of judges": "5",
+    "breaker 1 round wins": "3",
+    "breaker 2 round wins": "0",
+    "breaker 1 vote count": "12",
+    "breaker 2 vote count": "3",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=615&y=525&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-02",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Jonah",
+   "blue": "Tiger5",
+   "winner": "Tiger5",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "39",
+    "r1j2over": "-9",
+    "r1j3over": "9",
+    "r1j4over": "34",
+    "r1j5over": "27",
+    "r2j1over": "-23",
+    "r2j2over": "-3",
+    "r2j3over": "-8",
+    "r2j4over": "-3",
+    "r2j5over": "24",
+    "r3j1over": "-20",
+    "r3j2over": "14",
+    "r3j3over": "6",
+    "r3j4over": "34",
+    "r3j5over": "9",
+    "breaker 1 (red)": "Jonah",
+    "breaker 2 (blue)": "Tiger5",
+    "winner": "Tiger5",
+    "battle rounds": "3",
+    "number of judges": "5",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "2",
+    "breaker 1 vote count": "6",
+    "breaker 2 vote count": "9",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=745&y=360&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-03",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Snow",
+   "blue": "Cicov",
+   "winner": "Snow",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "-21",
+    "r1j2over": "-10",
+    "r1j3over": "13",
+    "r1j4over": "-5",
+    "r1j5over": "13",
+    "r2j1over": "27",
+    "r2j2over": "17",
+    "r2j3over": "-20",
+    "r2j4over": "-96",
+    "r2j5over": "-7",
+    "r3j1over": "18",
+    "r3j2over": "-6",
+    "r3j3over": "10",
+    "r3j4over": "-3",
+    "r3j5over": "-16",
+    "breaker 1 (red)": "Snow",
+    "breaker 2 (blue)": "Cicov",
+    "winner": "Snow",
+    "battle rounds": "3",
+    "number of judges": "5",
+    "breaker 1 round wins": "3",
+    "breaker 2 round wins": "0",
+    "breaker 1 vote count": "9",
+    "breaker 2 vote count": "6",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=480&y=360&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-04",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Mr.Margert",
+   "blue": "Tiger5",
+   "winner": "Tiger5",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "29",
+    "r1j2over": "9",
+    "r1j3over": "43",
+    "r1j4over": "-15",
+    "r1j5over": "19",
+    "r2j1over": "17",
+    "r2j2over": "19",
+    "r2j3over": "44",
+    "r2j4over": "48",
+    "r2j5over": "21",
+    "breaker 1 (red)": "Mr.Margert",
+    "breaker 2 (blue)": "Tiger5",
+    "winner": "Tiger5",
+    "battle rounds": "2",
+    "number of judges": "5",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "2",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "9",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=785&y=495&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-05",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Jonah",
+   "blue": "Hunter",
+   "winner": "Jonah",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "-32",
+    "r1j2over": "7",
+    "r1j3over": "15",
+    "r1j4over": "-5",
+    "r1j5over": "-12",
+    "r2j1over": "-21",
+    "r2j2over": "-17",
+    "r2j3over": "34",
+    "r2j4over": "4",
+    "r2j5over": "-4",
+    "breaker 1 (red)": "Jonah",
+    "breaker 2 (blue)": "Hunter",
+    "winner": "Jonah",
+    "battle rounds": "2",
+    "number of judges": "5",
+    "breaker 1 round wins": "2",
+    "breaker 2 round wins": "0",
+    "breaker 1 vote count": "6",
+    "breaker 2 vote count": "4",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=785&y=225&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-06",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Plarent",
+   "blue": "Cicov",
+   "winner": "Cicov",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "20",
+    "r1j2over": "-7",
+    "r1j3over": "16",
+    "r1j4over": "-23",
+    "r1j5over": "16",
+    "r2j1over": "-27",
+    "r2j2over": "26",
+    "r2j3over": "11",
+    "r2j4over": "17",
+    "r2j5over": "-16",
+    "breaker 1 (red)": "Plarent",
+    "breaker 2 (blue)": "Cicov",
+    "winner": "Cicov",
+    "battle rounds": "2",
+    "number of judges": "5",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "2",
+    "breaker 1 vote count": "4",
+    "breaker 2 vote count": "6",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=440&y=495&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-07",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "FloyDthe47",
+   "blue": "Snow",
+   "winner": "Snow",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "32",
+    "r1j2over": "19",
+    "r1j3over": "35",
+    "r1j4over": "40",
+    "r1j5over": "26",
+    "r2j1over": "28",
+    "r2j2over": "20",
+    "r2j3over": "55",
+    "r2j4over": "-3",
+    "r2j5over": "26",
+    "breaker 1 (red)": "FloyDthe47",
+    "breaker 2 (blue)": "Snow",
+    "winner": "Snow",
+    "battle rounds": "2",
+    "number of judges": "5",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "2",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "9",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=440&y=225&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-08",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Kapura",
+   "blue": "Tiger5",
+   "winner": "Tiger5",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "36",
+    "r1j2over": "10",
+    "r1j3over": "58",
+    "r1j4over": "30",
+    "r1j5over": "26",
+    "r2j1over": "33",
+    "r2j2over": "23",
+    "r2j3over": "71",
+    "r2j4over": "43",
+    "r2j5over": "25",
+    "breaker 1 (red)": "Kapura",
+    "breaker 2 (blue)": "Tiger5",
+    "winner": "Tiger5",
+    "battle rounds": "2",
+    "number of judges": "5",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "2",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "10",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=1085&y=540&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-09",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Mr.Margert",
+   "blue": "Ole",
+   "winner": "Mr.Margert",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "23",
+    "r1j2over": "-10",
+    "r1j3over": "-24",
+    "r1j4over": "-22",
+    "r1j5over": "-12",
+    "r2j1over": "-63",
+    "r2j2over": "-18",
+    "r2j3over": "-22",
+    "r2j4over": "-36",
+    "r2j5over": "21",
+    "breaker 1 (red)": "Mr.Margert",
+    "breaker 2 (blue)": "Ole",
+    "winner": "Mr.Margert",
+    "battle rounds": "2",
+    "number of judges": "5",
+    "breaker 1 round wins": "2",
+    "breaker 2 round wins": "0",
+    "breaker 1 vote count": "8",
+    "breaker 2 vote count": "2",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=1085&y=405&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-10",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Hunter",
+   "blue": "Berto",
+   "winner": "Hunter",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "21",
+    "r1j2over": "-18",
+    "r1j3over": "-24",
+    "r1j4over": "-4",
+    "r1j5over": "14",
+    "r2j1over": "-25",
+    "r2j2over": "-10",
+    "r2j3over": "-15",
+    "r2j4over": "21",
+    "r2j5over": "-23",
+    "breaker 1 (red)": "Hunter",
+    "breaker 2 (blue)": "Berto",
+    "winner": "Hunter",
+    "battle rounds": "2",
+    "number of judges": "5",
+    "breaker 1 round wins": "2",
+    "breaker 2 round wins": "0",
+    "breaker 1 vote count": "7",
+    "breaker 2 vote count": "3",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=1085&y=270&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-11",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Mav",
+   "blue": "Jonah",
+   "winner": "Jonah",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "41",
+    "r1j2over": "-9",
+    "r1j3over": "5",
+    "r1j4over": "-21",
+    "r1j5over": "-17",
+    "r2j1over": "32",
+    "r2j2over": "18",
+    "r2j3over": "12",
+    "r2j4over": "-10",
+    "r2j5over": "20",
+    "r3j1over": "27",
+    "r3j2over": "12",
+    "r3j3over": "16",
+    "r3j4over": "2",
+    "r3j5over": "-19",
+    "breaker 1 (red)": "Mav",
+    "breaker 2 (blue)": "Jonah",
+    "winner": "Jonah",
+    "battle rounds": "3",
+    "number of judges": "5",
+    "breaker 1 round wins": "1",
+    "breaker 2 round wins": "2",
+    "breaker 1 vote count": "5",
+    "breaker 2 vote count": "10",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=1085&y=135&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-12",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Ian",
+   "blue": "Cicov",
+   "winner": "Cicov",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "13",
+    "r1j2over": "22",
+    "r1j3over": "10",
+    "r1j4over": "26",
+    "r1j5over": "35",
+    "r2j1over": "28",
+    "r2j2over": "30",
+    "r2j3over": "16",
+    "r2j4over": "24",
+    "r2j5over": "40",
+    "breaker 1 (red)": "Ian",
+    "breaker 2 (blue)": "Cicov",
+    "winner": "Cicov",
+    "battle rounds": "2",
+    "number of judges": "5",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "2",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "10",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=135&y=540&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-13",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Yanma",
+   "blue": "Plarent",
+   "winner": "Plarent",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "30",
+    "r1j2over": "41",
+    "r1j3over": "-10",
+    "r1j4over": "29",
+    "r1j5over": "18",
+    "r2j1over": "24",
+    "r2j2over": "17",
+    "r2j3over": "22",
+    "r2j4over": "2",
+    "r2j5over": "30",
+    "breaker 1 (red)": "Yanma",
+    "breaker 2 (blue)": "Plarent",
+    "winner": "Plarent",
+    "battle rounds": "2",
+    "number of judges": "5",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "2",
+    "breaker 1 vote count": "1",
+    "breaker 2 vote count": "9",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=135&y=405&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-14",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "Talib",
+   "blue": "Snow",
+   "winner": "Snow",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "25",
+    "r1j2over": "20",
+    "r1j3over": "6",
+    "r1j4over": "6",
+    "r1j5over": "25",
+    "r2j1over": "28",
+    "r2j2over": "13",
+    "r2j3over": "11",
+    "r2j4over": "24",
+    "r2j5over": "39",
+    "breaker 1 (red)": "Talib",
+    "breaker 2 (blue)": "Snow",
+    "winner": "Snow",
+    "battle rounds": "2",
+    "number of judges": "5",
+    "breaker 1 round wins": "0",
+    "breaker 2 round wins": "2",
+    "breaker 1 vote count": "0",
+    "breaker 2 vote count": "10",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=135&y=270&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-15",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
+  {
+   "system": "SingleSlider",
+   "red": "FloyDthe47",
+   "blue": "SHOKi",
+   "winner": "FloyDthe47",
+   "judges": [
+    "Swiftrock",
+    "Hatsolo",
+    "Chakal",
+    "LB",
+    "Dora"
+   ],
+   "cells": {
+    "event": "German Breaking Championships 2026",
+    "stage": "1vs1 B-Boy Pro Top 16 KnockOut",
+    "r1j1over": "-30",
+    "r1j2over": "-16",
+    "r1j3over": "-3",
+    "r1j4over": "6",
+    "r1j5over": "14",
+    "r2j1over": "-44",
+    "r2j2over": "7",
+    "r2j3over": "15",
+    "r2j4over": "3",
+    "r2j5over": "21",
+    "r3j1over": "22",
+    "r3j2over": "-5",
+    "r3j3over": "-4",
+    "r3j4over": "-15",
+    "r3j5over": "-22",
+    "breaker 1 (red)": "FloyDthe47",
+    "breaker 2 (blue)": "SHOKi",
+    "winner": "FloyDthe47",
+    "battle rounds": "3",
+    "number of judges": "5",
+    "breaker 1 round wins": "2",
+    "breaker 2 round wins": "1",
+    "breaker 1 vote count": "8",
+    "breaker 2 vote count": "7",
+    "judge 1 name": "Swiftrock",
+    "judge 2 name": "Hatsolo",
+    "judge 3 name": "Chakal",
+    "judge 4 name": "LB",
+    "judge 5 name": "Dora"
+   },
+   "url": "https://and8.dance/en/stats/reports/5358/3958/?data=1&x=135&y=135&w=1225&type=r",
+   "id": "and8-5358-3958-top16knockout-16",
+   "stage": "1vs1 B-Boy Pro Top 16 KnockOut"
+  },
   {
    "system": "SingleSlider",
    "red": "Queenbee",
@@ -55,9 +972,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3949/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5358-3949-top4knockout-01",
-   "stage": "1vs1 B-Girl Juniors Top 4 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Girl Juniors Top 4 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -106,9 +1021,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3949/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-5358-3949-top4knockout-02",
-   "stage": "1vs1 B-Girl Juniors Top 4 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Girl Juniors Top 4 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -152,9 +1065,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3949/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-5358-3949-top4knockout-03",
-   "stage": "1vs1 B-Girl Juniors Top 4 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Girl Juniors Top 4 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -198,9 +1109,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3949/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-5358-3949-top4knockout-04",
-   "stage": "1vs1 B-Girl Juniors Top 4 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Girl Juniors Top 4 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -249,9 +1158,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=615&y=175&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-01",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -300,9 +1207,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=615&y=525&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-02",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -346,9 +1251,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=745&y=360&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-03",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -392,9 +1295,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=480&y=360&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-04",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -438,9 +1339,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=785&y=495&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-05",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -484,9 +1383,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=785&y=225&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-06",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -535,9 +1432,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=440&y=495&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-07",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -586,9 +1481,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=440&y=225&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-08",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -632,9 +1525,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=1085&y=540&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-09",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -678,9 +1569,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=1085&y=405&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-10",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -724,9 +1613,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=1085&y=270&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-11",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -775,9 +1662,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=1085&y=135&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-12",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -821,9 +1706,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=135&y=540&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-13",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -872,9 +1755,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=135&y=405&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-14",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -918,9 +1799,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=135&y=270&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-15",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -964,9 +1843,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3950/?data=1&x=135&y=135&w=1225&type=r",
    "id": "and8-5358-3950-top16knockout-16",
-   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Juniors Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1010,9 +1887,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3953/?data=1&x=785&y=495&w=1225&type=r",
    "id": "and8-5358-3953-top16knockout-01",
-   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1056,9 +1931,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3953/?data=1&x=785&y=225&w=1225&type=r",
    "id": "and8-5358-3953-top16knockout-02",
-   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1102,9 +1975,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3953/?data=1&x=440&y=495&w=1225&type=r",
    "id": "and8-5358-3953-top16knockout-03",
-   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1153,9 +2024,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3953/?data=1&x=440&y=225&w=1225&type=r",
    "id": "and8-5358-3953-top16knockout-04",
-   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1199,9 +2068,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3953/?data=1&x=1085&y=540&w=1225&type=r",
    "id": "and8-5358-3953-top16knockout-05",
-   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1245,9 +2112,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3953/?data=1&x=1085&y=405&w=1225&type=r",
    "id": "and8-5358-3953-top16knockout-06",
-   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1291,9 +2156,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3953/?data=1&x=1085&y=270&w=1225&type=r",
    "id": "and8-5358-3953-top16knockout-07",
-   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1337,9 +2200,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3953/?data=1&x=1085&y=135&w=1225&type=r",
    "id": "and8-5358-3953-top16knockout-08",
-   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1383,9 +2244,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3953/?data=1&x=135&y=540&w=1225&type=r",
    "id": "and8-5358-3953-top16knockout-09",
-   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1429,9 +2288,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3953/?data=1&x=135&y=405&w=1225&type=r",
    "id": "and8-5358-3953-top16knockout-10",
-   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1475,9 +2332,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3953/?data=1&x=135&y=270&w=1225&type=r",
    "id": "and8-5358-3953-top16knockout-11",
-   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1526,9 +2381,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3953/?data=1&x=135&y=135&w=1225&type=r",
    "id": "and8-5358-3953-top16knockout-12",
-   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth (Quali) Top 16 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1577,9 +2430,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3954/?data=1&x=980&y=400&w=1225&type=r",
    "id": "and8-5358-3954-top4knockout-01",
-   "stage": "1vs1 B-Boy Youth Top 4 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth Top 4 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1628,9 +2479,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3954/?data=1&x=570&y=400&w=1225&type=r",
    "id": "and8-5358-3954-top4knockout-02",
-   "stage": "1vs1 B-Boy Youth Top 4 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth Top 4 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1679,9 +2528,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3954/?data=1&x=590&y=490&w=1225&type=r",
    "id": "and8-5358-3954-top4knockout-03",
-   "stage": "1vs1 B-Boy Youth Top 4 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth Top 4 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1730,9 +2577,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3954/?data=1&x=590&y=300&w=1225&type=r",
    "id": "and8-5358-3954-top4knockout-04",
-   "stage": "1vs1 B-Boy Youth Top 4 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Boy Youth Top 4 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1781,9 +2626,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3956/?data=1&x=615&y=280&w=1225&type=r",
    "id": "and8-5358-3956-top8knockout-01",
-   "stage": "1vs1 B-Girl Pro Top 8 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Girl Pro Top 8 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1832,9 +2675,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3956/?data=1&x=615&y=465&w=1225&type=r",
    "id": "and8-5358-3956-top8knockout-02",
-   "stage": "1vs1 B-Girl Pro Top 8 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Girl Pro Top 8 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1883,9 +2724,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3956/?data=1&x=760&y=360&w=1225&type=r",
    "id": "and8-5358-3956-top8knockout-03",
-   "stage": "1vs1 B-Girl Pro Top 8 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Girl Pro Top 8 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1934,9 +2773,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3956/?data=1&x=465&y=360&w=1225&type=r",
    "id": "and8-5358-3956-top8knockout-04",
-   "stage": "1vs1 B-Girl Pro Top 8 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Girl Pro Top 8 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -1980,9 +2817,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3956/?data=1&x=980&y=430&w=1225&type=r",
    "id": "and8-5358-3956-top8knockout-05",
-   "stage": "1vs1 B-Girl Pro Top 8 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Girl Pro Top 8 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -2031,9 +2866,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3956/?data=1&x=980&y=160&w=1225&type=r",
    "id": "and8-5358-3956-top8knockout-06",
-   "stage": "1vs1 B-Girl Pro Top 8 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Girl Pro Top 8 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -2077,9 +2910,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3956/?data=1&x=245&y=430&w=1225&type=r",
    "id": "and8-5358-3956-top8knockout-07",
-   "stage": "1vs1 B-Girl Pro Top 8 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Girl Pro Top 8 KnockOut"
   },
   {
    "system": "SingleSlider",
@@ -2123,9 +2954,7 @@
    },
    "url": "https://and8.dance/en/stats/reports/5358/3956/?data=1&x=245&y=160&w=1225&type=r",
    "id": "and8-5358-3956-top8knockout-08",
-   "stage": "1vs1 B-Girl Pro Top 8 KnockOut",
-   "red_country": null,
-   "blue_country": null
+   "stage": "1vs1 B-Girl Pro Top 8 KnockOut"
   }
  ]
 }
