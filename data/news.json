@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:57:37Z",
+ "updated": "2026-12-28T20:49:34Z",
  "upcoming": [
   {
    "source": "and8",
@@ -578,5 +578,7 @@
    "image": null
   }
  ],
- "errors": {}
+ "errors": {
+  "headlines": "failed after 3 tries (HTTP 503): GET https://news.google.com/rss/search"
+ }
 }
