@@ -223,6 +223,14 @@
   "5789": {
    "breaking": true,
    "place": "Rostock, Germany"
+  },
+  "5795": {
+   "breaking": true,
+   "place": "Feldkirchen/Carinthia, Austria"
+  },
+  "5796": {
+   "breaking": true,
+   "place": "Burghausen, Germany"
   }
  }
 }
