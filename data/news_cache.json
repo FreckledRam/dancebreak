@@ -227,6 +227,38 @@
   "5796": {
    "breaking": true,
    "place": "Burghausen, Germany"
+  },
+  "5790": {
+   "breaking": false,
+   "place": ""
+  },
+  "5792": {
+   "breaking": false,
+   "place": ""
+  },
+  "5798": {
+   "breaking": true,
+   "place": ""
+  },
+  "5793": {
+   "breaking": true,
+   "place": ""
+  },
+  "5780": {
+   "breaking": true,
+   "place": ""
+  },
+  "5797": {
+   "breaking": false,
+   "place": ""
+  },
+  "5799": {
+   "breaking": false,
+   "place": ""
+  },
+  "5788": {
+   "breaking": true,
+   "place": ""
   }
  }
 }
