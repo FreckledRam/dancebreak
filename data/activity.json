@@ -1,5 +1,23 @@
 [
  {
+  "time": "2027-01-01T18:12:00Z",
+  "kind": "check",
+  "source": "wdsf",
+  "text": "3 events listed.",
+  "battles": 0,
+  "events": 0,
+  "run": "2027-01-01T18:11:56Z"
+ },
+ {
+  "time": "2027-01-01T18:11:58Z",
+  "kind": "check",
+  "source": "and8",
+  "text": "70 events listed, 19 waiting.",
+  "battles": 0,
+  "events": 0,
+  "run": "2027-01-01T18:11:56Z"
+ },
+ {
   "time": "2026-12-31T17:53:11Z",
   "kind": "check",
   "source": "breakkonnect",

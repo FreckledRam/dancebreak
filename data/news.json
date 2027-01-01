@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:53:04Z",
+ "updated": "2027-01-01T18:11:56Z",
  "upcoming": [
   {
    "source": "breakkonnect",
@@ -90,16 +90,6 @@
    "url": "https://and8.dance/en/e/5794",
    "place": "Baden, Switzerland",
    "image": null
-  },
-  {
-   "source": "breakkonnect",
-   "id": "4977",
-   "name": "Just for The Record 3",
-   "start": "2027-02-06",
-   "end": "2027-02-07",
-   "url": "https://breakkonnect.com/event/4977",
-   "place": "Chamblee, GA, USA",
-   "image": "https://images-ivn6elc3dq-uc.a.run.app/33263e2b-929c-494a-bee9-dcc7d35d74c4/480/300"
   },
   {
    "source": "and8",
@@ -280,6 +270,16 @@
    "url": "https://and8.dance/en/e/5765",
    "place": "Salach, Germany",
    "image": null
+  },
+  {
+   "source": "breakkonnect",
+   "id": "5107",
+   "name": "Enter the Cypha 2",
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "url": "https://breakkonnect.com/event/5107",
+   "place": "Austin, TX, USA",
+   "image": "https://images-ivn6elc3dq-uc.a.run.app/305b5737-c8ee-459f-a3be-b16ef2d9a6e8/480/300"
   },
   {
    "source": "and8",
@@ -492,6 +492,16 @@
    "image": null
   },
   {
+   "source": "and8",
+   "id": "5768",
+   "name": "Battle of the Year World Final 2027",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "url": "https://and8.dance/en/e/5768",
+   "place": "Hannover, Germany",
+   "image": null
+  },
+  {
    "source": "breakkonnect",
    "id": "5095",
    "name": "Bring the Flavor 2027",
@@ -500,6 +510,26 @@
    "url": "https://breakkonnect.com/event/5095",
    "place": "Tampa, FL, USA",
    "image": "https://images-ivn6elc3dq-uc.a.run.app/98ceb4f6-148c-4f13-813a-d62293e02dd6/480/300"
+  },
+  {
+   "source": "and8",
+   "id": "5788",
+   "name": "Baltic Break Festival Rise of the Wave 2027",
+   "start": "2027-11-12",
+   "end": "2027-11-14",
+   "url": "https://and8.dance/en/e/5788",
+   "place": "Stralsund, Germany",
+   "image": null
+  },
+  {
+   "source": "and8",
+   "id": "5775",
+   "name": "Bast'a'move 7 - BAM7",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "url": "https://and8.dance/en/e/5775",
+   "place": "BastArts Academy - ŠKD BAST, Slovenia",
+   "image": null
   }
  ],
  "features": [
@@ -548,10 +578,38 @@
  ],
  "headlines": [
   {
+   "title": "@theyluvvv444_ On IG #booty #pyt #twerk #lightskin",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUtIVGw5b3ZMYzJlb2ZKMkpTQi1qcDFMZDVuNXpmTFBlT01tbzg3eXk2T3IyOU1pSFB3SFhDUHhxN0xkOXMtWFFSTzlZbFV4Sm00MWVzcmpnb0tvZGtZWkRBY3FfT2RSaHJIRDJDSFZhVThSV0FEUDhMaERoT195ZzA0R2JNVmVOeXU3NjZkUlY4ZG1jMWNralB2b2xIOUFv?oc=5",
+   "image": null
+  },
+  {
+   "title": "On Kinshasa’s cobblestones, breakdancing finds its place",
+   "source": "Newswav",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNWFTNkx5R0UxVG03X0h2MWVxTTVEVF9fVGdzRENZYm9Hekc5Ql9Ud21jR3U1a0c0UUYweU5CcTllM2tUalk4Y2lBWkMtZGdZVGhSYjF6TVBiaE1wYWJIcWJDS1k1RHN4ZVpfZTk0U3RNNi1hV3U2eGlfbGEyVlRzWVdUMUllYXdMOUotLTBqc2dKVjBWY3pnQkphRzU?oc=5",
+   "image": null
+  },
+  {
+   "title": "Breaking Is Out of LA28. Here Is What Ballroom and Latin Dancers Compete In",
+   "source": "BNO News",
+   "date": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeUZ5V1FqR2o1MWo3ODYzWl9lM0xhLUVwWmRvVExOYnc4WFBkTF9WcEM1NEtxOGdTSDhZUENmUnhQa0ctazdpblNfakgwU1gxdEZmd3JpSWxmWTkwbm1fcWlNUXY3OFdnUHl2NGV2a1VkOVJNSXcxRlpVX2lYT1ptLURjTHVyQnBIeDVhT2VJdG55QmtzUXRQVk1xem50ZFRjNzB0S3poUTVCb2wxRHNOV196dw?oc=5",
+   "image": null
+  },
+  {
    "title": "BTS WORLD TOUR ARIRANG IN JAKARTA SOUNDCHECK D2 #jimin #parkjimin",
    "source": "NewsBreak: Local News & Alerts",
    "date": "2026-12-27",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWVAyQkpWajJnaVpuOVkxQnZtVGw2QnpZUGpzU0pueDRXZGJmb1dMRFdMbnRYelk2aDVmTEFUejh4MEZIUUJxT1lVY0hEc3BLajZsS0ZKU0hPWWVvRzhrZ3lQLTdERjVOaGhMb0paZWJaZ1FvdXlIX3A1NDY5WGhhckFYUE8zQmhNQjd2dm9USE9kZ0NYR3dlYkRGV0twYmZpYWJ3ODBHLU8tNzZuOWd5cU1VWllyTDRTLWxyWERPNmlFR3Et?oc=5",
+   "image": null
+  },
+  {
+   "title": "#Dancing #Twerking #Stripping #ExoticDancing #damonparham2021",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-27",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ2prOVQtbDhoYmxsdDdZR1F3YzZ1MDRocjBMRDZfR2NGZ2hkOGFPZnRjZWVCUDFTNWlRSTVRRXpaVkhJN3BHUlRPa0J6Wl9uYzBhaXUtdGppTjhCUTdaZWE4MktXQWNMWnEzZkh6SFB1V09OVzktN3NiOW5tbGg2YXpkVlZwcmRqN2g4cWoxYnVLX0FIMmxUbVE1OHhPclpkSldnZmFtalhVbjE5UTNkLWNNQi1UY3NaS3N3?oc=5",
    "image": null
   },
   {
@@ -562,24 +620,10 @@
    "image": null
   },
   {
-   "title": "BREAKDANCE, POWERMOVES, BREAKING, BBOY #breakdance #bboy #powermoves",
-   "source": "NewsBreak: Local News & Alerts",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSmlKS2dTWm5qNEZQeFZQQ2MtRWNiWG9VRjJHMVAtRldiUUI4dXFrMVA2QUJYbkp1MjliWFUteEtxSFNDeHBWUUdFb3lXRTJuVkZBd0hiaXV0Wnh5eFl2QVByV2Zxek9IY204ZzJZSk9QaGYzTUoxZmtobnVJZi1jekpZdkRSYmQtSnU1OFZKMjdscGt0ekc2TmkxTk5YbGtiZVVNdGNHUGh6Vll2d0o1R05rSjZkdW9fdnR1T1dUNmUyOFVa?oc=5",
-   "image": null
-  },
-  {
    "title": "Let’s breaking together❤️👀💪 #breaking #bgirl #bboy #브레이킹 #dancebasics",
    "source": "NewsBreak: Local News & Alerts",
    "date": "2026-12-24",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFdBQkJ5YnF3b0FsVGVCZ1pYdzlXanY5QlZkblVjRndiN19ZN0h0eW1HdWs1allONnJLN2VmX3pScTdiaURKV3pvTndka0ladVdIM2JuQlpiNkNjSmVqWEpwLXAtUDRVOVJ0aUFSRWlXVTctcHRHWE16RGJUT2stU1llRjJ4ZDJtWkdzRThaRUpDeDJzS2daSHZqS0lqNDlXWS00Ynl0Y0tVeFlQZ3Q4TmtPcXRDYWh0dC1r?oc=5",
-   "image": null
-  },
-  {
-   "title": "Learning how to bboy again at 40 #bboy #training #breaking #breakin #dance",
-   "source": "NewsBreak: Local News & Alerts",
-   "date": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmNjTkQ4Ym80OXFENFAzajZsVTFFTTg2WEJHX2dVc1d6OWhwam14ZGdwbU1hSzY5VU9WaU5oblNYU1hLZUs0Qml0YmFTakJLaWZpcGNrWFU4WldZTkRBRlZ2cFdqWEZCXzNoMEFHRm12bHp4NUM5TXZYVlNpYTMzd2xNRWVKbXkwdUd4VldkeWd3b1FvN0xLR01Zc1pnMVFINFlOZ3V5anpWWXBnLTlwLTczeEhDY3pnUTdUWFp4NlpQLUlTNWNySFJ3?oc=5",
    "image": null
   },
   {
@@ -590,17 +634,10 @@
    "image": null
   },
   {
-   "title": "Marv Won & Quest Moody VS Nu Jerzey Twork & Shotgun Suge ok ok them boys was talking a little bit fr light bars #urltv #battlerap #fyp #rap",
-   "source": "NewsBreak: Local News & Alerts",
-   "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPY0I5YWl1elUydnRLUV9sNkdsX3JBV3N6TG5CeW9fYmhtVFg0cHZGTkdoeGVITzJiaklpSDJ5X3l2OXRrUTNVelVyMWp6bUt3eTVRZDFCU013LTllcVV4anIxa2tvdkRuTXFlY2dSd1BuTDhtUkxWZlVjT0wxNzBfVHRrSEhMNktLekNyeWFGNEpoeG12aF9nY2NDUlNpQjN1T2Y3WHFLakhVa1E2SjJBSGdVb2UycEtTazhWRHVubjdsN1c1a1ZjbkVQRGxmV185S0xFa0tpQjdSMzNGYUs4ODUtcEVubG9lbWpoSjkwa3VHZTh4YmU0dWZxbFJlRDNPalNqaGlpTW8yYXBhRzI4VUNGcVE5amxUUEx4N0VKWQ?oc=5",
-   "image": null
-  },
-  {
    "title": "The history of Red Bull BC One",
    "source": "Red Bull",
-   "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmFONFc0aGdnNjhJU1pNYkNPZjRXMkxreWNhczhLNGdqMm9Cek9yakJ1WlZJQjhfbjFpdTg3WUIzazZ0TFczU29TcDlRdU5uSkRVWEMtV01lV0VaTHlDY0hOa3FXdmhvSG5HclhYQXN0SjRrd2xOclBLZHNKMW9VMkNBcTd2RnZWQlJvdmR4OGdULWlvbGJNQ1JMWF9PLTV5MmtHTGZrQ0tOT2NNNXFETGJ6c05BeE0?oc=5",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdlNPNUxZV2ozbV85SVJzb0xmVFhyVE9aZm9sek95VU9iMnNORHl1QzlEZV9kUEk0WEtfdVJLWGQ3Q0Rjb2Q1R2k0dUtScUFlUmlOdjBjY2VMNTZYdHl1MFBCVW9tbVplaUc4WE9OU0RxXzZQV3NFWC1kcmx2RzBIbEJLQmo1a0s2OE1zd2ZPRGkxclFqeEdRVG1UWGV6dDRoY055aVZVd2JGUXdLdGNuamgxU1d2UjA?oc=5",
    "image": null
   }
  ],
