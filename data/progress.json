@@ -1,14 +1,14 @@
 {
- "running": true,
+ "running": false,
  "started": "2027-01-01T18:11:56Z",
- "current": "breakkonnect",
+ "current": null,
  "sources": {
   "breakkonnect": {
    "todo": 1,
-   "done": 0,
+   "done": 1,
    "started": "2027-01-01T18:12:07Z",
    "eta_seconds": 8
   }
  },
- "updated": "2027-01-01T18:12:07Z"
+ "updated": "2027-01-01T18:12:11Z"
 }
